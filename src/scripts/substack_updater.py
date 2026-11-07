@@ -49,6 +49,9 @@ try:
         formatted_list: list[dict[str, str]] = []
 
         for post in latest_posts["posts"]:
+            # Sanity check
+            logger.info(f"Article title: {post["title"]}")
+
             # Expected data
             info: dict[str, str] = {
                 "title_img": "",
