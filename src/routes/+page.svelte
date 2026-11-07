@@ -9,11 +9,11 @@
 	<div class="hero-section">
 		<Hero />
 	</div>
-	<div class="blog">
-		<Blog />
-	</div>
 	<div class="projects-showcase">
 		<ShowcaseGrid />
+	</div>
+	<div class="blog">
+		<Blog />
 	</div>
 </div>
 
@@ -21,8 +21,6 @@
 	.home-container {
 		display: grid;
 		width: 95%;
-		height: 90vh;
-		max-height: 90vh;
 		margin-inline: auto;
 		margin-top: 3.5rem;
 	}
@@ -41,6 +39,8 @@
 			grid-template-rows: repeat(2, auto);
 			grid-template-columns: 1.5fr 1fr;
 			gap: 2rem 3rem;
+			height: 90vh;
+			max-height: 90vh;
 		}
 		.blog {
 			grid-column: 2;

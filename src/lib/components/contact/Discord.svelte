@@ -2,7 +2,7 @@
 	<div class="chat">
 		<div class="avatar">
 			<img
-				src="https://cdn.discordapp.com/avatars/397320027767963649/34f92173ebb4520c7ec6276af4b48acb.webp?size=80"
+				src="https://dgouilard5.wordpress.com/wp-content/uploads/2026/11/34f92173ebb4520c7ec6276af4b48acb.webp"
 				alt="Max-Verstappen-answering-a-question"
 			/>
 		</div>
@@ -17,7 +17,9 @@
 						internet.
 					</p>
 				</li>
-				<li><p>But please reach out nonetheless!</p></li>
+				<li>
+					<p>But please reach out nonetheless and I will try to answer as soon as possible!</p>
+				</li>
 			</ul>
 		</div>
 	</div>
@@ -176,7 +178,8 @@
 
 	.message-box p {
 		color: #d8d8f7;
-		font-weight: 200;
+		font-family: 'Noto Sans', system-ui, sans-serif;
+		font-weight: 300;
 		opacity: 0.3;
 		margin-top: 0.6rem;
 		line-height: 1.375rem;

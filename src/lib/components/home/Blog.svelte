@@ -84,7 +84,7 @@
 		<a class="view-more" href="/showcase/blogging" aria-label="View more articles button">
 			<button type="button">
 				<p>View more</p>
-				<span class="material-symbols-outlined">arrow_drop_down</span>
+				<span class="material-symbols-outlined">arrow_outward</span>
 			</button>
 		</a>
 	</div>
@@ -93,6 +93,8 @@
 <style>
 	/* Styling the blog component like the current interface on Substack */
 	.blog-component {
+		display: flex;
+		flex-direction: column;
 		width: 100%;
 		height: 100%;
 		background-color: rgb(8, 8, 34);
@@ -141,13 +143,16 @@
 	.more-blogs {
 		display: flex;
 		width: fit-content;
-		margin-inline: auto;
-		margin-top: 0.5rem;
+		margin: 0.5rem auto 0.5rem;
 	}
 
 	.more-blogs button {
 		display: inline-flex;
 		flex-direction: row;
+	}
+
+	.more-blogs span {
+		font-size: 1.5rem;
 	}
 
 	.more-blogs p {
@@ -173,7 +178,10 @@
 
 	/* Contents styling */
 	.blog-content {
-		padding: 0 0.7rem;
+		flex: 1;
+		min-height: 0;
+		overflow-y: auto;
+		padding: 0 0.8rem;
 	}
 
 	.blog-content a {
@@ -194,6 +202,7 @@
 	.titles,
 	.latest-info {
 		gap: 4px;
+		margin-right: 0.5rem;
 	}
 
 	.title h1,
@@ -220,7 +229,6 @@
 	.blog-content a.latest-article {
 		display: flex;
 		flex-direction: column;
-		height: 100%;
 	}
 
 	.latest-info {
@@ -244,12 +252,8 @@
 	}
 
 	/* Other articles styling */
-	.blog-content {
-		container-type: inline-size;
-	}
-
-	.article-item:nth-child(n + 4) {
-		display: none;
+	.article-list {
+		overflow: hidden;
 	}
 
 	.articles {

@@ -4,9 +4,6 @@
 
 	// Custom component
 	import TextCarousel from './TextCarousel.svelte';
-
-	// Lists of showcase images and properties
-	import images from '../../data/home_showcase.json';
 </script>
 
 <div class="hero">
@@ -15,8 +12,8 @@
 		<TextCarousel />
 	</div>
 	<div class="description">
-		<p>I like solving problems and questions.</p>
-		<p>I enjoy building solutions and engineering data.</p>
+		<p>I solve problems and questions.</p>
+		<p>I build solutions and generate insights from data.</p>
 	</div>
 </div>
 
@@ -48,8 +45,7 @@
 	.description {
 		display: inherit;
 		flex-direction: inherit;
-		justify-content: inherit;
-		align-items: inherit;
+		text-align: center;
 		font-family: 'Source Serif 4', sans-serif;
 		color: #ff4499;
 		font-size: 1.5rem;

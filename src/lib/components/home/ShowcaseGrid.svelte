@@ -12,9 +12,9 @@
 
 <div class="showcase-grid">
 	{#each images.slice(0, 3) as work}
-		<div class="{work.tag}-showcase-component">
+		<div class="{work.tag}-showcase-component showcase-component">
 			<a href="/showcase/{work.tag}">
-				<div class="{work.tag}-showcase-overlay">
+				<div class="{work.tag}-showcase-overlay showcase-overlay">
 					<span class="material-symbols-outlined" style="color:{work.colour}">{work.icon}</span>
 					<p style="color:{work.colour}">{work.title}</p>
 				</div>
@@ -22,9 +22,9 @@
 			</a>
 		</div>
 	{/each}
-	<div class="graphic-design-showcase-component">
+	<div class="graphic-design-showcase-component showcase-component">
 		<a href="/showcase/graphic-design">
-			<div class="graphic-design-showcase-overlay">
+			<div class="graphic-design-showcase-overlay showcase-overlay">
 				<span class="material-symbols-outlined" style="color:{images[3].colour}"
 					>{images[3].icon}</span
 				>
@@ -42,12 +42,25 @@
 <style>
 	.showcase-grid {
 		display: grid;
-		grid-template-columns: repeat(2, 1fr);
-		grid-template-rows: repeat(2, 49%);
 		gap: 1rem;
 		padding: 1rem;
 		width: 100%;
 		height: 100%;
+	}
+
+	/* Responsive layout */
+	@media (min-width: 768px) {
+		.showcase-grid {
+			grid-template-columns: repeat(2, 1fr);
+			grid-template-rows: repeat(2, 49%);
+		}
+	}
+
+	@media (max-width: 767px) {
+		.showcase-grid {
+			grid-template-columns: auto;
+			grid-template-rows: repeat(4, 24%);
+		}
 	}
 
 	/* Title overlay */
@@ -88,6 +101,7 @@
 		font-family: 'Source Serif 4', sans-serif;
 		font-size: 2rem;
 		font-weight: 500;
+		text-align: center;
 	}
 
 	/* Only displays on hover */
@@ -100,36 +114,36 @@
 			visibility 0s;
 	}
 
+	/* Hover indication */
+	.showcase-component:hover,
+	.showcase-component:focus-within {
+		width: 90%;
+		height: 90%;
+		margin-inline: auto;
+	}
+
+	.showcase-overlay {
+		background-color: #0a002bcc;
+	}
+
+	.showcase-overlay:hover {
+		border: 2px solid transparent;
+	}
+
 	/* Background gradient for individual overlays */
-	.football-analysis-showcase-overlay {
-		background: linear-gradient(180deg, #0a002bcc 80%, #ff4499 110%);
-	}
-
 	.football-analysis-showcase-overlay:hover {
-		background: linear-gradient(180deg, #0a002bcc 60%, #ff4499 110%);
-	}
-
-	.data-science-showcase-overlay {
-		background: linear-gradient(180deg, #0a002bcc 80%, #ea7600 110%);
+		border-color: #ff4499;
 	}
 
 	.data-science-showcase-overlay:hover {
-		background: linear-gradient(180deg, #0a002bcc 60%, #ea7600 110%);
-	}
-
-	.software-dev-showcase-overlay {
-		background: linear-gradient(180deg, #0a002bcc 80%, #13dbb7 110%);
+		border-color: #ea7600;
 	}
 
 	.software-dev-showcase-overlay:hover {
-		background: linear-gradient(180deg, #0a002bcc 60%, #13dbb7 110%);
-	}
-
-	.graphic-design-showcase-overlay {
-		background: linear-gradient(180deg, #0a002bcc 80%, #05e0fc 110%);
+		border-color: #13dbb7;
 	}
 
 	.graphic-design-showcase-overlay:hover {
-		background: linear-gradient(180deg, #0a002bcc 60%, #05e0fc 110%);
+		border-color: #05e0fc;
 	}
 </style>

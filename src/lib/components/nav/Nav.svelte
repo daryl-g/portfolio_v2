@@ -58,12 +58,12 @@
 
 	/* Nav button hovering */
 	.default-nav a:hover {
-		color: #ff4499;
+		color: #e0af68;
 	}
 
 	/* Nav button active */
 	.default-nav a.active {
-		color: #e0af68;
+		color: #ff4499;
 	}
 
 	/* Responsive */
