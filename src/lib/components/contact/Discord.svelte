@@ -2,7 +2,7 @@
 	<div class="chat">
 		<div class="avatar">
 			<img
-				src="https://dgouilard5.wordpress.com/wp-content/uploads/2026/11/34f92173ebb4520c7ec6276af4b48acb.webp"
+				src="https://dgouilard5.wordpress.com/wp-content/uploads/2026/11/bafkreidyzjmxmrtt2gpnqa7nqb6z2t7xruifzt4ftdiwrcxmnzavdzigvu.webp"
 				alt="Max-Verstappen-answering-a-question"
 			/>
 		</div>
@@ -56,6 +56,12 @@
 		word-wrap: break-word;
 	}
 
+	@media (min-width: 1080px) {
+		.contact-message {
+			grid-column: 1 / span 2;
+		}
+	}
+
 	.chat {
 		display: flex;
 		user-select: text;
@@ -79,12 +85,16 @@
 		flex-direction: column;
 	}
 
+	.header {
+		margin-bottom: 0.1rem;
+	}
+
 	.header h3 {
 		display: inline;
 		position: relative;
 		vertical-align: baseline;
 		font-size: 1rem;
-		font-weight: 500;
+		font-weight: 600;
 		line-height: 1.375rem;
 	}
 

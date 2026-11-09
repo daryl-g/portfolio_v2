@@ -35,8 +35,10 @@
 	.contact-email {
 		display: flex;
 		flex-direction: column;
+		height: fit-content;
 		background-color: #d3d3d5;
 		border-radius: inherit;
+		user-select: none;
 	}
 
 	.contact-email h3,
@@ -67,7 +69,7 @@
 		height: 100%;
 		background-color: #fff;
 		font-size: 0.8rem;
-		padding-bottom: 7%;
+		padding-bottom: 29%;
 	}
 
 	.sender,

@@ -1,47 +1,26 @@
 <script lang="ts">
 	// Custom components
-	import Footer from '$lib/components/Footer.svelte';
 	import Discord from '$lib/components/contact/Discord.svelte';
 	import Mail from '$lib/components/contact/Mail.svelte';
+	import Bluesky from '$lib/components/contact/Bluesky.svelte';
 </script>
 
 <div class="contact-content">
 	<div class="contact-grid">
 		<Discord />
 		<Mail />
-		<div class="contact-bluesky">
-			<a
-				href="https://bsky.app/profile/daryldao.com"
-				target="_blank"
-				rel="noopener noreferrer"
-				referrerpolicy="no-referrer-when-downgrade"
-			>
-				<button type="button">
-					<p>DM me!</p>
-					<span class="material-symbols-outlined">arrow_outward</span>
-				</button>
-			</a>
-		</div>
-		<div class="contact-socials">
-			<div class="linkedin"></div>
-			<div class="github"></div>
-		</div>
+		<Bluesky />
 	</div>
-	<Footer displayLinks={false} />
 </div>
 
 <style>
 	.contact-content {
-		min-height: 98vh;
 		display: flex;
 		flex-direction: column;
 	}
 
-	.contact-grid,
-	.contact-socials {
+	.contact-grid {
 		display: grid;
-		grid-template-rows: repeat(2, auto);
-		grid-template-columns: repeat(2, 1fr);
 		border-radius: 20px;
 	}
 
@@ -52,23 +31,25 @@
 		margin-inline: auto;
 	}
 
-	.contact-bluesky {
-		border-radius: inherit;
-	}
-
 	/* Responsive layout */
-	@media (min-width: 768px) {
+	@media (min-width: 1080px) {
 		.contact-content {
 			width: 80vw;
 			margin-inline: auto;
 		}
 		.contact-grid {
 			width: 50vw;
+			min-height: 95vh;
+			grid-template-rows: repeat(2, auto);
+			grid-template-columns: repeat(2, 1fr);
 		}
 	}
-	@media (max-width: 767px) {
+	@media (max-width: 1079px) {
 		.contact-grid {
 			width: 90%;
+			margin-top: 3rem;
+			grid-template-rows: repeat(3, auto);
+			grid-template-columns: auto;
 		}
 	}
 </style>
