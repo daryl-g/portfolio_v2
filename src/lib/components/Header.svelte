@@ -1,6 +1,9 @@
 <script lang="ts">
 	// Custom components
 	import Nav from '$lib/components/nav/Nav.svelte';
+
+	// Lists of social links
+	import links from '../data/footer_socials.json';
 </script>
 
 <header class="header-content">
@@ -9,8 +12,20 @@
 			<p>Daryl Dao</p>
 		</div>
 	</a>
-
 	<Nav />
+	<div class="links">
+		{#each links as link}
+			<a
+				href={link.link}
+				aria-label={link.label}
+				target="_blank"
+				rel="noopener"
+				referrerpolicy="no-referrer-when-downgrade"
+			>
+				<i class="fa-{link.pack} fa-{link.icon}"></i>
+			</a>
+		{/each}
+	</div>
 </header>
 
 <style>
@@ -30,14 +45,68 @@
 		color: #e0af68;
 	}
 
+	/* Social links styling */
+	.links {
+		display: flex;
+		gap: 0;
+		padding: 0.5rem 0.8rem;
+		background-color: #0e1015;
+		border-radius: 20px;
+	}
+
+	.links a {
+		color: #23b8d2;
+		font-size: 1.1rem;
+	}
+
+	.links a:hover {
+		color: #ff4499;
+	}
+
+	/* Shows all links only when hovers or focus */
+	.links a:not(:first-child) {
+		display: block;
+		min-width: 0;
+		max-width: 0;
+		margin-left: 0;
+		overflow: hidden;
+		white-space: nowrap;
+		opacity: 0;
+		transform: translateX(5px);
+		visibility: hidden;
+		pointer-events: none;
+		transition:
+			max-width 300ms ease,
+			margin-left 300ms ease,
+			opacity 200ms ease,
+			transform 300ms ease,
+			visibility 0s linear 300ms;
+	}
+
+	.links:hover a:not(:first-child),
+	.links:focus-within a:not(:first-child) {
+		max-width: 1.5rem;
+		margin-left: 0.5rem;
+		opacity: 1;
+		transform: translateX(0);
+		visibility: visible;
+		pointer-events: auto;
+		transition:
+			max-width 300ms ease,
+			margin-left 300ms ease,
+			opacity 200ms ease,
+			transform 300ms ease,
+			visibility 0s;
+	}
+
 	/* Responsive layout */
-	@media (min-width: 768px) {
+	@media (min-width: 1280px) {
 		.header-content {
 			width: 60vw;
 		}
 	}
 
-	@media (max-width: 767px) {
+	@media (max-width: 1279px) {
 		.header-content {
 			width: 90vw;
 		}

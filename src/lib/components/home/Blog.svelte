@@ -110,6 +110,17 @@
 			sans-serif;
 	}
 
+	/* Hide scrollbar */
+	.blog-content::-webkit-scrollbar {
+		width: 0px;
+		background: transparent;
+	}
+
+	.blog-content {
+		scrollbar-width: none;
+		-ms-overflow-style: none;
+	}
+
 	/* Header styling */
 	.blog-header {
 		background-color: #0a0047;
@@ -196,7 +207,7 @@
 		width: 100%;
 		height: 100%;
 		max-height: inherit;
-		object-fit: hidden;
+		object-fit: cover;
 	}
 
 	.titles,
@@ -244,7 +255,6 @@
 		position: relative;
 		aspect-ratio: 1.77778 / 1;
 		width: 100%;
-		overflow: hidden;
 	}
 
 	.latest-img img {
@@ -285,7 +295,10 @@
 		overflow: hidden;
 	}
 
-	.blog-content > .article-list > .article-item > a > .title-img > img {
+	.title-img > img {
 		aspect-ratio: 1 / 1;
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
 	}
 </style>
