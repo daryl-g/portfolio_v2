@@ -1,0 +1,84 @@
+{
+	"experiences": [
+		{
+			"colour": "#D4452D",
+			"company": "Kashy Australia",
+			"desc": "",
+			"link": "https://www.kashy.com.au",
+			"tag": "kashy-australia",
+			"title": "Software Developer",
+			"yearFrom": 2024,
+			"yearTo": "now"
+		},
+		{
+			"colour": "#8846E6",
+			"company": "Entain Australia & New Zealand",
+			"desc": "",
+			"link": "https://entaingroup.com.au/",
+			"tag": "entain-anz",
+			"title": "Data Scientist",
+			"yearFrom": 2024,
+			"yearTo": 2026
+		},
+		{
+			"colour": "#FEB81C",
+			"company": "Football Australia",
+			"desc": "",
+			"link": "https://footballaustralia.com.au/",
+			"tag": "football-australia",
+			"title": "Data Specialist",
+			"yearFrom": 2024,
+			"yearTo": 2025
+		},
+		{
+			"colour": "#ED3126",
+			"company": "BSD Robotics",
+			"desc": "",
+			"link": "https://bsdrobotics.com/",
+			"tag": "bsd-robotics",
+			"title": "Software Developer",
+			"yearFrom": 2024,
+			"yearTo": 2024
+		},
+		{
+			"colour": "#FF6000",
+			"company": "Brisbane Roar FC",
+			"desc": "",
+			"link": "https://brisbaneroar.com.au/",
+			"tag": "brisbane-roar",
+			"title": "Recruitment Analyst",
+			"yearFrom": 2023,
+			"yearTo": 2024
+		},
+		{
+			"colour": "#24449A",
+			"company": "QUT Centre for Data Science",
+			"desc": "",
+			"link": "https://www.qut.edu.au/research/centre-for-data-science",
+			"tag": "qut-data",
+			"title": "Vacation Researcher",
+			"yearFrom": 2023,
+			"yearTo": 2023
+		},
+		{
+			"colour": "#EE1A1A",
+			"company": "Melbourne Knights FC",
+			"desc": "",
+			"link": "https://www.melbourneknights.com.au/",
+			"tag": "melbourne-knights",
+			"title": "Performance Analyst",
+			"yearFrom": 2023,
+			"yearTo": 2023
+		},
+		{
+			"colour": "#BF0F0F",
+			"company": "Olympic FC",
+			"desc": "",
+			"link": "https://olympicfc.com.au/",
+			"tag": "olympic-fc",
+			"title": "Performance Analyst",
+			"yearFrom": 2020,
+			"yearTo": 2023
+		}
+	]
+}

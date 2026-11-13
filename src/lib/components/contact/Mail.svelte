@@ -53,7 +53,7 @@
 	}
 
 	.header {
-		height: 3vh;
+		height: 5%;
 		background-color: #f0f4f9;
 		border-top-left-radius: 10px;
 		border-top-right-radius: 10px;
@@ -62,7 +62,7 @@
 	.header h3 {
 		font-size: 0.9rem;
 		font-weight: 500;
-		padding: 0.3rem 0.8rem 0;
+		padding: 0.4rem 0.8rem;
 	}
 
 	.email-content {

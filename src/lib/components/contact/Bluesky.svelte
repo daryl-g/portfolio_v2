@@ -1,10 +1,5 @@
 <div class="social-media">
-	<div class="cover-image">
-		<img
-			src="https://dgouilard5.wordpress.com/wp-content/uploads/2026/11/20250708_1823281-e1794206988715.webp"
-			alt="Blue light orbs and a single red light orb hovering above the trees"
-		/>
-	</div>
+	<div class="cover-image"></div>
 	<div class="avatar">
 		<img
 			src="https://dgouilard5.wordpress.com/wp-content/uploads/2026/11/bafkreidyzjmxmrtt2gpnqa7nqb6z2t7xruifzt4ftdiwrcxmnzavdzigvu.webp"
@@ -50,25 +45,17 @@
 	.social-media {
 		position: relative;
 		width: 100%;
-		height: 70%;
+		height: 100%;
 		background-color: #151d28;
 		border-radius: inherit;
 		font-family: 'Inter', system-ui, sans-serif;
 	}
 
 	.cover-image {
-		overflow: hidden;
 		height: 35%;
+		background-color: #1c2736;
 		border-top-left-radius: 20px;
 		border-top-right-radius: 20px;
-	}
-
-	.cover-image img {
-		display: block;
-		width: 100%;
-		height: 130%;
-		object-fit: cover;
-		object-position: center bottom;
 	}
 
 	.avatar {
@@ -92,6 +79,7 @@
 	}
 
 	.content {
+		height: fit-content;
 		padding-bottom: 1rem;
 	}
 
