@@ -46,7 +46,7 @@
 		display: inherit;
 		flex-direction: inherit;
 		text-align: center;
-		font-family: 'Source Serif 4', sans-serif;
+		font-family: 'Roboto Slab', sans-serif;
 		color: #ff4499;
 		font-size: 1.5rem;
 		font-weight: 500;

@@ -45,15 +45,18 @@
 	.social-media {
 		position: relative;
 		width: 100%;
-		height: 100%;
+		height: fit-content;
 		background-color: #151d28;
 		border-radius: inherit;
 		font-family: 'Inter', system-ui, sans-serif;
 	}
 
 	.cover-image {
-		height: 35%;
-		background-color: #1c2736;
+		width: 100%;
+		aspect-ratio: 4 / 1;
+		background-image: url('https://dgouilard5.wordpress.com/wp-content/uploads/2026/11/lfndtoirttvx.jpg');
+		background-size: cover;
+		background-position: center;
 		border-top-left-radius: 20px;
 		border-top-right-radius: 20px;
 	}
@@ -79,7 +82,6 @@
 	}
 
 	.content {
-		height: fit-content;
 		padding-bottom: 1rem;
 	}
 

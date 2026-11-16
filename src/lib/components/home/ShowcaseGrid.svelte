@@ -83,7 +83,7 @@
 	}
 
 	.showcase-grid p {
-		font-family: 'Source Serif 4', sans-serif;
+		font-family: 'Roboto Slab', sans-serif;
 		font-size: 2rem;
 		font-weight: 500;
 		text-align: center;

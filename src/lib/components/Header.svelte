@@ -39,7 +39,7 @@
 
 	.title {
 		text-decoration: none;
-		font-family: 'Source Serif 4', sans-serif;
+		font-family: 'Roboto Slab', sans-serif;
 		font-weight: 500;
 		font-size: 1.5rem;
 		color: #e0af68;
