@@ -17,8 +17,8 @@
 			"link": "https://entaingroup.com.au/",
 			"tag": "entain-anz",
 			"title": "Data Scientist",
-			"yearFrom": 2024,
-			"yearTo": 2026
+			"yearFrom": 2024.5,
+			"yearTo": 2026.5
 		},
 		{
 			"colour": "#FEB81C",
@@ -27,8 +27,8 @@
 			"link": "https://footballaustralia.com.au/",
 			"tag": "football-australia",
 			"title": "Data Specialist",
-			"yearFrom": 2024,
-			"yearTo": 2025
+			"yearFrom": 2024.5,
+			"yearTo": 2025.5
 		},
 		{
 			"colour": "#ED3126",
@@ -38,7 +38,7 @@
 			"tag": "bsd-robotics",
 			"title": "Software Developer",
 			"yearFrom": 2024,
-			"yearTo": 2024
+			"yearTo": 2025
 		},
 		{
 			"colour": "#FF6000",
@@ -47,8 +47,8 @@
 			"link": "https://brisbaneroar.com.au/",
 			"tag": "brisbane-roar",
 			"title": "Recruitment Analyst",
-			"yearFrom": 2023,
-			"yearTo": 2024
+			"yearFrom": 2023.5,
+			"yearTo": 2024.5
 		},
 		{
 			"colour": "#24449A",
@@ -56,9 +56,9 @@
 			"desc": "",
 			"link": "https://www.qut.edu.au/research/centre-for-data-science",
 			"tag": "qut-data",
-			"title": "Vacation Researcher",
-			"yearFrom": 2023,
-			"yearTo": 2023
+			"title": "Data Researcher",
+			"yearFrom": 2023.5,
+			"yearTo": 2024.5
 		},
 		{
 			"colour": "#EE1A1A",
@@ -68,7 +68,7 @@
 			"tag": "melbourne-knights",
 			"title": "Performance Analyst",
 			"yearFrom": 2023,
-			"yearTo": 2023
+			"yearTo": 2024
 		},
 		{
 			"colour": "#BF0F0F",

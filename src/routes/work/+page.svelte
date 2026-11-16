@@ -1,10 +1,8 @@
 <script lang="ts">
-	// List of previous experience
-	import experiences from '../../lib/data/experiences_list.json';
-
 	// Custom component
 	import Divider from '$lib/components/Divider.svelte';
 	import Timeline from '$lib/components/work/Timeline.svelte';
+	import Polygon from '$lib/components/work/Polygon.svelte';
 </script>
 
 <div class="experience-content">
@@ -28,9 +26,7 @@
 		</div>
 	</div>
 	<div class="polygon-and-stars">
-		<div class="experience-polygon">
-			<span>.</span>
-		</div>
+		<Polygon />
 		<Divider thickness={'1px'} />
 		<div class="experience-stars">
 			<span>.</span>
@@ -88,6 +84,14 @@
 		font-size: 1.1rem;
 		font-weight: 500;
 		cursor: pointer;
+		transition:
+			background-color 180ms ease,
+			color 180ms ease;
+	}
+
+	.cv-redirect button:hover {
+		background-color: transparent;
+		color: #bb96f7;
 	}
 
 	.cv-redirect span {

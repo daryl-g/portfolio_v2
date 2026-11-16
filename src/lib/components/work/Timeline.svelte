@@ -33,7 +33,7 @@
 				{#each experiences.experiences as work}
 					{@const endYear = work.yearTo === '' ? currentYear + 1 : Number(work.yearTo)}
 					{@const startColumn = (work.yearFrom - startYear) * 2 + 1}
-					{@const endColumn = (endYear - startYear + 1) * 2 + 1}
+					{@const endColumn = (endYear - startYear) * 2 + 1}
 
 					<div
 						class="{work.tag}-pod company-pod"
