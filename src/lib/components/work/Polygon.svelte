@@ -2,13 +2,13 @@
 	// Ring values
 	const rings: {
 		value: number; // Stars instead of arbitrary percentiles
-		color: string; // Follows Football Manager's colour scheme
+		colour: string; // Follows Football Manager's colour scheme
 	}[] = [
-		{ value: 1, color: '#b70005' },
-		{ value: 2, color: '#c97300' },
-		{ value: 3, color: '#d0a000' },
-		{ value: 4, color: '#7dae00' },
-		{ value: 5, color: '#00a83f' }
+		{ value: 1, colour: '#f7768e' },
+		{ value: 2, colour: '#ff9e64' },
+		{ value: 3, colour: '#d0a000' },
+		{ value: 4, colour: '#9ece6a' },
+		{ value: 5, colour: '#00a83f' }
 	];
 
 	// Some constant values
@@ -46,7 +46,7 @@
 		<title id="radar-title">Attributes Radar</title>
 
 		{#each [...rings].reverse() as ring}
-			<polygon points={polygonPoints(Array(metricsNo).fill(ring.value * 20))} fill={ring.color} />
+			<polygon points={polygonPoints(Array(metricsNo).fill(ring.value * 20))} fill={ring.colour} />
 		{/each}
 	</svg>
 </div>
