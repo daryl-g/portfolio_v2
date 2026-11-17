@@ -1,6 +1,6 @@
 <script lang="ts">
 	// List of blog articles
-	import articles from '../../data/articles_list.json';
+	import articles from '#lib/data/articles_list.json';
 </script>
 
 <div class="blog-component">

@@ -3,7 +3,7 @@
 	import Nav from '#lib/components/nav/Nav.svelte';
 
 	// Lists of social links
-	import links from '../data/footer_socials.json';
+	import links from '#lib/data/footer_socials.json';
 </script>
 
 <header class="header-content">

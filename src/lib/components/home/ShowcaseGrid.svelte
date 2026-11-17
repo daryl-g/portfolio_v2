@@ -3,11 +3,11 @@
 	// after I realised they can be a single component while still serving multiple purposes.
 
 	// Lists of showcase images and properties
-	import images from '../../data/home_showcase.json';
-	import design_images from '../../data/design_images.json';
+	import images from '#lib/data/home_showcase.json';
+	import design_images from '#lib/data/design_images.json';
 
 	// Custom component
-	import Slideshow from '../Slideshow.svelte';
+	import Slideshow from '#lib/components/Slideshow.svelte';
 </script>
 
 <div class="showcase-grid">

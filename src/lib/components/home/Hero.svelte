@@ -3,7 +3,7 @@
 	// and the ShowcaseGrid because the previous Hero section looks very simple imo
 
 	// Custom component
-	import TextCarousel from './TextCarousel.svelte';
+	import TextCarousel from '#lib/components/home/TextCarousel.svelte';
 </script>
 
 <div class="hero">

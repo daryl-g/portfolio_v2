@@ -1,6 +1,6 @@
 <script lang="ts">
 	// List of previous experience
-	import experiences from '../../data/experiences_list.json';
+	import experiences from '#lib/data/experiences_list.json';
 
 	// Calculate starting and ending years for grid
 	const startYear: number = Math.min(...experiences.experiences.map((work) => work.yearFrom));

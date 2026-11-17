@@ -35,8 +35,6 @@
 	</ul>
 </nav>
 
-<NavBorgor />
-
 <style>
 	/* Desktop nav */
 	.default-nav {

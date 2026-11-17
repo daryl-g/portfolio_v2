@@ -7,7 +7,7 @@
 	import Divider from './Divider.svelte';
 
 	// Lists of links
-	import links from '../data/footer_socials.json';
+	import links from '#lib/data/footer_socials.json';
 </script>
 
 <footer class="footer">
