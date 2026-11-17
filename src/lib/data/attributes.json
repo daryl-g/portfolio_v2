@@ -1,0 +1,60 @@
+{
+	"Programming": [
+		{ "skill": "Python", "stars": 5 },
+		{ "skill": "JavaScript/TypeScript", "stars": 4 },
+		{ "skill": "HTML & CSS", "stars": 4 },
+		{ "skill": "C#", "stars": 3 },
+		{ "skill": "C++", "stars": 2 }
+	],
+	"AI": [
+		{ "skill": "Claude", "stars": 4 },
+		{ "skill": "ChatGPT", "stars": 3 },
+		{ "skill": "Self-host AI", "stars": 3 },
+		{ "skill": "Predictive models", "stars": 3 },
+		{ "skill": "Computer vision", "stars": 2 },
+		{ "skill": "Language models", "stars": 2 }
+	],
+	"Cloud & Automation": [
+		{ "skill": "Kubernetes", "stars": 3 },
+		{ "skill": "Grafana", "stars": 3 },
+		{ "skill": "GitHub Actions", "stars": 3 },
+		{ "skill": "Amazon Web Services", "stars": 3 },
+		{ "skill": "Microsoft Azure", "stars": 2 }
+	],
+	"Data Science": [
+		{ "skill": "Pandas & NumPy", "stars": 5 },
+		{ "skill": "Streamlit", "stars": 5 },
+		{ "skill": "Matplotlib", "stars": 4 },
+		{ "skill": "R", "stars": 4 },
+		{ "skill": "MySQL & PostgreSQL", "stars": 4 },
+		{ "skill": "Tableau", "stars": 2 },
+		{ "skill": "Power BI", "stars": 2 }
+	],
+	"Football Analysis": [
+		{ "skill": "Telestration", "stars": 5 },
+		{ "skill": "Clips editing", "stars": 5 },
+		{ "skill": "Metrica Play", "stars": 4 },
+		{ "skill": "Microsoft PowerPoint", "stars": 4 },
+		{ "skill": "Hudl Sportcode", "stars": 2 }
+	],
+	"Football Data": [
+		{ "skill": "Opta", "stars": 4 },
+		{ "skill": "Statsbomb", "stars": 4 },
+		{ "skill": "SkillCorner", "stars": 3 },
+		{ "skill": "Wyscout", "stars": 3 },
+		{ "skill": "Tracking data", "stars": 3 }
+	],
+	"Graphic & UI Design": [
+		{ "skill": "Microsoft PowerPoint", "stars": 4 },
+		{ "skill": "Adobe Photoshop", "stars": 3 },
+		{ "skill": "Figma", "stars": 3 },
+		{ "skill": "GIMP", "stars": 3 },
+		{ "skill": "Adobe InDesign", "stars": 2 }
+	],
+	"Language": [
+		{ "skill": "Vietnamese", "stars": 5 },
+		{ "skill": "English", "stars": 4 },
+		{ "skill": "German", "stars": 2 },
+		{ "skill": "Japanese", "stars": 1 }
+	]
+}

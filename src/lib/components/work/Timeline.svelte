@@ -60,7 +60,9 @@
 
 	.timeline-graph {
 		position: relative;
-		height: 98%;
+		box-sizing: border-box;
+		min-height: 0;
+		height: calc(100% - 1rem);
 		width: 100%;
 		min-width: 700px;
 		margin-top: 1rem;
@@ -138,12 +140,6 @@
 
 	/* Responsive layout */
 	@media (max-width: 767px) {
-		.timeline-graph {
-			height: 115%;
-		}
-		.timeline-pods {
-			overflow-y: visible;
-		}
 		.year-gridline span {
 			font-size: 0.85rem;
 			margin-left: -1.5rem;

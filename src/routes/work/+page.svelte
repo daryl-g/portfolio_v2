@@ -1,4 +1,13 @@
 <script lang="ts">
+	// List of attributes
+	import attributes from '../../lib/data/attributes.json';
+
+	// Category selection
+	type Category = keyof typeof attributes;
+
+	let selectedCategory = $state<Category>(Object.keys(attributes)[0] as Category);
+	let selectedSkills = $derived(attributes[selectedCategory]);
+
 	// Custom component
 	import Divider from '$lib/components/Divider.svelte';
 	import Timeline from '$lib/components/work/Timeline.svelte';
@@ -26,10 +35,34 @@
 		</div>
 	</div>
 	<div class="polygon-and-stars">
-		<Polygon />
+		<Polygon {selectedCategory} onCategorySelect={(category) => (selectedCategory = category)} />
 		<Divider thickness={'1px'} />
 		<div class="experience-stars">
-			<span>.</span>
+			<h2>{selectedCategory}</h2>
+			<ul>
+				{#each selectedSkills as skill}
+					<li>
+						<p>{skill.skill}</p>
+						<span class="skill-rating" role="img" aria-label={`${skill.stars} out of 5 stars`}>
+							{#each Array.from({ length: 5 }, (_, index) => index) as index}
+								<span
+									class="material-symbols-outlined"
+									class:filled={index < skill.stars}
+									aria-hidden="true"
+								>
+									star
+								</span>
+							{/each}
+						</span>
+					</li>
+					<Divider
+						startColor={'#c0c0c01a'}
+						middleColor={'#c0c0c01a'}
+						endColor={'#c0c0c01a'}
+						thickness={'1px'}
+					/>
+				{/each}
+			</ul>
 		</div>
 	</div>
 </div>
@@ -97,6 +130,54 @@
 	.cv-redirect span {
 		font-size: 1.6rem;
 		margin-left: 0.2rem;
+	}
+
+	/* Stars styling */
+	.experience-stars {
+		margin: 1rem 1.5rem;
+	}
+
+	.experience-stars h2 {
+		color: #bb96f7;
+		font-family: 'Roboto Slab', 'Open Sans', system-ui, sans-serif;
+		font-size: 1.6rem;
+		font-weight: 700;
+		margin-bottom: 0.5rem;
+	}
+
+	.experience-stars ul {
+		display: flex;
+		flex-direction: column;
+	}
+
+	.experience-stars li {
+		display: flex;
+		flex-direction: row;
+		justify-content: space-between;
+		color: #fff;
+		font-size: 1rem;
+		margin-top: 0.5rem;
+		margin-bottom: 0.5rem;
+	}
+
+	.experience-stars p {
+		font-weight: 500;
+	}
+
+	.skill-rating {
+		display: inline-flex;
+		gap: 0.1rem;
+	}
+
+	.skill-rating .material-symbols-outlined {
+		color: #c0c0c066;
+		font-size: 1.3rem;
+		font-variation-settings: 'FILL' 0;
+	}
+
+	.skill-rating .filled {
+		color: #e0af68;
+		font-variation-settings: 'FILL' 1;
 	}
 
 	/* Responsive layout */
