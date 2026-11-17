@@ -1,8 +1,8 @@
 <script lang="ts">
 	// Custom components
-	import Hero from '$lib/components/home/Hero.svelte';
-	import Blog from '$lib/components/home/Blog.svelte';
-	import ShowcaseGrid from '$lib/components/home/ShowcaseGrid.svelte';
+	import Hero from '#lib/components/home/Hero.svelte';
+	import Blog from '#lib/components/home/Blog.svelte';
+	import ShowcaseGrid from '#lib/components/home/ShowcaseGrid.svelte';
 </script>
 
 <div class="home-container">

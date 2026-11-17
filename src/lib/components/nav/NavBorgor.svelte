@@ -1,6 +1,4 @@
 <script lang="ts">
-	import { toggle } from 'flowbite-svelte';
-
 	// Check open state of the nav borgor
 	let isOpen = $state(false);
 

@@ -1,8 +1,8 @@
 <script lang="ts">
 	// Custom components
-	import Discord from '$lib/components/contact/Discord.svelte';
-	import Mail from '$lib/components/contact/Mail.svelte';
-	import Bluesky from '$lib/components/contact/Bluesky.svelte';
+	import Discord from '#lib/components/contact/Discord.svelte';
+	import Mail from '#lib/components/contact/Mail.svelte';
+	import Bluesky from '#lib/components/contact/Bluesky.svelte';
 </script>
 
 <div class="contact-content">

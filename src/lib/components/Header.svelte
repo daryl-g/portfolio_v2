@@ -1,6 +1,6 @@
 <script lang="ts">
 	// Custom components
-	import Nav from '$lib/components/nav/Nav.svelte';
+	import Nav from '#lib/components/nav/Nav.svelte';
 
 	// Lists of social links
 	import links from '../data/footer_socials.json';

@@ -1,6 +1,6 @@
 <script lang="ts">
 	// Custom component
-	import ShowcaseHeader from '$lib/components/showcase/ShowcaseHeader.svelte';
+	import ShowcaseHeader from '#lib/components/showcase/ShowcaseHeader.svelte';
 </script>
 
 <div class="football-content">

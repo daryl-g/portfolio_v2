@@ -1,6 +1,6 @@
 <script lang="ts">
 	// List of attributes
-	import attributes from '../../lib/data/attributes.json';
+	import attributes from '#lib/data/attributes.json';
 
 	// Category selection
 	type Category = keyof typeof attributes;
@@ -9,9 +9,9 @@
 	let selectedSkills = $derived(attributes[selectedCategory]);
 
 	// Custom component
-	import Divider from '$lib/components/Divider.svelte';
-	import Timeline from '$lib/components/work/Timeline.svelte';
-	import Polygon from '$lib/components/work/Polygon.svelte';
+	import Divider from '#lib/components/Divider.svelte';
+	import Timeline from '#lib/components/work/Timeline.svelte';
+	import Polygon from '#lib/components/work/Polygon.svelte';
 </script>
 
 <div class="experience-content">

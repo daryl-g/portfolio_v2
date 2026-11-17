@@ -1,10 +1,10 @@
 <script lang="ts">
 	// Default imports
 	import './layout.css';
-	import favicon from '$lib/assets/favicon.jpg';
+	import favicon from '#lib/assets/favicon.jpg';
 
 	// Custom component imports
-	import Header from '$lib/components/Header.svelte';
+	import Header from '#lib/components/Header.svelte';
 
 	// Transitions
 	import { fly } from 'svelte/transition';
