@@ -21,6 +21,7 @@
 		{ "skill": "Grafana", "stars": 3 },
 		{ "skill": "GitHub Actions", "stars": 3 },
 		{ "skill": "Amazon Web Services", "stars": 3 },
+		{ "skill": "Snowflake", "stars": 3 },
 		{ "skill": "Microsoft Azure", "stars": 2 }
 	],
 	"Data Science": [
@@ -48,9 +49,9 @@
 	],
 	"Graphic & UI Design": [
 		{ "skill": "Microsoft PowerPoint", "stars": 4 },
-		{ "skill": "Adobe Photoshop", "stars": 3 },
 		{ "skill": "Figma", "stars": 3 },
 		{ "skill": "GIMP", "stars": 3 },
+		{ "skill": "Adobe Photoshop", "stars": 2 },
 		{ "skill": "Adobe InDesign", "stars": 2 }
 	],
 	"Language": [

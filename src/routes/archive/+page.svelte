@@ -48,7 +48,7 @@
 		position: relative;
 		isolation: isolate;
 		overflow: hidden;
-		width: 95dvw;
+		width: 85dvw;
 		height: 90dvh;
 		margin-top: 3rem;
 		margin-inline: auto;
