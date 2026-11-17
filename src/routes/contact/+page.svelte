@@ -35,8 +35,10 @@
 		}
 		.contact-grid {
 			display: grid;
-			grid-template-rows: repeat(2, auto);
-			grid-template-columns: repeat(2, 1fr);
+			grid-template:
+				'discord discord' auto
+				'mail bluesky' auto
+				/ minmax(0, 1fr) minmax(0, 1fr);
 			width: 50dvw;
 			min-height: 95dvh;
 		}

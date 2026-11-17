@@ -47,6 +47,7 @@
 <style>
 	/* Message box styling */
 	.contact-message {
+		grid-area: discord;
 		display: flex;
 		flex-direction: column;
 		min-height: 2.75rem;

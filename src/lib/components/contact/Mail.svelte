@@ -33,6 +33,7 @@
 
 <style>
 	.contact-email {
+		grid-area: mail;
 		display: flex;
 		flex-direction: column;
 		height: fit-content;

@@ -85,7 +85,8 @@
 	/* Gridline styling */
 	.year-gridline {
 		display: flex;
-		flex-direction: column-reverse;
+		flex-direction: column;
+		justify-content: flex-end;
 		border-left: 1px solid #c0c0c026;
 		padding: 0.5rem;
 		color: #c0c0c0;
@@ -110,6 +111,7 @@
 		grid-auto-rows: max-content;
 		gap: 1.5rem;
 		overflow-y: auto;
+		scrollbar-gutter: stable;
 	}
 
 	.company-pod {
@@ -128,6 +130,7 @@
 		font-family: 'Roboto Slab', 'Noto Sans', system-ui, sans-serif;
 		font-weight: 500;
 		line-height: 1.6;
+		min-inline-size: 0;
 		text-align: center;
 	}
 

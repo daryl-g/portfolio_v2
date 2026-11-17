@@ -19,6 +19,9 @@
 
 <style>
 	.home-container {
+		display: flex;
+		flex-direction: column;
+		gap: 1rem;
 		width: 95%;
 		margin-inline: auto;
 		margin-top: 3.5rem;
@@ -36,25 +39,21 @@
 	@media (min-width: 768px) {
 		.home-container {
 			display: grid;
-			grid-template-rows: repeat(2, auto);
-			grid-template-columns: 1.5fr 1fr;
+			grid-template:
+				'hero blog' auto
+				'projects blog' auto
+				/ 1.5fr 1fr;
 			gap: 2rem 3rem;
 			height: 90dvh;
-			max-height: 90dvh;
+		}
+		.hero-section {
+			grid-area: hero;
+		}
+		.projects-showcase {
+			grid-area: projects;
 		}
 		.blog {
-			grid-column: 2;
-			grid-row: 1 / span 2;
-		}
-	}
-	@media (max-width: 767px) {
-		.home-container {
-			display: flex;
-			flex-direction: column;
-			gap: 1rem;
-		}
-		.blog {
-			grid-row: 3;
+			grid-area: blog;
 		}
 	}
 </style>

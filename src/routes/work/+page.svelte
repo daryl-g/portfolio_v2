@@ -69,6 +69,8 @@
 
 <style>
 	.experience-content {
+		display: flex;
+		flex-direction: column;
 		gap: 1rem;
 		width: 95dvw;
 		margin-top: 2.5rem;
@@ -103,7 +105,7 @@
 		display: flex;
 		flex-direction: row;
 		width: 95%;
-		justify-content: flex-end;
+		justify-content: flex-start;
 		margin-bottom: 1rem;
 		margin-inline: auto;
 	}
@@ -184,17 +186,18 @@
 	@media (min-width: 768px) {
 		.experience-content {
 			display: grid;
-			grid-template-columns: 1.5fr 1fr;
-			grid-template-rows: auto;
+			grid-template:
+				'timeline attributes' auto
+				/ 1.5fr 1fr;
 		}
-	}
-	@media (max-width: 767px) {
-		.experience-content {
-			display: flex;
-			flex-direction: column;
+		.experience-timeline {
+			grid-area: timeline;
+		}
+		.polygon-and-stars {
+			grid-area: attributes;
 		}
 		.experience-controls {
-			justify-content: flex-start;
+			justify-content: flex-end;
 		}
 	}
 </style>

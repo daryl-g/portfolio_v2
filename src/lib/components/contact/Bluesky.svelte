@@ -43,6 +43,7 @@
 
 <style>
 	.social-media {
+		grid-area: bluesky;
 		position: relative;
 		width: 100%;
 		height: fit-content;

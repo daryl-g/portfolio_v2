@@ -34,7 +34,7 @@
 <style>
 	/* Global layout styling */
 	:global(html, body) {
-		height: 100vh;
+		height: 100dvh;
 		background: linear-gradient(45deg, #0a0022 30%, #1a163a 100%);
 		background-size: 100% 100%;
 		font-family: 'Noto Sans', 'Open Sans', sans-serif;
@@ -43,8 +43,7 @@
 	}
 
 	.portfolio {
-		height: 99vh;
-		max-height: 99vh;
+		max-height: 99dvh;
 		display: flex;
 		flex-direction: column;
 		position: relative;
