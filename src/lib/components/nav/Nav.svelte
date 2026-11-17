@@ -11,6 +11,12 @@
 		{ label: 'Contact', href: '/contact' },
 		{ label: 'Archive', href: '/archive' }
 	]);
+
+	// Check which page is active
+	function isActive(href: string): boolean {
+		const pathname: string = page.url.pathname;
+		return pathname === href || pathname.startsWith(`${href}/`);
+	}
 </script>
 
 <nav class="default-nav">
@@ -19,8 +25,8 @@
 			<li>
 				<a
 					href={item.href}
-					class:active={page.url.pathname === item.href}
-					aria-current={page.url.pathname === item.href ? 'page' : undefined}
+					class:active={isActive(item.href)}
+					aria-current={isActive(item.href) ? 'page' : undefined}
 				>
 					{item.label}
 				</a>

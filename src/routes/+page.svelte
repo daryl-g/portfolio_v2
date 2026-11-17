@@ -39,8 +39,8 @@
 			grid-template-rows: repeat(2, auto);
 			grid-template-columns: 1.5fr 1fr;
 			gap: 2rem 3rem;
-			height: 90vh;
-			max-height: 90vh;
+			height: 90dvh;
+			max-height: 90dvh;
 		}
 		.blog {
 			grid-column: 2;

@@ -151,5 +151,12 @@
 			grid-template-columns: auto;
 			grid-template-rows: repeat(4, 24%);
 		}
+		.showcase-grid span {
+			font-size: 3rem;
+		}
+
+		.showcase-grid p {
+			font-size: 1.25rem;
+		}
 	}
 </style>

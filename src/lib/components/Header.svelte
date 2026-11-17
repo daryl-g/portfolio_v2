@@ -102,13 +102,13 @@
 	/* Responsive layout */
 	@media (min-width: 1280px) {
 		.header-content {
-			width: 60vw;
+			width: 60dvw;
 		}
 	}
 
 	@media (max-width: 1279px) {
 		.header-content {
-			width: 90vw;
+			width: 90dvw;
 		}
 	}
 </style>

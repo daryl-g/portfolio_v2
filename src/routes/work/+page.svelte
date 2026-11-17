@@ -71,7 +71,7 @@
 	.experience-content {
 		display: grid;
 		gap: 1rem;
-		width: 95vw;
+		width: 95dvw;
 		margin-top: 2.5rem;
 		margin-inline: auto;
 		border-radius: 20px;
@@ -81,7 +81,7 @@
 	.polygon-and-stars {
 		display: flex;
 		flex-direction: column;
-		height: 90vh;
+		height: 90dvh;
 		background-color: #0a002bcc;
 		border-radius: inherit;
 		overflow-y: auto;

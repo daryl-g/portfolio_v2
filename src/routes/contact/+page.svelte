@@ -34,12 +34,12 @@
 	/* Responsive layout */
 	@media (min-width: 1080px) {
 		.contact-content {
-			width: 80vw;
+			width: 80dvw;
 			margin-inline: auto;
 		}
 		.contact-grid {
-			width: 50vw;
-			min-height: 95vh;
+			width: 50dvw;
+			min-height: 95dvh;
 			grid-template-rows: repeat(2, auto);
 			grid-template-columns: repeat(2, 1fr);
 		}
