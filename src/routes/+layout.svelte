@@ -35,8 +35,8 @@
 	/* Global layout styling */
 	:global(html, body) {
 		height: 100vh;
-		background: linear-gradient(0deg, #0a0022 80%, #01315f 100%);
-		background-size: 200% 100%;
+		background: linear-gradient(45deg, #0a0022 30%, #1a163a 100%);
+		background-size: 100% 100%;
 		font-family: 'Noto Sans', 'Open Sans', sans-serif;
 		margin: 0;
 		padding: 0;
