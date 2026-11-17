@@ -4,6 +4,8 @@
 		{ "skill": "JavaScript/TypeScript", "stars": 4 },
 		{ "skill": "HTML & CSS", "stars": 4 },
 		{ "skill": "C#", "stars": 3 },
+		{ "skill": "Bash/CLI", "stars": 3 },
+		{ "skill": "Golang", "stars": 3 },
 		{ "skill": "C++", "stars": 2 }
 	],
 	"AI": [
