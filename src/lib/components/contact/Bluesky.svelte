@@ -61,6 +61,22 @@
 		border-top-right-radius: 20px;
 	}
 
+	@media (max-width: 420px) {
+		.cover-image {
+			aspect-ratio: 3 / 1;
+		}
+	}
+	@media (min-width: 421px) {
+		.cover-image {
+			aspect-ratio: 8 / 1;
+		}
+	}
+	@media (min-width: 1024px) {
+		.cover-image {
+			aspect-ratio: 4 / 1;
+		}
+	}
+
 	.avatar {
 		position: absolute;
 		top: 35%;

@@ -20,15 +20,11 @@
 	}
 
 	.contact-grid {
-		display: grid;
-		border-radius: 20px;
-	}
-
-	.contact-grid {
 		flex: 1;
 		gap: 1rem;
 		align-content: center;
 		margin-inline: auto;
+		border-radius: 20px;
 	}
 
 	/* Responsive layout */
@@ -38,18 +34,19 @@
 			margin-inline: auto;
 		}
 		.contact-grid {
-			width: 50dvw;
-			min-height: 95dvh;
+			display: grid;
 			grid-template-rows: repeat(2, auto);
 			grid-template-columns: repeat(2, 1fr);
+			width: 50dvw;
+			min-height: 95dvh;
 		}
 	}
 	@media (max-width: 1079px) {
 		.contact-grid {
+			display: flex;
+			flex-direction: column;
 			width: 90%;
 			margin-top: 3rem;
-			grid-template-rows: repeat(3, auto);
-			grid-template-columns: auto;
 		}
 	}
 </style>

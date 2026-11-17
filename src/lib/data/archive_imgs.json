@@ -1,0 +1,30 @@
+[
+	{
+		"link": "https://dgouilard5.wordpress.com/wp-content/uploads/2026/11/old.png",
+		"alt": "First version of my portfolio",
+		"desc": "The first version of my portfolio, made using Wordpress website maker and attaching several components together. It was never perfect because it did not take a lot of effort to make, but it served me well for about 3 years or so.",
+		"year": 2023,
+		"version": "1.0"
+	},
+	{
+		"link": "https://dgouilard5.wordpress.com/wp-content/uploads/2026/11/demo_1.webp",
+		"alt": "First iteration (version 1.1) of the new portfolio",
+		"desc": "The first layout that I considered for this portfolio. This layout follows the conventional website layout, with the hero at the top and sub-sections below it. I wasn't happy with this version because it didn't feel unique and looked quite similar to every other portfolios that I took inspiration from.",
+		"year": 2026,
+		"version": "1.1"
+	},
+	{
+		"link": "https://dgouilard5.wordpress.com/wp-content/uploads/2026/11/demo_2.webp",
+		"alt": "Second iteration (version 1.2) of the new portfolio",
+		"desc": "After viewing some portfolio inspirations, I came up with this version and it was the version that I stuck with the longest during development...until I was once again not happy because this layout felt too much like a copy of a few portfolios that I was inspired by.",
+		"year": 2026,
+		"version": "1.2"
+	},
+	{
+		"link": "https://dgouilard5.wordpress.com/wp-content/uploads/2026/11/demo_3.webp",
+		"alt": "Third iteration (version 1.3) of the new portfolio",
+		"desc": "I attempted to change things up and make something that feels unique to me, and I ended up with this version. It felt too goofy to be a portfolio and the hero section didn't utilise space very well, so I quickly scrapped this version to find a different layout.",
+		"year": 2026,
+		"version": "1.3"
+	}
+]
