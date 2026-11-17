@@ -19,7 +19,6 @@
 
 <style>
 	.home-container {
-		display: grid;
 		width: 95%;
 		margin-inline: auto;
 		margin-top: 3.5rem;
@@ -36,6 +35,7 @@
 	/* Responsive */
 	@media (min-width: 768px) {
 		.home-container {
+			display: grid;
 			grid-template-rows: repeat(2, auto);
 			grid-template-columns: 1.5fr 1fr;
 			gap: 2rem 3rem;
@@ -49,8 +49,8 @@
 	}
 	@media (max-width: 767px) {
 		.home-container {
-			grid-template-rows: repeat(3, auto);
-			grid-template-columns: auto;
+			display: flex;
+			flex-direction: column;
 			gap: 1rem;
 		}
 		.blog {

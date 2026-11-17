@@ -122,7 +122,7 @@
 		box-sizing: border-box;
 		max-width: 100%;
 		min-width: 0;
-		overflow-wrap: anywhere;
+		overflow-wrap: break-word;
 		padding: 0.2rem 0.7rem;
 		border-radius: 10px;
 		font-family: 'Roboto Slab', 'Noto Sans', system-ui, sans-serif;
@@ -146,7 +146,12 @@
 		}
 		.company-pod h3 {
 			padding-inline: 0.35rem;
-			font-size: 0.85rem;
+		}
+	}
+	@media (max-width: 1647px) {
+		.company-pod h3 {
+			padding-inline: 0.35rem;
+			font-size: 0.8rem;
 		}
 	}
 </style>

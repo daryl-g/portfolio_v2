@@ -27,7 +27,7 @@
 
 	// Some constant values
 	const center: number = 150;
-	const radius: number = 100;
+	const radius: number = 65;
 	const categories = Object.keys(attributes) as Category[];
 	const metricsNo: number = categories.length;
 
@@ -61,7 +61,7 @@
 
 <div class="polygon-container">
 	<svg
-		viewBox="0 0 300 300"
+		viewBox="0 36 300 230"
 		role="img"
 		aria-labelledby="attributes-radar"
 		xmlns="http://www.w3.org/2000/svg"
@@ -80,9 +80,9 @@
 
 		{#each categories as category, index}
 			{@const vertex = point((radius * categoryScores[index]) / 100, index)}
-			{@const label = point(radius + 8, index)}
+			{@const label = point(radius + 10, index)}
 
-			<circle class="radar-point" cx={vertex.x} cy={vertex.y} r="3" />
+			<circle class="radar-point" cx={vertex.x} cy={vertex.y} r="2.5" />
 			<text
 				class="category-label"
 				class:active={selectedCategory === category}
@@ -104,25 +104,37 @@
 			</text>
 		{/each}
 	</svg>
+	<div class="category-list" aria-label="Attribute categories">
+		{#each categories as category}
+			<button
+				type="button"
+				class:active={selectedCategory === category}
+				aria-pressed={selectedCategory === category}
+				onclick={() => onCategorySelect(category)}
+			>
+				{category}
+			</button>
+		{/each}
+	</div>
 </div>
 
 <style>
 	svg {
 		display: block;
 		width: 100%;
-		height: 100%;
+		height: auto;
 	}
 
 	.polygon-container {
 		width: 100%;
-		height: 65%;
+		height: auto;
 		margin-inline: auto;
 	}
 
 	.skill-radar {
 		fill: none;
 		stroke: #004687;
-		stroke-width: 1.5;
+		stroke-width: 1.1;
 	}
 
 	.radar-point {
@@ -144,5 +156,46 @@
 		fill: #bb96f7;
 		font-size: 0.6rem;
 		font-weight: 800;
+	}
+
+	/* Category list to display for smaller screens */
+	.category-list {
+		display: none;
+	}
+
+	@media (max-width: 760px) {
+		.category-label {
+			font-size: 0.45rem;
+			user-select: none;
+			cursor: default;
+		}
+
+		.category-label.active {
+			font-size: 0.5rem;
+		}
+
+		.category-list {
+			display: grid;
+			grid-template-columns: repeat(2, minmax(0, 1fr));
+			gap: 0.5rem;
+			padding: 0.5rem;
+		}
+
+		.category-list button {
+			min-width: 0;
+			padding: 0.5rem;
+			color: #fff;
+			background: transparent;
+			border: 1px solid #ffffff40;
+			border-radius: 6px;
+			overflow-wrap: anywhere;
+			cursor: pointer;
+		}
+
+		.category-list button.active {
+			background-color: #bb96f7;
+			color: #0a002b;
+			border: none;
+		}
 	}
 </style>

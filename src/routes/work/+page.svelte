@@ -69,7 +69,6 @@
 
 <style>
 	.experience-content {
-		display: grid;
 		gap: 1rem;
 		width: 95dvw;
 		margin-top: 2.5rem;
@@ -134,7 +133,7 @@
 
 	/* Stars styling */
 	.experience-stars {
-		margin: 1rem 1.5rem;
+		margin: 0.5rem 1.5rem;
 	}
 
 	.experience-stars h2 {
@@ -167,6 +166,7 @@
 	.skill-rating {
 		display: inline-flex;
 		gap: 0.1rem;
+		user-select: none;
 	}
 
 	.skill-rating .material-symbols-outlined {
@@ -183,14 +183,15 @@
 	/* Responsive layout */
 	@media (min-width: 768px) {
 		.experience-content {
+			display: grid;
 			grid-template-columns: 1.5fr 1fr;
 			grid-template-rows: auto;
 		}
 	}
 	@media (max-width: 767px) {
 		.experience-content {
-			grid-template-columns: auto;
-			grid-template-rows: auto auto;
+			display: flex;
+			flex-direction: column;
 		}
 		.experience-controls {
 			justify-content: flex-start;
