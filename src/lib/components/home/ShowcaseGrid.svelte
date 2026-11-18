@@ -116,6 +116,22 @@
 	}
 
 	/* Background gradient for individual overlays */
+	.football-analysis-showcase-overlay {
+		grid-area: football;
+	}
+
+	.data-science-showcase-overlay {
+		grid-area: data;
+	}
+
+	.software-dev-showcase-overlay {
+		grid-area: dev;
+	}
+
+	.graphic-design-showcase-overlay {
+		grid-area: design;
+	}
+
 	.football-analysis-showcase-overlay:hover {
 		border-color: #ff4499;
 	}
@@ -135,8 +151,10 @@
 	/* Responsive layout */
 	@media (min-width: 768px) {
 		.showcase-grid {
-			grid-template-columns: repeat(2, 1fr);
-			grid-template-rows: repeat(2, 49%);
+			grid-template:
+				'football data' 49%
+				'dev design' 49%
+				/ 1fr 1fr;
 		}
 	}
 
@@ -148,8 +166,12 @@
 
 	@media (max-width: 767px) {
 		.showcase-grid {
-			grid-template-columns: auto;
-			grid-template-rows: repeat(4, 24%);
+			grid-template:
+				'football' 24%
+				'data' 24%
+				'dev' 24%
+				'design' 24%
+				/ auto;
 		}
 		.showcase-grid span {
 			font-size: 3rem;
