@@ -23,13 +23,15 @@
 
 <style>
 	.divider {
+		width: 100%;
+		margin: 0;
 		background: linear-gradient(
 			90deg,
 			var(--gradient-start) 4%,
 			var(--gradient-middle) 50%,
 			var(--gradient-end) 96%
 		);
-		height: var(--divider-thickness);
+		flex: 0 0 var(--divider-thickness);
 		border: 0;
 	}
 </style>

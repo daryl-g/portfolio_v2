@@ -89,7 +89,7 @@
 							startColor={'#c0c0c01a'}
 							middleColor={'#c0c0c01a'}
 							endColor={'#c0c0c01a'}
-							thickness={'1px'}
+							thickness={'2px'}
 						/>
 					{/if}
 				{/each}
@@ -104,8 +104,11 @@
 
 <style>
 	.football-content {
+		display: flex;
+		flex-direction: column;
 		width: 90dvw;
-		height: 90dvh;
+		height: 92dvh;
+		min-height: 0;
 		margin-inline: auto;
 	}
 
@@ -142,9 +145,11 @@
 	.section-content {
 		display: flex;
 		flex-direction: row;
-		height: fit-content;
+		flex: 1;
+		min-height: 0;
 		gap: 1rem;
 		padding: 1rem;
+		overflow: hidden;
 		background-color: #0a002bcc;
 		border-radius: 20px;
 	}
@@ -153,6 +158,7 @@
 		position: relative;
 		width: 70%;
 		object-fit: fill;
+		overflow-y: auto;
 	}
 
 	.video-player img {
@@ -179,9 +185,11 @@
 	}
 
 	.video-list {
-		width: 30%;
 		display: flex;
 		flex-direction: column;
+		width: 30%;
+		min-width: 0;
+		min-height: 0;
 		gap: 1rem;
 		margin-top: 1rem;
 		margin-right: 0.5rem;
