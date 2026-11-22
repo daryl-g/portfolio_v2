@@ -123,7 +123,8 @@
 			color 180ms ease;
 	}
 
-	.cv-redirect button:hover {
+	.cv-redirect button:hover,
+	.cv-redirect button:focus-within {
 		background-color: transparent;
 		color: #bb96f7;
 	}
