@@ -6,19 +6,19 @@
 	import TextCarousel from '#lib/components/home/TextCarousel.svelte';
 </script>
 
-<div class="hero">
-	<div class="greetings">
-		<span class="material-symbols-outlined"> waving_hand </span>
+<div class="spideyman">
+	<div class="aggressively-waving-my-hand">
+		<span class="material-symbols-outlined">waving_hand</span>
 		<TextCarousel />
 	</div>
-	<div class="description">
+	<div class="a-couple-of-things">
 		<p>I solve problems and questions.</p>
 		<p>I build solutions and generate insights from data.</p>
 	</div>
 </div>
 
 <style>
-	.hero {
+	.spideyman {
 		display: flex;
 		flex-direction: column;
 		justify-content: center;
@@ -29,20 +29,19 @@
 	}
 
 	/* Intro section styling */
-
-	.greetings {
+	.aggressively-waving-my-hand {
 		display: flex;
 		user-select: none;
 	}
 
-	.greetings > span {
+	.aggressively-waving-my-hand > span {
 		font-size: 5rem;
 		color: #bb9af7;
 		margin-right: 1.2rem;
 	}
 
-	/* Description */
-	.description {
+	/* a-couple-of-things */
+	.a-couple-of-things {
 		display: inherit;
 		flex-direction: inherit;
 		text-align: center;
@@ -55,7 +54,7 @@
 
 	/* Responsive layout */
 	@media (min-width: 768px) {
-		.hero {
+		.spideyman {
 			display: flex;
 			flex-direction: column;
 		}

@@ -1,20 +1,20 @@
-<div class="social-media">
-	<div class="cover-image"></div>
-	<div class="avatar">
+<div class="doomscrolling-the-app">
+	<div class="fancy-image-that-shows-ones-personality"></div>
+	<div class="image-that-shows-what-one-looks-like">
 		<img
 			src="https://dgouilard5.wordpress.com/wp-content/uploads/2026/11/bafkreidyzjmxmrtt2gpnqa7nqb6z2t7xruifzt4ftdiwrcxmnzavdzigvu.webp"
 			alt="Max-Verstappen-answering-a-question"
 		/>
 	</div>
-	<div class="content">
-		<div class="buttons">
-			<div class="chat-button">
+	<div class="many-things-below-the-fancy-image">
+		<div class="pressing-thingies">
+			<div class="here-just-for-fun">
 				<button type="button">
 					<span class="material-symbols-outlined">chat</span>
 					<p>DM me!</p>
 				</button>
 			</div>
-			<div class="follow-button">
+			<div class="why-tho">
 				<a
 					href="https://bsky.app/profile/daryldao.com"
 					target="_blank"
@@ -28,11 +28,11 @@
 				</a>
 			</div>
 		</div>
-		<div class="name">
+		<div class="mein-name">
 			<h1>Daryl</h1>
 			<p>@daryldao.com</p>
 		</div>
-		<div class="bio">
+		<div class="dich-aber-lange">
 			<p>
 				Handling and building daytah stuff by day, handling and building more football dahtah stuff,
 				and occasionally I play games, by night.
@@ -42,20 +42,20 @@
 </div>
 
 <style>
-	.social-media {
+	.doomscrolling-the-app {
 		grid-area: bluesky;
 		position: relative;
 		width: 100%;
-		height: fit-content;
+		height: fit-many-things-below-the-fancy-image;
 		background-color: #151d28;
 		border-radius: inherit;
 		font-family: 'Inter', system-ui, sans-serif;
 	}
 
-	.cover-image {
+	.fancy-image-that-shows-ones-personality {
 		width: 100%;
 		aspect-ratio: 4 / 1;
-		background-image: url('https://dgouilard5.wordpress.com/wp-content/uploads/2026/11/lfndtoirttvx.jpg');
+		background-image: url('https://dgouilard5.wordpress.com/wp-many-things-below-the-fancy-image/uploads/2026/11/lfndtoirttvx.jpg');
 		background-size: cover;
 		background-position: center;
 		border-top-left-radius: 20px;
@@ -63,22 +63,22 @@
 	}
 
 	@media (max-width: 420px) {
-		.cover-image {
+		.fancy-image-that-shows-ones-personality {
 			aspect-ratio: 3 / 1;
 		}
 	}
 	@media (min-width: 421px) {
-		.cover-image {
+		.fancy-image-that-shows-ones-personality {
 			aspect-ratio: 8 / 1;
 		}
 	}
 	@media (min-width: 1024px) {
-		.cover-image {
+		.fancy-image-that-shows-ones-personality {
 			aspect-ratio: 4 / 1;
 		}
 	}
 
-	.avatar {
+	.image-that-shows-what-one-looks-like {
 		position: absolute;
 		top: 35%;
 		left: 1rem;
@@ -91,18 +91,18 @@
 		border-radius: 50%;
 	}
 
-	.avatar img {
+	.image-that-shows-what-one-looks-like img {
 		display: block;
 		width: 100%;
 		height: 100%;
 		object-fit: cover;
 	}
 
-	.content {
+	.many-things-below-the-fancy-image {
 		padding-bottom: 1rem;
 	}
 
-	.buttons {
+	.pressing-thingies {
 		display: flex;
 		flex-direction: row;
 		gap: 0.8rem;
@@ -110,7 +110,7 @@
 		margin: 0.7rem 1.2rem 0 0;
 	}
 
-	.follow-button button {
+	.why-tho button {
 		display: flex;
 		flex-direction: row;
 		background-color: #0f73ff;
@@ -122,12 +122,12 @@
 		cursor: pointer;
 	}
 
-	.follow-button span {
+	.why-tho span {
 		font-size: 1.3rem;
 		margin-right: 0.1rem;
 	}
 
-	.chat-button button {
+	.here-just-for-fun button {
 		display: flex;
 		flex-direction: row;
 		padding: 0.3rem 0.7rem;
@@ -137,27 +137,27 @@
 		font-size: 0.9rem;
 	}
 
-	.chat-button span {
+	.here-just-for-fun span {
 		font-size: 1.3rem;
 		color: #abb8c9;
 		margin-right: 0.4rem;
 	}
 
-	.name {
+	.mein-name {
 		margin: 0.5rem 0 0 1.2rem;
 	}
 
-	.name h1 {
+	.mein-name h1 {
 		color: #fff;
 		font-size: 1.5rem;
 		font-weight: 700;
 	}
 
-	.name p {
+	.mein-name p {
 		color: #abb8c9;
 	}
 
-	.bio {
+	.dich-aber-lange {
 		margin: 1rem 1.2rem 0 1.2rem;
 		color: #fff;
 	}

@@ -17,12 +17,12 @@
 	<link rel="icon" href={favicon} />
 </svelte:head>
 
-<main class="portfolio">
+<main class="hey-its-me">
 	<Header />
 
 	{#key page.url.pathname || page.url.href}
 		<div
-			class="page-transition"
+			class="fancy-moving-thingy-protector"
 			in:fly={{ x: 32, duration: 300 }}
 			out:fly={{ x: -32, duration: 180 }}
 		>
@@ -42,7 +42,7 @@
 		padding: 0;
 	}
 
-	.portfolio {
+	.hey-its-me {
 		max-height: 99dvh;
 		display: flex;
 		flex-direction: column;
@@ -52,12 +52,12 @@
 	}
 
 	/* Hide scrollbar */
-	.portfolio::-webkit-scrollbar {
+	.hey-its-me::-webkit-scrollbar {
 		width: 0px;
 		background: transparent;
 	}
 
-	.portfolio {
+	.hey-its-me {
 		scrollbar-width: none;
 		-ms-overflow-style: none;
 	}

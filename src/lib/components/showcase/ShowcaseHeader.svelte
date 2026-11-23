@@ -11,13 +11,13 @@
 	} = $props();
 </script>
 
-<div class="showcase-header" style:--gradient-colour={colour}>
+<div class="beeg-words-on-top" style:--gradient-colour={colour}>
 	<span class="material-symbols-outlined">{icon}</span>
 	<h1>{title}</h1>
 </div>
 
 <style>
-	.showcase-header {
+	.beeg-words-on-top {
 		display: flex;
 		justify-content: center;
 		align-items: center;
@@ -30,13 +30,13 @@
 		border-radius: 0 0 50% 50% / 0 0 40% 40%;
 	}
 
-	.showcase-header span {
+	.beeg-words-on-top span {
 		font-weight: 500;
 		font-size: inherit;
 		margin-right: 0.5rem;
 	}
 
-	.showcase-header h1 {
+	.beeg-words-on-top h1 {
 		font-family: 'Roboto Slab', sans-serif;
 		font-weight: 600;
 		line-height: 1.1;

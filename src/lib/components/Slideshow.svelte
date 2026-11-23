@@ -29,7 +29,7 @@
 	});
 </script>
 
-<div class="image-slideshow" aria-label={ariaLabel} style:--aspect-ratio={aspectRatio}>
+<div class="fancy-sliding-images-thingy" aria-label={ariaLabel} style:--aspect-ratio={aspectRatio}>
 	{#each images as image, index}
 		<img
 			class:active={index === currentIndex}
@@ -42,7 +42,7 @@
 
 <style>
 	/* Photo slideshow styling */
-	.image-slideshow {
+	.fancy-sliding-images-thingy {
 		position: relative;
 		overflow: hidden;
 		aspect-ratio: var(--aspect-ratio);
@@ -50,7 +50,7 @@
 		height: 100%;
 	}
 
-	.image-slideshow img {
+	.fancy-sliding-images-thingy img {
 		position: absolute;
 		inset: 0;
 		width: 100%;
@@ -62,12 +62,12 @@
 		transition: opacity 700ms ease;
 	}
 
-	.image-slideshow img.active {
+	.fancy-sliding-images-thingy img.active {
 		opacity: 1;
 	}
 
 	@media (prefers-reduced-motion: reduce) {
-		.image-slideshow img {
+		.fancy-sliding-images-thingy img {
 			transition: none;
 		}
 	}

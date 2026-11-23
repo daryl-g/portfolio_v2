@@ -59,32 +59,32 @@
 	}
 </script>
 
-<div class="polygon-container">
+<div class="fancy-looking-ahh-shape">
 	<svg
 		viewBox="0 36 300 230"
 		role="img"
 		aria-labelledby="attributes-radar"
 		xmlns="http://www.w3.org/2000/svg"
 	>
-		<title id="radar-title">Attributes Radar</title>
+		<title id="beeg-words-for-beeg-rings">Attributes Radar</title>
 
 		{#each [...rings].reverse() as ring}
 			<polygon
-				class="radar-rings"
+				class="cant-use-these-to-marry-someone"
 				points={polygonPoints(Array(metricsNo).fill(ring.value * 20))}
 				fill={ring.colour}
 			/>
 		{/each}
 
-		<polygon class="skill-radar" points={polygonPoints(categoryScores)} />
+		<polygon class="the-one-inside" points={polygonPoints(categoryScores)} />
 
 		{#each categories as category, index}
 			{@const vertex = point((radius * categoryScores[index]) / 100, index)}
 			{@const label = point(radius + 10, index)}
 
-			<circle class="radar-point" cx={vertex.x} cy={vertex.y} r="2.5" />
+			<circle class="oooo-a-fancy-dot" cx={vertex.x} cy={vertex.y} r="2.5" />
 			<text
-				class="category-label"
+				class="cant-understand-shit-without-these"
 				class:active={selectedCategory === category}
 				x={label.x}
 				y={label.y}
@@ -104,7 +104,7 @@
 			</text>
 		{/each}
 	</svg>
-	<div class="category-list" aria-label="Attribute categories">
+	<div class="so-many-options" aria-label="Attribute categories">
 		{#each categories as category}
 			<button
 				type="button"
@@ -125,25 +125,25 @@
 		height: auto;
 	}
 
-	.polygon-container {
+	.fancy-looking-ahh-shape {
 		width: 100%;
 		height: auto;
 		margin-inline: auto;
 	}
 
-	.skill-radar {
+	.the-one-inside {
 		fill: none;
 		stroke: #004687;
 		stroke-width: 1.1;
 	}
 
-	.radar-point {
+	.oooo-a-fancy-dot {
 		fill: #fff;
 		stroke: #004687;
 		stroke-width: 1;
 	}
 
-	.category-label {
+	.cant-understand-shit-without-these {
 		fill: #fff;
 		font-family: 'Roboto Slab', 'Open Sans', system-ui, sans-serif;
 		font-size: 0.5rem;
@@ -152,36 +152,36 @@
 		cursor: pointer;
 	}
 
-	.category-label.active {
+	.cant-understand-shit-without-these.active {
 		fill: #bb96f7;
 		font-size: 0.6rem;
 		font-weight: 800;
 	}
 
 	/* Category list to display for smaller screens */
-	.category-list {
+	.so-many-options {
 		display: none;
 	}
 
 	@media (max-width: 760px) {
-		.category-label {
+		.cant-understand-shit-without-these {
 			font-size: 0.45rem;
 			user-select: none;
 			cursor: default;
 		}
 
-		.category-label.active {
+		.cant-understand-shit-without-these.active {
 			font-size: 0.5rem;
 		}
 
-		.category-list {
+		.so-many-options {
 			display: grid;
 			grid-template-columns: repeat(2, minmax(0, 1fr));
 			gap: 0.5rem;
 			padding: 0.5rem;
 		}
 
-		.category-list button {
+		.so-many-options button {
 			min-width: 0;
 			padding: 0.5rem;
 			color: #fff;
@@ -192,7 +192,7 @@
 			cursor: pointer;
 		}
 
-		.category-list button.active {
+		.so-many-options button.active {
 			background-color: #bb96f7;
 			color: #0a002b;
 			border: none;

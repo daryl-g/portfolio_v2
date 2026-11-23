@@ -1,24 +1,24 @@
-<div class="contact-email">
-	<div class="new-email">
-		<div class="header">
+<div class="pigeon-delivering-papers">
+	<div class="finding-a-new-pigeon">
+		<div class="pigeon-head">
 			<h3>Let's connect!</h3>
 		</div>
-		<div class="email-content">
-			<div class="sender">
+		<div class="pigeon-body">
+			<div class="flight-direction">
 				<p>Daryl Dao (daohoang.thai@gmail.com)</p>
 				<hr />
 			</div>
-			<div class="subject">
+			<div class="writing-on-pigeon">
 				<p>Let's connect!</p>
 				<hr />
 			</div>
-			<div class="typing-indicator">
+			<div class="someones-writing">
 				<span></span>
 			</div>
 		</div>
 	</div>
 	<a
-		class="mail-button"
+		class="pigeon-feet"
 		href="mailto:Daryl Dao<daohoang.thai@gmail.com>?subject=Let's connect!"
 		target="_blank"
 		rel="noopener noreferrer"
@@ -32,7 +32,7 @@
 </div>
 
 <style>
-	.contact-email {
+	.pigeon-delivering-papers {
 		grid-area: mail;
 		display: flex;
 		flex-direction: column;
@@ -42,57 +42,57 @@
 		user-select: none;
 	}
 
-	.contact-email h3,
-	.contact-email p {
+	.pigeon-delivering-papers h3,
+	.pigeon-delivering-papers p {
 		font-family: 'Google Sans', sans-serif;
 	}
 
 	/* Mailbox styling */
-	.new-email {
+	.finding-a-new-pigeon {
 		padding: 1rem 1rem 0 1rem;
 		border-radius: 20px;
 	}
 
-	.header {
+	.pigeon-head {
 		height: 5%;
 		background-color: #f0f4f9;
 		border-top-left-radius: 10px;
 		border-top-right-radius: 10px;
 	}
 
-	.header h3 {
+	.pigeon-head h3 {
 		font-size: 0.9rem;
 		font-weight: 500;
 		padding: 0.4rem 0.8rem;
 	}
 
-	.email-content {
+	.pigeon-body {
 		height: 100%;
 		background-color: #fff;
 		font-size: 0.8rem;
 		padding-bottom: 29%;
 	}
 
-	.sender,
-	.subject {
+	.flight-direction,
+	.writing-on-pigeon {
 		padding-left: 0.8rem;
 		padding-right: 0.8rem;
 	}
 
-	.sender p,
-	.subject p {
+	.flight-direction p,
+	.writing-on-pigeon p {
 		padding-top: 0.5rem;
 		padding-bottom: 0.5rem;
 	}
 
-	.sender hr,
-	.subject hr {
+	.flight-direction hr,
+	.writing-on-pigeon hr {
 		border-color: #eceff1;
 		height: 0.5px;
 	}
 
 	/* Typing text cursor animation */
-	.typing-indicator span {
+	.someones-writing span {
 		display: block;
 		width: 1px;
 		height: 1rem;
@@ -108,13 +108,13 @@
 	}
 
 	@media (prefers-reduced-motion: reduce) {
-		.typing-indicator span {
+		.someones-writing span {
 			animation: none;
 		}
 	}
 
 	/* Button styling */
-	.mail-button {
+	.pigeon-feet {
 		background-color: #d3d3d5;
 		margin-top: auto;
 		padding-top: 0.5rem;
@@ -122,7 +122,7 @@
 		border-bottom-right-radius: 20px;
 	}
 
-	.mail-button button {
+	.pigeon-feet button {
 		display: flex;
 		flex-direction: row;
 		justify-content: center;
@@ -136,7 +136,7 @@
 		cursor: pointer;
 	}
 
-	.mail-button > button > span {
+	.pigeon-feet > button > span {
 		font-size: 1.5rem;
 		margin-left: 0.5rem;
 	}

@@ -10,18 +10,18 @@
 	import links from '#lib/data/footer_socials.json';
 </script>
 
-<footer class="footer">
+<footer class="thingy-at-the-bottom">
 	<Divider thickness={'1px'} />
-	<div class="footer-content">
-		<div class="credits">
-			<div class="main-credits">
+	<div class="thingies-inside-thingy-at-the-bottom">
+		<div class="this-is-not-a-movie-ending">
+			<div class="the-actual-person-that-makes-this">
 				<p>© 2026 - Daryl Dao</p>
 			</div>
-			<div class="sub-credits">
+			<div class="just-some-extra-words">
 				<p>Made with ❤️ and a lot of electronic music. Like...a lot.</p>
 			</div>
 		</div>
-		<div class="links" style={`display: ${isLinks}`}>
+		<div class="if-someone-wants-to-i-guess" style={`display: ${isLinks}`}>
 			{#each links as link}
 				<a
 					href={link.link}
@@ -38,7 +38,7 @@
 </footer>
 
 <style>
-	.footer-content {
+	.thingies-inside-thingy-at-the-bottom {
 		margin: 2rem 0;
 		display: flex;
 		justify-content: space-between;
@@ -46,30 +46,30 @@
 		margin-inline: auto;
 	}
 
-	.sub-credits {
-		margin-top: 0.3rem;
-	}
-
-	.credits p {
+	.this-is-not-a-movie-ending p {
 		font-family: 'Source Serif 4', sans-serif;
 	}
 
-	.main-credits p {
+	.the-actual-person-that-makes-this p {
 		color: #ff4499;
 		font-size: 1.2rem;
 	}
 
-	.sub-credits p {
+	.just-some-extra-words {
+		margin-top: 0.3rem;
+	}
+
+	.just-some-extra-words p {
 		color: #8bbdda;
 		font-size: 0.8rem;
 	}
 
-	.links {
+	.if-someone-wants-to-i-guess {
 		display: flex;
 		gap: 0.8rem;
 	}
 
-	.links a {
+	.if-someone-wants-to-i-guess a {
 		color: #23b8d2;
 		font-size: 1.5rem;
 	}

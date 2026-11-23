@@ -5,20 +5,20 @@
 	import ShowcaseGrid from '#lib/components/home/ShowcaseGrid.svelte';
 </script>
 
-<div class="home-container">
-	<div class="hero-section">
+<div class="the-living-room-i-guess">
+	<div class="when-you-open-the-door">
 		<Hero />
 	</div>
-	<div class="projects-showcase">
+	<div class="heres-where-i-hang-my-medals">
 		<ShowcaseGrid />
 	</div>
-	<div class="blog">
+	<div class="i-write-things-on-the-wall">
 		<Blog />
 	</div>
 </div>
 
 <style>
-	.home-container {
+	.the-living-room-i-guess {
 		display: flex;
 		flex-direction: column;
 		gap: 1rem;
@@ -27,9 +27,9 @@
 		margin-top: 3.5rem;
 	}
 
-	.hero-section,
-	.blog,
-	.projects-showcase {
+	.when-you-open-the-door,
+	.i-write-things-on-the-wall,
+	.heres-where-i-hang-my-medals {
 		background-color: #0e101580;
 		border-radius: 20px;
 		overflow-y: hidden;
@@ -37,7 +37,7 @@
 
 	/* Responsive */
 	@media (min-width: 768px) {
-		.home-container {
+		.the-living-room-i-guess {
 			display: grid;
 			grid-template:
 				'hero blog' auto
@@ -46,13 +46,13 @@
 			gap: 2rem 3rem;
 			height: 90dvh;
 		}
-		.hero-section {
+		.when-you-open-the-door {
 			grid-area: hero;
 		}
-		.projects-showcase {
+		.heres-where-i-hang-my-medals {
 			grid-area: projects;
 		}
-		.blog {
+		.i-write-things-on-the-wall {
 			grid-area: blog;
 		}
 	}

@@ -3,10 +3,10 @@
 	import articles from '#lib/data/articles_list.json';
 </script>
 
-<div class="blog-component">
-	<div class="blog-header">
+<div class="shouldve-been-a-notebook">
+	<div class="notebook-cover">
 		<a
-			class="blog-homepage"
+			class="finding-the-notebook"
 			href="https://www.talking-tactics.com"
 			target="_blank"
 			rel="noopener noreferrer"
@@ -19,69 +19,69 @@
 			/>
 		</a>
 		<a
-			class="blog-subscribe"
+			class="regular-ramblings"
 			href="https://www.talking-tactics.com/subscribe?utm_source=menu&simple=true&next=https%3A%2F%2Fwww.talking-tactics.com%2F"
 			aria-label="Blog subscribe button"
 		>
 			<button type="button">Subscribe</button>
 		</a>
 	</div>
-	<div class="blog-content">
+	<div class="whats-written-in-the-notebook">
 		{#each [articles[0]] as article}
 			<a
 				href={article.link}
 				target="_blank"
 				rel="noopener"
 				referrerpolicy="no-referrer-when-downgrade"
-				class="latest-article"
+				class="just-wrote-yesterday"
 			>
-				<div class="latest-img">
+				<div class="just-stapled-an-image">
 					<img src={article.title_img} alt={article.alt_img} />
 				</div>
-				<div class="latest-info">
-					<div class="latest-title">
+				<div class="whats-ive-just-written">
+					<div class="the-latest-big-thingy-on-top">
 						<h1>{article.title}</h1>
 					</div>
-					<div class="latest-description">
+					<div class="the-latest-bunch-of-small-words">
 						<p>{article.desc}</p>
 					</div>
-					<div class="latest-published-date">
+					<div class="i-just-looked-at-the-clock">
 						<p>{article.date}</p>
 					</div>
 				</div>
 			</a>
 		{/each}
-		<div class="article-divider">
-			<hr class="divider" />
+		<div class="empty-gaps-in-this-day-and-age-smh">
+			<hr class="the-actual-empty-gap" />
 		</div>
-		<div class="article-list">
+		<div class="a-bunch-of-notebook-entries">
 			{#each articles.slice(1) as article}
-				<div class="article-item">
-					<a href={article.link} class="articles">
-						<div class="titles">
-							<div class="title">
+				<div class="a-few-pages-of-the-notebook">
+					<a href={article.link} class="oooo-fancy-internet-thingy">
+						<div class="thingies-at-the-top">
+							<div class="big-thingy-on-top">
 								<h1>{article.title}</h1>
 							</div>
-							<div class="description">
+							<div class="bunch-of-small-words">
 								<p>{article.desc}</p>
 							</div>
-							<div class="published-date">
+							<div class="i-looked-at-the-calendar">
 								<p>{article.date}</p>
 							</div>
 						</div>
-						<div class="title-img">
+						<div class="actions-being-described-with-words">
 							<img src={article.title_img} alt={article.alt_img} width={150} height={150} />
 						</div>
 					</a>
-					<div class="article-divider">
-						<hr class="divider" />
+					<div class="empty-gaps-in-this-day-and-age-smh">
+						<hr class="the-actual-empty-gap" />
 					</div>
 				</div>
 			{/each}
 		</div>
 	</div>
-	<div class="more-blogs">
-		<a class="view-more" href="/showcase/blogging" aria-label="View more articles button">
+	<div class="why-is-this-notebook-so-long">
+		<a class="fine-ill-look" href="/showcase/blogging" aria-label="View more articles button">
 			<button type="button">
 				<p>View more</p>
 				<span class="material-symbols-outlined">arrow_outward</span>
@@ -92,7 +92,7 @@
 
 <style>
 	/* Styling the blog component like the current interface on Substack */
-	.blog-component {
+	.shouldve-been-a-notebook {
 		display: flex;
 		flex-direction: column;
 		width: 100%;
@@ -101,7 +101,7 @@
 		border-radius: 20px;
 	}
 
-	.blog-component p {
+	.shouldve-been-a-notebook p {
 		font-family:
 			system-ui,
 			-apple-system,
@@ -111,18 +111,18 @@
 	}
 
 	/* Hide scrollbar */
-	.blog-content::-webkit-scrollbar {
+	.whats-written-in-the-notebook::-webkit-scrollbar {
 		width: 0px;
 		background: transparent;
 	}
 
-	.blog-content {
+	.whats-written-in-the-notebook {
 		scrollbar-width: none;
 		-ms-overflow-style: none;
 	}
 
 	/* Header styling */
-	.blog-header {
+	.notebook-cover {
 		background-color: #0a0047;
 		display: flex;
 		justify-content: space-between;
@@ -131,12 +131,12 @@
 		border-top-right-radius: 20px;
 	}
 
-	.blog-homepage {
+	.finding-the-notebook {
 		margin-top: 0.2rem;
 	}
 
-	.blog-header > .blog-subscribe,
-	.more-blogs {
+	.notebook-cover > .regular-ramblings,
+	.why-is-this-notebook-so-long {
 		background-color: #90ee90;
 		color: #363737;
 		font-size: 0.8rem;
@@ -145,39 +145,39 @@
 		border-radius: 5px;
 	}
 
-	.blog-header button,
-	.more-blogs button {
+	.notebook-cover button,
+	.why-is-this-notebook-so-long button {
 		cursor: pointer;
 	}
 
 	/* View more button styling */
-	.more-blogs {
+	.why-is-this-notebook-so-long {
 		display: flex;
 		width: fit-content;
 		margin: 0.5rem auto 0.5rem;
 	}
 
-	.more-blogs button {
+	.why-is-this-notebook-so-long button {
 		display: inline-flex;
 		flex-direction: row;
 	}
 
-	.more-blogs span {
+	.why-is-this-notebook-so-long span {
 		font-size: 1.5rem;
 	}
 
-	.more-blogs p {
+	.why-is-this-notebook-so-long p {
 		padding-top: 0.2rem;
 		padding-left: 0.2rem;
 	}
 
-	/* Divider styling */
-	.article-divider {
+	/* the-actual-empty-gap styling */
+	.empty-gaps-in-this-day-and-age-smh {
 		padding: 4px 0;
 		flex-direction: row;
 	}
 
-	.divider {
+	.the-actual-empty-gap {
 		appearance: none;
 		background: 0 0;
 		border-top: 1px solid #212138;
@@ -188,14 +188,14 @@
 	}
 
 	/* Contents styling */
-	.blog-content {
+	.whats-written-in-the-notebook {
 		flex: 1;
 		min-height: 0;
 		overflow-y: auto;
 		padding: 0 0.8rem;
 	}
 
-	.blog-content a {
+	.whats-written-in-the-notebook a {
 		display: grid;
 		grid-template-columns: 1fr 72px;
 		padding: 0;
@@ -203,28 +203,28 @@
 	}
 
 	/* General contents styling */
-	.blog-content > a > div > img {
+	.whats-written-in-the-notebook > a > div > img {
 		width: 100%;
 		height: 100%;
 		max-height: inherit;
 		object-fit: cover;
 	}
 
-	.titles,
-	.latest-info {
+	.thingies-at-the-top,
+	.whats-ive-just-written {
 		gap: 4px;
 		margin-right: 0.5rem;
 	}
 
-	.title h1,
-	.latest-title h1 {
+	.big-thingy-on-top h1,
+	.the-latest-big-thingy-on-top h1 {
 		font-family: 'Roboto Slab', sans-serif;
 		font-weight: 700;
 		line-height: calc(1em * 1.411764705882353);
 	}
 
-	.description p,
-	.latest-description p {
+	.bunch-of-small-words p,
+	.the-latest-bunch-of-small-words p {
 		display: -webkit-box;
 		-webkit-box-orient: vertical;
 		-webkit-line-clamp: 2;
@@ -237,45 +237,45 @@
 	}
 
 	/* Latest article styling */
-	.blog-content a.latest-article {
+	.whats-written-in-the-notebook a.just-wrote-yesterday {
 		display: flex;
 		flex-direction: column;
 	}
 
-	.latest-info {
+	.whats-ive-just-written {
 		padding-top: 16px;
 	}
 
-	.latest-title {
+	.the-latest-big-thingy-on-top {
 		font-size: 18px;
 		line-height: calc(1em * 1.2666666666666666);
 	}
 
-	.latest-img {
+	.just-stapled-an-image {
 		position: relative;
 		aspect-ratio: 1.77778 / 1;
 		width: 100%;
 	}
 
-	.latest-img img {
+	.just-stapled-an-image img {
 		aspect-ratio: 1.77778 / 1;
 	}
 
-	/* Other articles styling */
-	.article-list {
+	/* Other oooo-fancy-internet-thingy styling */
+	.a-bunch-of-notebook-entries {
 		overflow: hidden;
 	}
 
-	.articles {
+	.oooo-fancy-internet-thingy {
 		margin-top: 0.5rem;
 	}
 
-	.title h1 {
+	.big-thingy-on-top h1 {
 		font-size: 14px;
 	}
 
-	.published-date,
-	.latest-published-date {
+	.i-looked-at-the-calendar,
+	.i-just-looked-at-the-clock {
 		display: inline;
 		text-transform: uppercase;
 		text-decoration: unset;
@@ -287,7 +287,7 @@
 		margin: 0;
 	}
 
-	.title-img {
+	.actions-being-described-with-words {
 		aspect-ratio: 1 / 1;
 		width: 72px;
 		height: 72px;
@@ -295,7 +295,7 @@
 		overflow: hidden;
 	}
 
-	.title-img > img {
+	.actions-being-described-with-words > img {
 		aspect-ratio: 1 / 1;
 		width: 100%;
 		height: 100%;

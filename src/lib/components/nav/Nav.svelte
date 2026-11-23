@@ -19,7 +19,7 @@
 	}
 </script>
 
-<nav class="default-nav">
+<nav class="an-actual-map">
 	<ul>
 		{#each pages as item}
 			<li>
@@ -37,20 +37,20 @@
 
 <style>
 	/* Desktop nav */
-	.default-nav {
+	.an-actual-map {
 		width: 50%;
 		justify-content: center;
 		margin-left: auto;
 		margin-right: auto;
 	}
 
-	.default-nav ul {
+	.an-actual-map ul {
 		display: flex;
 		gap: 3.5rem;
 		list-style: none;
 	}
 
-	.default-nav a {
+	.an-actual-map a {
 		color: #23b8d2;
 		text-decoration: none;
 		font-family: 'Source Code Pro', sans-serif;
@@ -61,23 +61,23 @@
 	}
 
 	/* Nav button hovering */
-	.default-nav a:hover {
+	.an-actual-map a:hover {
 		color: #e0af68;
 	}
 
 	/* Nav button active */
-	.default-nav a.active {
+	.an-actual-map a.active {
 		color: #ff4499;
 	}
 
 	/* Responsive */
 	@media (min-width: 768px) {
-		.default-nav {
+		.an-actual-map {
 			display: flex;
 		}
 	}
 	@media (max-width: 767px) {
-		.default-nav {
+		.an-actual-map {
 			display: none;
 		}
 	}

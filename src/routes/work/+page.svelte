@@ -14,13 +14,13 @@
 	import Polygon from '#lib/components/work/Polygon.svelte';
 </script>
 
-<div class="experience-content">
-	<div class="experience-timeline">
+<div class="need-a-place-to-place-tiles">
+	<div class="not-here-to-doomscroll">
 		<Timeline />
-		<div class="experience-controls">
-			<div class="cv-redirect">
+		<div class="supposed-to-have-many-buttons">
+			<div class="view-a-piece-of-paper">
 				<a
-					class="cv-button"
+					class="a-digitally-scanned-piece-of-paper"
 					href="https://dgouilard5.wordpress.com/wp-content/uploads/2026/10/hoang-thai-dao-resume.pdf"
 					target="_blank"
 					rel="noopener noreferrer"
@@ -34,16 +34,20 @@
 			</div>
 		</div>
 	</div>
-	<div class="polygon-and-stars">
+	<div class="many-fancy-shapes">
 		<Polygon {selectedCategory} onCategorySelect={(category) => (selectedCategory = category)} />
 		<Divider thickness={'1px'} />
-		<div class="experience-stars">
+		<div class="im-not-playing-gta-i-swear">
 			<h2>{selectedCategory}</h2>
 			<ul>
 				{#each selectedSkills as skill}
 					<li>
 						<p>{skill.skill}</p>
-						<span class="skill-rating" role="img" aria-label={`${skill.stars} out of 5 stars`}>
+						<span
+							class="if-i-have-a-match-attax-card"
+							role="img"
+							aria-label={`${skill.stars} out of 5 stars`}
+						>
 							{#each Array.from({ length: 5 }, (_, index) => index) as index}
 								<span
 									class="material-symbols-outlined"
@@ -68,7 +72,7 @@
 </div>
 
 <style>
-	.experience-content {
+	.need-a-place-to-place-tiles {
 		display: flex;
 		flex-direction: column;
 		gap: 1rem;
@@ -78,8 +82,8 @@
 		border-radius: 20px;
 	}
 
-	.experience-timeline,
-	.polygon-and-stars {
+	.not-here-to-doomscroll,
+	.many-fancy-shapes {
 		display: flex;
 		flex-direction: column;
 		height: 90dvh;
@@ -90,18 +94,18 @@
 		-ms-overflow-style: none;
 	}
 
-	.experience-timeline::-webkit-scrollbar {
+	.not-here-to-doomscroll::-webkit-scrollbar {
 		width: 0px;
 		background: transparent;
 	}
 
 	/* Graph styling */
-	.experience-timeline {
+	.not-here-to-doomscroll {
 		gap: 1rem;
 	}
 
 	/* Button styling */
-	.experience-controls {
+	.supposed-to-have-many-buttons {
 		display: flex;
 		flex-direction: row;
 		width: 95%;
@@ -110,7 +114,7 @@
 		margin-inline: auto;
 	}
 
-	.cv-redirect button {
+	.view-a-piece-of-paper button {
 		display: flex;
 		padding: 0.4rem 0.6rem;
 		background-color: #bb9af7;
@@ -123,23 +127,23 @@
 			color 180ms ease;
 	}
 
-	.cv-redirect button:hover,
-	.cv-redirect button:focus-within {
+	.view-a-piece-of-paper button:hover,
+	.view-a-piece-of-paper button:focus-within {
 		background-color: transparent;
 		color: #bb96f7;
 	}
 
-	.cv-redirect span {
+	.view-a-piece-of-paper span {
 		font-size: 1.6rem;
 		margin-left: 0.2rem;
 	}
 
 	/* Stars styling */
-	.experience-stars {
+	.im-not-playing-gta-i-swear {
 		margin: 0.5rem 1.5rem;
 	}
 
-	.experience-stars h2 {
+	.im-not-playing-gta-i-swear h2 {
 		color: #bb96f7;
 		font-family: 'Roboto Slab', 'Open Sans', system-ui, sans-serif;
 		font-size: 1.6rem;
@@ -147,12 +151,12 @@
 		margin-bottom: 0.5rem;
 	}
 
-	.experience-stars ul {
+	.im-not-playing-gta-i-swear ul {
 		display: flex;
 		flex-direction: column;
 	}
 
-	.experience-stars li {
+	.im-not-playing-gta-i-swear li {
 		display: flex;
 		flex-direction: row;
 		justify-content: space-between;
@@ -162,42 +166,42 @@
 		margin-bottom: 0.5rem;
 	}
 
-	.experience-stars p {
+	.im-not-playing-gta-i-swear p {
 		font-weight: 500;
 	}
 
-	.skill-rating {
+	.if-i-have-a-match-attax-card {
 		display: inline-flex;
 		gap: 0.1rem;
 		user-select: none;
 	}
 
-	.skill-rating .material-symbols-outlined {
+	.if-i-have-a-match-attax-card .material-symbols-outlined {
 		color: #c0c0c066;
 		font-size: 1.3rem;
 		font-variation-settings: 'FILL' 0;
 	}
 
-	.skill-rating .filled {
+	.if-i-have-a-match-attax-card .filled {
 		color: #e0af68;
 		font-variation-settings: 'FILL' 1;
 	}
 
 	/* Responsive layout */
 	@media (min-width: 768px) {
-		.experience-content {
+		.need-a-place-to-place-tiles {
 			display: grid;
 			grid-template:
 				'timeline attributes' auto
 				/ 1.5fr 1fr;
 		}
-		.experience-timeline {
+		.not-here-to-doomscroll {
 			grid-area: timeline;
 		}
-		.polygon-and-stars {
+		.many-fancy-shapes {
 			grid-area: attributes;
 		}
-		.experience-controls {
+		.supposed-to-have-many-buttons {
 			justify-content: flex-end;
 		}
 	}

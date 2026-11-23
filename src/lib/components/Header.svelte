@@ -6,14 +6,14 @@
 	import links from '#lib/data/footer_socials.json';
 </script>
 
-<header class="header-content">
-	<a href="/" class="title-link">
-		<div class="title">
+<header class="thingy-at-the-top">
+	<a href="/" class="take-me-home-country-roads">
+		<div class="fancy-way-to-say-who-i-am">
 			<p>Daryl Dao</p>
 		</div>
 	</a>
 	<Nav />
-	<div class="links">
+	<div class="for-someone-out-there-i-guess">
 		{#each links as link}
 			<a
 				href={link.link}
@@ -29,7 +29,7 @@
 </header>
 
 <style>
-	.header-content {
+	.thingy-at-the-top {
 		display: flex;
 		position: relative;
 		top: 1.5rem;
@@ -37,7 +37,7 @@
 		z-index: 1;
 	}
 
-	.title {
+	.fancy-way-to-say-who-i-am {
 		text-decoration: none;
 		font-family: 'Roboto Slab', sans-serif;
 		font-weight: 500;
@@ -46,7 +46,7 @@
 	}
 
 	/* Social links styling */
-	.links {
+	.for-someone-out-there-i-guess {
 		display: flex;
 		gap: 0;
 		padding: 0.5rem 0.8rem;
@@ -54,17 +54,17 @@
 		border-radius: 20px;
 	}
 
-	.links a {
+	.for-someone-out-there-i-guess a {
 		color: #23b8d2;
 		font-size: 1.1rem;
 	}
 
-	.links a:hover {
+	.for-someone-out-there-i-guess a:hover {
 		color: #ff4499;
 	}
 
 	/* Shows all links only when hovers or focus */
-	.links a:not(:first-child) {
+	.for-someone-out-there-i-guess a:not(:first-child) {
 		display: block;
 		min-width: 0;
 		max-width: 0;
@@ -83,8 +83,8 @@
 			visibility 0s linear 300ms;
 	}
 
-	.links:hover a:not(:first-child),
-	.links:focus-within a:not(:first-child) {
+	.for-someone-out-there-i-guess:hover a:not(:first-child),
+	.for-someone-out-there-i-guess:focus-within a:not(:first-child) {
 		max-width: 1.5rem;
 		margin-left: 0.5rem;
 		opacity: 1;
@@ -101,13 +101,13 @@
 
 	/* Responsive layout */
 	@media (min-width: 1280px) {
-		.header-content {
+		.thingy-at-the-top {
 			width: 60dvw;
 		}
 	}
 
 	@media (max-width: 1279px) {
-		.header-content {
+		.thingy-at-the-top {
 			width: 90dvw;
 		}
 	}

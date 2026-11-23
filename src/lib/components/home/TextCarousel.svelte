@@ -3,8 +3,8 @@
 	const greetings: [string, string, string] = ['Hi!', 'Hallo!', 'Xin chào!'];
 </script>
 
-<div class="carousel" aria-label="Greetings carousel">
-	<div class="greeting-track" aria-hidden="true">
+<div class="thingy-that-goes-up-and-down" aria-label="Many ways to say hi!">
+	<div class="spinning-thingies" aria-hidden="true">
 		{#each [...greetings, greetings[0]] as greeting}
 			<p>{greeting}</p>
 		{/each}
@@ -13,12 +13,12 @@
 
 <style>
 	/* Greetings carousel */
-	.carousel {
+	.thingy-that-goes-up-and-down {
 		height: 6em;
 		overflow: hidden;
 	}
 
-	.greeting-track p {
+	.spinning-thingies p {
 		margin: 0;
 		line-height: 1.2em;
 		animation: greeting-carousel 9s infinite;
@@ -48,14 +48,14 @@
 	}
 
 	@media (prefers-reduced-motion: reduce) {
-		.greeting-track p {
+		.spinning-thingies p {
 			animation: none;
 		}
 	}
 
 	/* Responsive layout */
 	@media (min-width: 768px) {
-		.greeting-track p {
+		.spinning-thingies p {
 			height: 1.2em;
 			font-size: 5em;
 		}

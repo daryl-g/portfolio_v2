@@ -14,7 +14,7 @@
 </script>
 
 <hr
-	class="divider"
+	class="make-it-more-eye-pleasing"
 	style:--gradient-start={startColor}
 	style:--gradient-middle={middleColor}
 	style:--gradient-end={endColor}
@@ -22,7 +22,7 @@
 />
 
 <style>
-	.divider {
+	.make-it-more-eye-pleasing {
 		width: 100%;
 		margin: 0;
 		background: linear-gradient(

@@ -36,9 +36,9 @@
 	import Divider from '#lib/components/Divider.svelte';
 </script>
 
-<div class="football-content">
+<div class="content-protecting-thingy">
 	<ShowcaseHeader icon={'sports_soccer'} title={'Football Analysis'} colour={'#ff4499'} />
-	<div class="football-analysis-buttons">
+	<div class="press-click-thingys">
 		{#each tabs as tab}
 			<button
 				type="button"
@@ -51,35 +51,35 @@
 			</button>
 		{/each}
 	</div>
-	<div class="section-content">
+	<div class="still-the-content-protecting-thingy">
 		{#if activeTab === 'Video analysis'}
-			<div class="video-player">
+			<div class="moving-images-thingy">
 				{#if activeImage !== null}
-					<img class="video-play" src={activeImage.link} alt={activeImage.alt} />
+					<img class="actual-moving-images-thingy" src={activeImage.link} alt={activeImage.alt} />
 				{/if}
 
 				{#if isLoading}
-					<p class="loading-indicator" role="status">Loading video...</p>
+					<p class="uhh-disassociation" role="status">Loading video...</p>
 				{/if}
 
-				<div class="active-info">
+				<div class="text-of-the-moving-images-thingy">
 					<h3>{activeImage.title}</h3>
 					<p>{activeImage.desc}</p>
 				</div>
 			</div>
-			<div class="video-list">
+			<div class="so-many-moving-images-thingy">
 				{#each videos as video}
 					{#if video.link !== activeImage.link}
-						<div class="video-row">
+						<div class="a-single-moving-images-thingy">
 							<button
 								type="button"
-								class="video-small"
+								class="pressing-the-moving-images-thingy"
 								disabled={isLoading}
 								onclick={() => {
 									selectVideo(video);
 								}}
 							>
-								<div class="video-info">
+								<div class="text-of-the-suggested-moving-images-thingy">
 									<h3>{video.title}</h3>
 									<p>{video.desc}</p>
 								</div>
@@ -103,7 +103,7 @@
 </div>
 
 <style>
-	.football-content {
+	.content-protecting-thingy {
 		display: flex;
 		flex-direction: column;
 		width: 90dvw;
@@ -112,7 +112,7 @@
 		margin-inline: auto;
 	}
 
-	.football-analysis-buttons {
+	.press-click-thingys {
 		display: flex;
 		flex-direction: row;
 		justify-content: center;
@@ -120,7 +120,7 @@
 		gap: 1rem;
 	}
 
-	.football-analysis-buttons button {
+	.press-click-thingys button {
 		display: flex;
 		padding: 0.4rem 0.6rem;
 		font-family: 'Roboto Slab', 'Noto Sans', system-ui, sans-serif;
@@ -135,14 +135,14 @@
 			color 180ms ease;
 	}
 
-	.football-analysis-buttons button:hover,
-	.football-analysis-buttons button:focus-within,
-	.football-analysis-buttons button.active {
+	.press-click-thingys button:hover,
+	.press-click-thingys button:focus-within,
+	.press-click-thingys button.active {
 		background-color: #ff4499;
 		color: #0a002b;
 	}
 
-	.section-content {
+	.still-the-content-protecting-thingy {
 		display: flex;
 		flex-direction: row;
 		flex: 1;
@@ -154,21 +154,21 @@
 		border-radius: 20px;
 	}
 
-	.video-player {
+	.moving-images-thingy {
 		position: relative;
 		width: 70%;
 		object-fit: fill;
 		overflow-y: auto;
 	}
 
-	.video-player img {
+	.moving-images-thingy img {
 		width: 100%;
 		aspect-ratio: 1.7777 / 1;
 		padding: 1rem;
 		border-radius: 20px;
 	}
 
-	.loading-indicator {
+	.uhh-disassociation {
 		position: absolute;
 		inset: 0;
 		z-index: 1;
@@ -180,11 +180,11 @@
 		border-radius: 20px;
 	}
 
-	.active-info {
+	.text-of-the-moving-images-thingy {
 		margin-left: 1rem;
 	}
 
-	.video-list {
+	.so-many-moving-images-thingy {
 		display: flex;
 		flex-direction: column;
 		width: 30%;
@@ -196,7 +196,7 @@
 		overflow-y: auto;
 	}
 
-	.video-small {
+	.pressing-the-moving-images-thingy {
 		width: 100%;
 		padding: 0;
 		color: inherit;
@@ -205,48 +205,48 @@
 		cursor: pointer;
 	}
 
-	.video-row {
+	.a-single-moving-images-thingy {
 		display: flex;
 		flex-direction: row;
 		gap: 1rem;
 	}
 
-	.video-info h3,
-	.video-info p {
+	.text-of-the-suggested-moving-images-thingy h3,
+	.text-of-the-suggested-moving-images-thingy p {
 		-webkit-line-clamp: 2;
 		line-clamp: 2;
 		overflow: hidden;
 	}
 
-	.video-info h3,
-	.active-info h3 {
+	.text-of-the-suggested-moving-images-thingy h3,
+	.text-of-the-moving-images-thingy h3 {
 		font-family: 'Roboto Slab', 'Noto Sans', system-ui, sans-serif;
 		font-weight: 700;
 		margin-bottom: 0.5rem;
 	}
 
-	.video-info h3 {
+	.text-of-the-suggested-moving-images-thingy h3 {
 		color: #f7768e;
 		font-size: 1.6rem;
 	}
 
-	.active-info h3 {
+	.text-of-the-moving-images-thingy h3 {
 		color: #00ffd2;
 		font-size: 1.8rem;
 	}
 
-	.video-info p,
-	.active-info p {
+	.text-of-the-suggested-moving-images-thingy p,
+	.text-of-the-moving-images-thingy p {
 		color: #fff;
 		font-family: 'Open Sans', system-ui, sans-serif;
 		font-weight: 500;
 	}
 
-	.video-info p {
+	.text-of-the-suggested-moving-images-thingy p {
 		font-size: 1rem;
 	}
 
-	.active-info p {
+	.text-of-the-moving-images-thingy p {
 		font-size: 1.2rem;
 	}
 </style>
