@@ -49,7 +49,8 @@
 		isolation: isolate;
 		overflow: hidden;
 		width: 85dvw;
-		height: 90dvh;
+		height: fit-content;
+		min-height: 90dvh;
 		margin-top: 3rem;
 		margin-inline: auto;
 		justify-content: space-between;
@@ -64,13 +65,20 @@
 	}
 
 	.flashbacks {
-		display: flex;
-		flex-direction: column;
-		justify-content: space-around;
 		position: absolute;
 		inset: 0 auto 0 1rem;
 		z-index: 2;
-		margin-left: 1.5rem;
+		display: flex;
+		flex-direction: row;
+		justify-content: space-around;
+		width: calc(100% - 2rem);
+		overflow-x: auto;
+		scrollbar-width: none;
+	}
+
+	.flashbacks::-webkit-scrollbar {
+		width: 0px;
+		background: transparent;
 	}
 
 	.a-metaphor-for-time {
@@ -80,8 +88,8 @@
 	}
 
 	.a-metaphor-for-time hr {
-		width: 4px;
-		height: 100%;
+		width: 100%;
+		height: 4px;
 		margin: 5% auto;
 		border: 0;
 		background: #bb9af7;
@@ -90,10 +98,11 @@
 	.flashbacks button {
 		position: relative;
 		z-index: 1;
+		height: fit-content;
 		display: flex;
 		flex-direction: column;
 		align-items: center;
-		padding: 0.4rem;
+		padding: clamp(0.25rem, 1dvw, 0.4rem);
 		border: 1px solid #bb9af7;
 		border-radius: 6px;
 		color: #fff;
@@ -106,16 +115,21 @@
 		background: #bb9af7;
 	}
 
+	.flashbacks h2 {
+		font-size: clamp(0.8rem, 2dvw, 1.5rem);
+		white-space: nowrap;
+	}
+
 	.flashbacks p {
 		font-family: 'Open Sans', system-ui, sans-serif;
 		font-style: italic;
+		font-size: clamp(0.5rem, 2dvw, 1.2rem);
 	}
 
 	.supposed-to-be-spinning-thingy {
 		position: absolute;
 		inset: 0;
 		z-index: 0;
-		padding: 0;
 	}
 
 	.supposed-to-be-spinning-thingy img {
@@ -141,12 +155,36 @@
 	.some-words-from-our-sponsor {
 		position: absolute;
 		right: 1.5rem;
-		bottom: 1.5rem;
+		bottom: 0;
 		z-index: 1;
-		max-width: min(36rem, 70%);
 		padding: 1rem;
 		color: white;
 		background: rgb(10 0 43 / 75%);
 		border-radius: 8px;
+	}
+
+	@media (min-width: 1024px) {
+		.a-throwback-in-time {
+			height: 90dvh;
+		}
+
+		.flashbacks {
+			flex-direction: column;
+			width: fit-content;
+		}
+
+		.a-metaphor-for-time hr {
+			width: 4px;
+			height: 100%;
+			margin: 5% auto;
+			border: 0;
+			background: #bb9af7;
+		}
+
+		.some-words-from-our-sponsor {
+			bottom: 1.5rem;
+			margin: 0;
+			max-width: min(36rem, 70%);
+		}
 	}
 </style>

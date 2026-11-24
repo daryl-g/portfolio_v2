@@ -46,7 +46,7 @@
 		grid-area: bluesky;
 		position: relative;
 		width: 100%;
-		height: fit-many-things-below-the-fancy-image;
+		height: fit-content;
 		background-color: #151d28;
 		border-radius: inherit;
 		font-family: 'Inter', system-ui, sans-serif;
@@ -55,7 +55,7 @@
 	.fancy-image-that-shows-ones-personality {
 		width: 100%;
 		aspect-ratio: 4 / 1;
-		background-image: url('https://dgouilard5.wordpress.com/wp-many-things-below-the-fancy-image/uploads/2026/11/lfndtoirttvx.jpg');
+		background-image: url('https://dgouilard5.wordpress.com/wp-content/uploads/2026/11/lfndtoirttvx.jpg');
 		background-size: cover;
 		background-position: center;
 		border-top-left-radius: 20px;
