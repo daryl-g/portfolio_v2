@@ -2,8 +2,6 @@
 
 Building upon my current portfolio hosted on Wordpress (v1.0), this version aims to be a front-end portfolio developed solely using TypeScript and Svelte while using the current Wordpress infrastructure for backend and content management (since I'm too lazy to build my own).
 
-**Note to self**: tbf, there's actually not that much content to manage anyway, it is mostly media stuff like images and videos, the contents itself are backed into the actual page instead.
-
 ## Ideas
 
 **Responsive/Mobile ver.**:
@@ -11,8 +9,8 @@ Recycle the layout of Portfolio v1.0 but adapt it to the new layout and design.
 
 **Layout**:
 
-- Static page that relies on no scrolling with animated background (most likely just gradient colour moving around to create atmosphere).
-- Contain all contents within the 85% area from the centre of the page, remaining 15% from the borders are left blank intentionally.
+- Mimicking my CachyOS/Hyprland desktop layout.
+- Will look quite similar to a dashboard with many small components filling the screen.
 
 **Home page**:
 

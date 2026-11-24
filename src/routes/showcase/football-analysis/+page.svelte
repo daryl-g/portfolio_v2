@@ -6,7 +6,7 @@
 	// Custom component
 	import ShowcaseHeader from '#lib/components/showcase/ShowcaseHeader.svelte';
 	import VideoPlayer from '#lib/components/showcase/VideoPlayer.svelte';
-	import Divider from '#lib/components/Divider.svelte';
+	import Expander from '#lib/components/Expander.svelte';
 </script>
 
 <div class="content-protecting-thingy">
@@ -28,7 +28,9 @@
 		{#if activeTab === 'Video analysis'}
 			<VideoPlayer />
 		{:else if activeTab === 'Data analysis'}
-			<p>Data analysis</p>
+			<Expander header={'Data analysis'}>
+				<p>Blah</p>
+			</Expander>
 		{:else}
 			<p>Team & Player analysis</p>
 		{/if}
