@@ -5,8 +5,8 @@
 	import Bluesky from '#lib/components/contact/Bluesky.svelte';
 </script>
 
-<div class="contact-content">
-	<div class="contact-grid">
+<div class="a-text-message-will-do">
+	<div class="supposed-to-be-a-desktop">
 		<Discord />
 		<Mail />
 		<Bluesky />
@@ -14,12 +14,12 @@
 </div>
 
 <style>
-	.contact-content {
+	.a-text-message-will-do {
 		display: flex;
 		flex-direction: column;
 	}
 
-	.contact-grid {
+	.supposed-to-be-a-desktop {
 		flex: 1;
 		gap: 1rem;
 		align-content: center;
@@ -29,11 +29,11 @@
 
 	/* Responsive layout */
 	@media (min-width: 1080px) {
-		.contact-content {
+		.a-text-message-will-do {
 			width: 80dvw;
 			margin-inline: auto;
 		}
-		.contact-grid {
+		.supposed-to-be-a-desktop {
 			display: grid;
 			grid-template:
 				'discord discord' auto
@@ -44,7 +44,7 @@
 		}
 	}
 	@media (max-width: 1079px) {
-		.contact-grid {
+		.supposed-to-be-a-desktop {
 			display: flex;
 			flex-direction: column;
 			width: 90%;

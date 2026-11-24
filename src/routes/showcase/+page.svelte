@@ -10,11 +10,11 @@
 	import Slideshow from '#lib/components/Slideshow.svelte';
 </script>
 
-<div class="showcase-grid">
+<div class="many-square-thingies">
 	{#each images.slice(0, 3) as work}
-		<div class="{work.tag}-showcase-component showcase-component">
+		<div class="{work.tag}-containing-thingy containing-thingies">
 			<a href="/showcase/{work.tag}">
-				<div class="{work.tag}-showcase-overlay showcase-overlay">
+				<div class="{work.tag}-curtain-but-not-a-curtain curtain-but-not-a-curtain">
 					<span class="material-symbols-outlined" style="color:{work.colour}">{work.icon}</span>
 					<p style="color:{work.colour}">{work.title}</p>
 				</div>
@@ -22,12 +22,12 @@
 			</a>
 		</div>
 	{/each}
-	<div class="graphic-design-showcase-component showcase-component">
+	<div class="graphic-design-containing-thingy containing-thingies">
 		<a href="/showcase/graphic-design">
-			<div class="graphic-design-showcase-overlay showcase-overlay">
-				<span class="material-symbols-outlined" style="color:{images[3].colour}"
-					>{images[3].icon}</span
-				>
+			<div class="graphic-design-curtain-but-not-a-curtain curtain-but-not-a-curtain">
+				<span class="material-symbols-outlined" style="color:{images[3].colour}">
+					{images[3].icon}
+				</span>
 				<p style="color:{images[3].colour}">{images[3].title}</p>
 			</div>
 			<Slideshow
@@ -37,9 +37,9 @@
 			/>
 		</a>
 	</div>
-	<div class="blogging-showcase-component showcase-component">
+	<div class="blogging-containing-thingy containing-thingies">
 		<a href="/showcase/blogging">
-			<div class="blogging-showcase-overlay showcase-overlay">
+			<div class="blogging-curtain-but-not-a-curtain curtain-but-not-a-curtain">
 				<span class="material-symbols-outlined" style="color:#bb9af7">edit</span>
 				<p style="color:#bb9af7">Blogging</p>
 			</div>
@@ -52,7 +52,7 @@
 </div>
 
 <style>
-	.showcase-grid {
+	.many-square-thingies {
 		display: grid;
 		gap: 1rem;
 		padding: 1rem;
@@ -63,16 +63,16 @@
 	}
 
 	/* Title overlay */
-	.showcase-grid > div {
+	.many-square-thingies > div {
 		position: relative;
 		border-radius: 20px;
 	}
 
-	.showcase-grid > div > a {
+	.many-square-thingies > div > a {
 		border-radius: inherit;
 	}
 
-	.showcase-grid > div > a > div {
+	.many-square-thingies > div > a > div {
 		position: absolute;
 		inset: 0;
 		z-index: 1;
@@ -83,7 +83,7 @@
 		border-radius: inherit;
 	}
 
-	.showcase-grid img {
+	.many-square-thingies img {
 		display: block;
 		width: 100%;
 		height: 100%;
@@ -92,11 +92,11 @@
 		border-radius: inherit;
 	}
 
-	.showcase-grid span {
+	.many-square-thingies span {
 		font-size: 5rem;
 	}
 
-	.showcase-grid p {
+	.many-square-thingies p {
 		font-family: 'Roboto Slab', sans-serif;
 		font-size: 2rem;
 		font-weight: 500;
@@ -104,8 +104,8 @@
 	}
 
 	/* Only displays on hover */
-	.showcase-grid > div:hover > a > div,
-	.showcase-grid > div:focus-within > a > div {
+	.many-square-thingies > div:hover > a > div,
+	.many-square-thingies > div:focus-within > a > div {
 		opacity: 1;
 		visibility: visible;
 		transition:
@@ -114,78 +114,78 @@
 	}
 
 	/* Hover indication */
-	.showcase-component:hover,
-	.showcase-component:focus-within {
+	.containing-thingies:hover,
+	.containing-thingies:focus-within {
 		width: 90%;
 		height: 90%;
 		margin-inline: auto;
 	}
 
-	.showcase-overlay {
+	.curtain-but-not-a-curtain {
 		background-color: #0a002bcc;
 	}
 
-	.showcase-overlay:hover {
+	.curtain-but-not-a-curtain:hover {
 		border: 2px solid transparent;
 	}
 
 	/* Background gradient for individual overlays */
-	.football-analysis-showcase-overlay {
+	.football-analysis-curtain-but-not-a-curtain {
 		grid-area: football;
 	}
 
-	.data-science-showcase-overlay {
+	.data-science-curtain-but-not-a-curtain {
 		grid-area: data;
 	}
 
-	.software-dev-showcase-overlay {
+	.software-dev-curtain-but-not-a-curtain {
 		grid-area: dev;
 	}
 
-	.graphic-design-showcase-overlay {
+	.graphic-design-curtain-but-not-a-curtain {
 		grid-area: design;
 	}
 
-	.blogging-showcase-overlay {
+	.blogging-curtain-but-not-a-curtain {
 		grid-area: blog;
 	}
 
-	.football-analysis-showcase-overlay:hover {
+	.football-analysis-curtain-but-not-a-curtain:hover {
 		border-color: #ff4499;
 	}
 
-	.data-science-showcase-overlay:hover {
+	.data-science-curtain-but-not-a-curtain:hover {
 		border-color: #ea7600;
 	}
 
-	.software-dev-showcase-overlay:hover {
+	.software-dev-curtain-but-not-a-curtain:hover {
 		border-color: #13dbb7;
 	}
 
-	.graphic-design-showcase-overlay:hover {
+	.graphic-design-curtain-but-not-a-curtain:hover {
 		border-color: #05e0fc;
 	}
 
-	.blogging-showcase-overlay:hover {
+	.blogging-curtain-but-not-a-curtain:hover {
 		border-color: #bb96f7;
 	}
 
 	/* Responsive layout */
 	@media (min-width: 768px) {
-		.showcase-grid {
+		.many-square-thingies {
 			grid-template:
 				'football data' 33%
 				'dev design' 33%
 				'blog blog' 33%
 				/ 1fr 1fr;
 		}
-		.blogging-showcase-component {
+		.blogging-containing-thingy {
 			grid-column: 1 / span 2;
 		}
 	}
 
 	@media (max-width: 767px) {
-		.showcase-grid {
+		.many-square-thingies {
 			grid-template:
 				'football' 19%
 				'data' 19%
@@ -194,11 +194,11 @@
 				'blog'
 				/ auto;
 		}
-		.showcase-grid span {
+		.many-square-thingies span {
 			font-size: 3rem;
 		}
 
-		.showcase-grid p {
+		.many-square-thingies p {
 			font-size: 1.25rem;
 		}
 	}

@@ -3,12 +3,12 @@
 	import ShowcaseHeader from '#lib/components/showcase/ShowcaseHeader.svelte';
 </script>
 
-<div class="football-content">
+<div class="layout-organiser-thingy">
 	<ShowcaseHeader icon={'edit'} title={'Blogging'} colour={'#bb9af7'} />
 </div>
 
 <style>
-	.football-content {
+	.layout-organiser-thingy {
 		width: 85vw;
 		margin-inline: auto;
 	}

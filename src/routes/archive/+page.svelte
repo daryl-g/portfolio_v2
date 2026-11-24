@@ -8,9 +8,9 @@
 	let selectedImage = $derived(reversedImages[selectedIndex]);
 </script>
 
-<div class="archive-container">
-	<nav class="archive-timeline" aria-label="Portfolio versions">
-		<div class="archive-line" aria-hidden="true"><hr /></div>
+<div class="a-throwback-in-time">
+	<nav class="flashbacks" aria-label="Portfolio versions">
+		<div class="a-metaphor-for-time" aria-hidden="true"><hr /></div>
 
 		{#each reversedImages as image, index}
 			<button
@@ -26,7 +26,7 @@
 		{/each}
 	</nav>
 
-	<div class="archive-carousel" aria-live="polite">
+	<div class="supposed-to-be-spinning-thingy" aria-live="polite">
 		{#each reversedImages as image, index}
 			<img
 				class:active={selectedIndex === index}
@@ -35,7 +35,7 @@
 				aria-hidden={selectedIndex !== index}
 			/>
 		{/each}
-		<div class="image-desc">
+		<div class="some-words-from-our-sponsor">
 			<h2>Version {selectedImage.version} · {selectedImage.year}</h2>
 			<p>{selectedImage.desc}</p>
 		</div>
@@ -43,7 +43,7 @@
 </div>
 
 <style>
-	.archive-container {
+	.a-throwback-in-time {
 		display: flex;
 		position: relative;
 		isolation: isolate;
@@ -57,13 +57,13 @@
 		border-radius: 20px;
 	}
 
-	.archive-container h2 {
+	.a-throwback-in-time h2 {
 		font-family: 'Roboto Slab', 'Noto Sans', system-ui, sans-serif;
 		font-weight: 600;
 		font-size: 1.5rem;
 	}
 
-	.archive-timeline {
+	.flashbacks {
 		display: flex;
 		flex-direction: column;
 		justify-content: space-around;
@@ -73,13 +73,13 @@
 		margin-left: 1.5rem;
 	}
 
-	.archive-line {
+	.a-metaphor-for-time {
 		position: absolute;
 		inset: 0;
 		pointer-events: none;
 	}
 
-	.archive-line hr {
+	.a-metaphor-for-time hr {
 		width: 4px;
 		height: 100%;
 		margin: 5% auto;
@@ -87,7 +87,7 @@
 		background: #bb9af7;
 	}
 
-	.archive-timeline button {
+	.flashbacks button {
 		position: relative;
 		z-index: 1;
 		display: flex;
@@ -101,24 +101,24 @@
 		cursor: pointer;
 	}
 
-	.archive-timeline button.active {
+	.flashbacks button.active {
 		color: #0a002b;
 		background: #bb9af7;
 	}
 
-	.archive-timeline p {
+	.flashbacks p {
 		font-family: 'Open Sans', system-ui, sans-serif;
 		font-style: italic;
 	}
 
-	.archive-carousel {
+	.supposed-to-be-spinning-thingy {
 		position: absolute;
 		inset: 0;
 		z-index: 0;
 		padding: 0;
 	}
 
-	.archive-carousel img {
+	.supposed-to-be-spinning-thingy img {
 		position: absolute;
 		inset: 0;
 		width: 100%;
@@ -128,17 +128,17 @@
 		transition: opacity 700ms ease;
 	}
 
-	.archive-carousel img.active {
+	.supposed-to-be-spinning-thingy img.active {
 		opacity: 1;
 	}
 
 	@media (prefers-reduced-motion: reduce) {
-		.archive-carousel img {
+		.supposed-to-be-spinning-thingy img {
 			transition: none;
 		}
 	}
 
-	.image-desc {
+	.some-words-from-our-sponsor {
 		position: absolute;
 		right: 1.5rem;
 		bottom: 1.5rem;
