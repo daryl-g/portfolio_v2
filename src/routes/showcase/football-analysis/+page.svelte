@@ -1,36 +1,45 @@
 <script lang="ts">
+	import { page } from '$app/state';
+
 	// Tabs list
-	const tabs: string[] = ['Video analysis', 'Data analysis', 'Team & Player analysis'];
-	let activeTab: string = $state(tabs[0]);
+	const tabs: {
+		label: string;
+		id: string;
+	}[] = [
+		{ label: 'Video analysis', id: 'video-analysis' },
+		{ label: 'Data analysis', id: 'data-analysis' },
+		{ label: 'Team & Player analysis', id: 'team-player-analysis' }
+	];
+	let activeTab: string = $state(tabs[0].label);
 
 	// Custom component
 	import ShowcaseHeader from '#lib/components/showcase/ShowcaseHeader.svelte';
+	import ProjectsList from '#lib/components/showcase/ProjectsList.svelte';
 	import VideoPlayer from '#lib/components/showcase/VideoPlayer.svelte';
-	import Expander from '#lib/components/Expander.svelte';
 </script>
 
 <div class="content-protecting-thingy">
 	<ShowcaseHeader icon={'sports_soccer'} title={'Football Analysis'} colour={'#ff4499'} />
 	<div class="press-click-thingys">
 		{#each tabs as tab}
-			<button
-				type="button"
-				role="tab"
-				class:active={activeTab === tab}
-				aria-selected={activeTab === tab}
-				onclick={() => (activeTab = tab)}
-			>
-				<p>{tab}</p>
-			</button>
+			<a href={`#${tab.id}`}>
+				<button
+					type="button"
+					role="tab"
+					class:active={activeTab === tab.label}
+					aria-selected={activeTab === tab.label}
+					onclick={() => (activeTab = tab.label)}
+				>
+					<p>{tab.label}</p>
+				</button>
+			</a>
 		{/each}
 	</div>
 	<div class="still-the-content-protecting-thingy">
 		{#if activeTab === 'Video analysis'}
 			<VideoPlayer />
 		{:else if activeTab === 'Data analysis'}
-			<Expander header={'Data analysis'}>
-				<p>Blah</p>
-			</Expander>
+			<ProjectsList />
 		{:else}
 			<p>Team & Player analysis</p>
 		{/if}
@@ -49,7 +58,7 @@
 
 	.press-click-thingys {
 		display: flex;
-		flex-direction: row;
+		flex-direction: column;
 		justify-content: center;
 		margin: 1.5rem 0;
 		gap: 1rem;
@@ -61,6 +70,7 @@
 		font-family: 'Roboto Slab', 'Noto Sans', system-ui, sans-serif;
 		font-weight: 600;
 		font-size: 1.3rem;
+		justify-content: center;
 		color: #fff;
 		border: 1px solid #ff4499;
 		border-radius: 10px;
@@ -89,8 +99,12 @@
 		border-radius: 20px;
 	}
 
+	/* Responsive layout */
 	@media (min-width: 1024px) {
 		.still-the-content-protecting-thingy {
+			flex-direction: row;
+		}
+		.press-click-thingys {
 			flex-direction: row;
 		}
 	}

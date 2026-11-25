@@ -22,7 +22,7 @@
 		justify-content: center;
 		align-items: center;
 		min-height: 0;
-		margin-top: 3rem;
+		margin-top: 1.5rem;
 		padding-block: 0.75rem 1.5rem;
 		color: #fff;
 		font-size: clamp(2rem, 4dvw, 4rem);

@@ -6,13 +6,11 @@
 		header = 'Expander',
 		icon = '',
 		bgColour = '#fff',
-		borderColour = '#fff',
 		headerColour = '#000',
 		children
 	}: {
 		header?: string;
 		icon?: string;
-		borderColour?: string;
 		headerColour?: string;
 		bgColour?: string;
 		children?: Snippet;
@@ -23,24 +21,22 @@
 </script>
 
 <div
-	class="expander"
-	style:--border-colour={borderColour}
+	class="folding-expanding-thingy"
 	style:--header-colour={headerColour}
 	style:--bg-colour={bgColour}
 >
 	<button
 		type="button"
-		role="tab"
-		class="expander-toggle"
+		class="fancy-pressing-thingy"
 		aria-expanded={expanded}
-		aria-controls="expander-content"
+		aria-controls="many-things-below"
 		onclick={() => (expanded = !expanded)}
 	>
-		<div class="expander-header">
+		<div class="big-text-that-describes-the-thing">
 			{#if icon}
 				<span class="material-symbols-outlined">{icon}</span>
 			{/if}
-			<h3>{header}</h3>
+			<h1>{header}</h1>
 		</div>
 		{#if !expanded}
 			<span class="material-symbols-outlined">arrow_drop_down</span>
@@ -50,63 +46,64 @@
 	</button>
 
 	{#if expanded && children}
-		<div id="expander-content" class="expander-content" class:expanded>
+		<div id="many-things-below" class="many-things-below" class:expanded>
 			{@render children()}
 		</div>
 	{/if}
 </div>
 
 <style>
-	.expander {
+	.folding-expanding-thingy {
 		width: 100%;
 		height: fit-content;
 	}
 
-	.expander button {
+	.folding-expanding-thingy button {
 		width: 100%;
 		display: flex;
 		flex-direction: row;
 		justify-content: space-between;
 		padding: 0.5rem 0.8rem;
 		cursor: pointer;
-		background: linear-gradient(45deg, var(--bg-colour) 0%, transparent 60%);
-		border: 1px solid var(--border-colour);
+		background: linear-gradient(45deg, var(--bg-colour) 0%, transparent 40%);
+		border: 1px solid #3d3d3d;
 		border-radius: 10px;
 		transition:
 			background-color 300ms ease,
 			background 300ms ease;
 	}
 
-	.expander button[aria-expanded='true'] {
-		background-color: var(--border-colour);
+	.folding-expanding-thingy button[aria-expanded='true'] {
+		background-color: var(--bg-colour);
+		border: none;
 		border-bottom-left-radius: 0;
 		border-bottom-right-radius: 0;
 	}
 
-	.expander-header {
+	.big-text-that-describes-the-thing {
 		display: flex;
 		flex-direction: row;
 	}
 
-	.expander-header h3 {
+	.big-text-that-describes-the-thing h1 {
 		color: var(--header-colour);
 		font-family: 'Roboto Slab', 'Noto Sans', system-ui, sans-serif;
 		font-weight: 700;
 		font-size: 1.3rem;
 	}
 
-	.expander-toggle span {
-		color: var(--header-colour);
+	.fancy-pressing-thingy span {
+		color: #fff;
 		font-size: 2rem;
 	}
 
-	.expander-content {
+	.many-things-below {
 		padding: 0.5rem 0.8rem;
-		border: 1px solid var(--border-colour);
+		border: 1px solid #3d3d3d;
 		border-top: none;
 		border-bottom-left-radius: 10px;
 		border-bottom-right-radius: 10px;
-		overflow: hidden;
+		overflow-y: scroll;
 		font-family: 'Open Sans', system-ui, sans-serif;
 	}
 </style>
