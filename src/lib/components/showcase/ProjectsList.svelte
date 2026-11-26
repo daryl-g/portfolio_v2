@@ -2,6 +2,8 @@
 	// Custom component
 	import OptaForum from './data-analysis/OptaForum.svelte';
 	import FootballAustralia from './data-analysis/FootballAustralia.svelte';
+	import OnSports from './data-analysis/OnSports.svelte';
+	import BrisbaneOlympic from './data-analysis/BrisbaneOlympic.svelte';
 	import Expander from '#lib/components/Expander.svelte';
 </script>
 
@@ -11,8 +13,8 @@
 	<Expander header={'Stenhousemuir FC'} bgColour={'#650e11'} headerColour={'#f69325'}></Expander>
 	<Expander header={'Brisbane Roar FC'} bgColour={'#ff6000'} headerColour={'#fff'}></Expander>
 	<Expander header={'Melbourne Knights FC'} bgColour={'#ee1a1a'} headerColour={'#fff'}></Expander>
-	<Expander header={'VTVCab - On Sports'} bgColour={'#ec1c24'} headerColour={'#fff'}></Expander>
-	<Expander header={'Brisbane Olympic FC'} bgColour={'#b20f0f'} headerColour={'#fff'}></Expander>
+	<OnSports />
+	<BrisbaneOlympic />
 </div>
 
 <style>

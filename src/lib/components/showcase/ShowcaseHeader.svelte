@@ -25,7 +25,7 @@
 		margin-top: 1.5rem;
 		padding-block: 0.75rem 1.5rem;
 		color: #fff;
-		font-size: clamp(2rem, 4dvw, 4rem);
+		font-size: clamp(2rem, 4dvw, 3rem);
 		background: linear-gradient(180deg, rgba(10, 0, 43, 0) 75%, var(--gradient-colour) 130%);
 		border-radius: 0 0 50% 50% / 0 0 40% 40%;
 	}

@@ -1,6 +1,4 @@
 <script lang="ts">
-	import { page } from '$app/state';
-
 	// Tabs list
 	const tabs: {
 		label: string;
@@ -104,6 +102,9 @@
 		.still-the-content-protecting-thingy {
 			flex-direction: row;
 		}
+	}
+
+	@media (min-width: 767px) {
 		.press-click-thingys {
 			flex-direction: row;
 		}
