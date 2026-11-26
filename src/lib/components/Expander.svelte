@@ -98,12 +98,14 @@
 	}
 
 	.many-things-below {
+		max-height: 70dvh;
+		min-height: 0;
 		padding: 0.5rem 0.8rem;
 		border: 1px solid #3d3d3d;
 		border-top: none;
 		border-bottom-left-radius: 10px;
 		border-bottom-right-radius: 10px;
-		overflow-y: scroll;
+		overflow-y: auto;
 		font-family: 'Open Sans', system-ui, sans-serif;
 	}
 </style>

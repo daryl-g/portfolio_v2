@@ -2,42 +2,42 @@
 	// All blog articles
 	import articlesJson from '#lib/data/blog_articles.json';
 
-	type Article = { img: string; link: string; title: string };
+	type Article = { date: string; img: string; link: string; title: string };
 	const articles: Record<string, Article[]> = articlesJson;
-
-	// Active tab
-	let activeTab: string = $state(Object.keys(articles)[0]);
 
 	// Custom component
 	import ShowcaseHeader from '#lib/components/showcase/ShowcaseHeader.svelte';
+	import Expander from '#lib/components/Expander.svelte';
 </script>
 
 <div class="layout-organiser-thingy">
 	<ShowcaseHeader icon={'edit'} title={'Blogging'} colour={'#bb9af7'} />
-	<div class="press-click-thingys">
-		{#each Object.keys(articles) as publisher}
-			<button
-				type="button"
-				role="tab"
-				class:active={activeTab === publisher}
-				aria-selected={activeTab === publisher}
-				onclick={() => (activeTab = publisher)}
-			>
-				<p>{publisher}</p>
-			</button>
-		{/each}
-	</div>
+	<p class="intro-text">
+		I have written and contributed to many blogs since 2018 and have since moved to writing on my
+		own blogs.
+	</p>
 	<div class="still-the-content-protecting-thingy">
-		{#each articles[activeTab] as article}
-			<a
-				href={article.link}
-				target="_blank"
-				rel="noopener"
-				referrerpolicy="no-referrer-when-downgrade"
-			>
-				<img src={article.img} alt="" />
-				<h2>{article.title}</h2>
-			</a>
+		{#each Object.keys(articles) as publisher}
+			<Expander header={publisher} bgColour={'#bb9af7'} headerColour={'#fff'}>
+				<div class="so-many-written-thingies">
+					{#each articles[publisher] as article}
+						<a
+							href={article.link}
+							target="_blank"
+							rel="noopener"
+							referrerpolicy="no-referrer-when-downgrade"
+						>
+							{#if article.img !== ''}
+								<img src={article.img} alt="Thumbnail image for my article '{article.title}'" />
+							{/if}
+							<div class="written-thingies-info">
+								<h2>{article.title}</h2>
+								<p>{article.date}</p>
+							</div>
+						</a>
+					{/each}
+				</div>
+			</Expander>
 		{/each}
 	</div>
 </div>
@@ -53,46 +53,23 @@
 		margin-inline: auto;
 	}
 
-	.press-click-thingys {
-		display: flex;
-		flex-direction: column;
-		justify-content: center;
-		margin: 1.5rem 0;
-		gap: 1rem;
-	}
-
-	.press-click-thingys button {
-		display: flex;
-		padding: 0.4rem 0.6rem;
-		font-family: 'Roboto Slab', 'Noto Sans', system-ui, sans-serif;
-		font-weight: 600;
-		font-size: 1.3rem;
-		justify-content: center;
+	.intro-text {
+		margin-top: 1.5rem;
 		color: #fff;
-		border: 1px solid #bb9af7;
-		border-radius: 10px;
-		cursor: pointer;
-		transition:
-			background-color 180ms ease,
-			color 180ms ease;
-	}
-
-	.press-click-thingys button:hover,
-	.press-click-thingys button:focus-within,
-	.press-click-thingys button.active {
-		background-color: #bb9af7;
-		color: #0a002b;
+		font-family: 'Open Sans', 'Roboto', system-ui, sans-serif;
+		font-weight: 500;
+		font-size: 1.2rem;
+		text-align: center;
 	}
 
 	.still-the-content-protecting-thingy {
-		width: 85%;
-		display: grid;
-		grid-template-columns: auto;
+		width: 90%;
 		min-height: 0;
+		display: flex;
+		flex-direction: column;
 		gap: 1rem;
-		margin: 1rem;
+		margin-top: 2rem;
 		margin-inline: auto;
-		overflow-x: scroll;
 	}
 
 	.still-the-content-protecting-thingy a {
@@ -111,23 +88,51 @@
 	}
 
 	.still-the-content-protecting-thingy h2 {
-		padding: 1.2rem;
 		color: #fff;
 		font-family: 'Roboto Slab', 'Noto Sans', system-ui, sans-serif;
 		font-weight: 600;
 		font-size: 1.1rem;
 	}
 
-	/* Responsive layout */
-	@media (min-width: 1024px) {
-		.still-the-content-protecting-thingy {
-			grid-template-columns: repeat(3, 1fr);
-		}
+	.so-many-written-thingies {
+		display: grid;
+		grid-template-columns: auto;
+		gap: 1rem;
+		margin-top: 0.5rem;
+		overflow-y: scroll;
+	}
+
+	.written-thingies-info {
+		display: flex;
+		flex-direction: column;
+		gap: 0.3rem;
+		padding: 1.2rem;
+	}
+
+	.written-thingies-info p {
+		color: #fff;
+		font-family: 'Open Sans', system-ui, sans-serif;
+		font-size: 0.8rem;
 	}
 
 	@media (min-width: 767px) {
-		.press-click-thingys {
+		.so-many-written-thingies {
+			grid-template-columns: repeat(3, 1fr);
+		}
+
+		.still-the-content-protecting-thingy a {
 			flex-direction: row;
+		}
+
+		.still-the-content-protecting-thingy a:hover {
+			border: 2px solid #bb9af7;
+		}
+
+		.still-the-content-protecting-thingy img {
+			width: 70%;
+			height: 100%;
+			border-bottom-left-radius: 20px;
+			border-top-right-radius: 0px;
 		}
 	}
 </style>
