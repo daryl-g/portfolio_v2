@@ -47,6 +47,16 @@
 				alt="Opposition analysis screen for Olympic's data dashboard, with different visualisation options and dropdown to pick different past matches. Have worked with previous schedule, now throwing an error due to no upcoming match"
 			/>
 		</div>
-		<div class="olympicfc-contents project-contents"></div>
+		<div class="olympicfc-contents project-contents">
+			<h2 class="background-header">Background</h2>
+			<p>
+				In 2024, I was offered the opportunity to assist Football Australia's Data & Insights
+				department during a transition period and in the run-up to the 2026 AFC Women's Asian Cup
+				and 2026 FIFA World Cup. As one of the first on-board members of the department, I was
+				tasked to assess and migrate existing in-house tools and projects while introducing new
+				ideas to help the department catch up with the rest of football analytics industry.
+			</p>
+			<Divider {...mutedDivider} thickness={'3px'} />
+		</div>
 	</div>
 </Expander>

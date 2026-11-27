@@ -10,6 +10,9 @@
 	];
 	let activeTab: string = $state(tabs[0].label);
 
+	// Svelte transition
+	import { fly } from 'svelte/transition';
+
 	// Custom component
 	import ShowcaseHeader from '#lib/components/showcase/ShowcaseHeader.svelte';
 	import ProjectsList from '#lib/components/showcase/ProjectsList.svelte';
@@ -35,11 +38,17 @@
 	</div>
 	<div class="still-the-content-protecting-thingy">
 		{#if activeTab === 'Video analysis'}
-			<VideoPlayer />
+			<div class="fancy-moving" in:fly={{ x: 100 }} out:fly={{ x: -100 }}>
+				<VideoPlayer />
+			</div>
 		{:else if activeTab === 'Data analysis'}
-			<ProjectsList />
+			<div class="fancy-moving" in:fly={{ x: 100 }} out:fly={{ x: -100 }}>
+				<ProjectsList />
+			</div>
 		{:else}
-			<p>Team & Player analysis</p>
+			<div class="fancy-moving" in:fly={{ x: 100 }} out:fly={{ x: -100 }}>
+				<p>Team & Player analysis</p>
+			</div>
 		{/if}
 	</div>
 </div>
@@ -85,6 +94,12 @@
 		color: #0a002b;
 	}
 
+	.fancy-moving {
+		width: 100%;
+		display: flex;
+		flex-direction: column;
+	}
+
 	.still-the-content-protecting-thingy {
 		display: flex;
 		flex-direction: column;
@@ -99,6 +114,7 @@
 
 	/* Responsive layout */
 	@media (min-width: 1024px) {
+		.fancy-moving,
 		.still-the-content-protecting-thingy {
 			flex-direction: row;
 		}

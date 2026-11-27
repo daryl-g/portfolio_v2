@@ -18,7 +18,7 @@
 	</p>
 	<div class="still-the-content-protecting-thingy">
 		{#each Object.keys(articles) as publisher}
-			<Expander header={publisher} bgColour={'#bb9af7'} headerColour={'#fff'}>
+			<Expander header={publisher} bgColour={'#bb9af7'} headerColour={'#fff'} nativeScroll={true}>
 				<div class="so-many-written-thingies">
 					{#each articles[publisher] as article}
 						<a

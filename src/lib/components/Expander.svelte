@@ -5,12 +5,14 @@
 	let {
 		header = 'Expander',
 		icon = '',
+		nativeScroll = false,
 		bgColour = '#fff',
 		headerColour = '#000',
 		children
 	}: {
 		header?: string;
 		icon?: string;
+		nativeScroll?: boolean;
 		headerColour?: string;
 		bgColour?: string;
 		children?: Snippet;
@@ -46,7 +48,12 @@
 	</button>
 
 	{#if expanded && children}
-		<div id="many-things-below" class="many-things-below" class:expanded>
+		<div
+			id="many-things-below"
+			class="many-things-below"
+			class:expanded
+			class:native-scroll={nativeScroll}
+		>
 			{@render children()}
 		</div>
 	{/if}
@@ -98,14 +105,17 @@
 	}
 
 	.many-things-below {
-		max-height: 70dvh;
-		min-height: 0;
 		padding: 0.5rem 0.8rem;
 		border: 1px solid #3d3d3d;
 		border-top: none;
 		border-bottom-left-radius: 10px;
 		border-bottom-right-radius: 10px;
-		overflow-y: auto;
 		font-family: 'Open Sans', system-ui, sans-serif;
+	}
+
+	.many-things-below.native-scroll {
+		min-height: 0;
+		max-height: 60dvh;
+		overflow-y: auto;
 	}
 </style>
