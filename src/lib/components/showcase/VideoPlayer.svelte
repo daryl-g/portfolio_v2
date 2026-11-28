@@ -107,8 +107,7 @@
 		min-width: 0;
 		min-height: 0;
 		gap: 1rem;
-		margin-top: 1rem;
-		margin-right: 0.5rem;
+		margin: 1rem 0.5rem 0;
 		overflow-y: auto;
 	}
 

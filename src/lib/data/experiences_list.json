@@ -59,9 +59,9 @@
 			"company": "Melbourne Knights FC",
 			"link": "https://www.melbourneknights.com.au/",
 			"tag": "melbourne-knights",
-			"title": "Performance Analyst",
-			"yearFrom": 2023,
-			"yearTo": 2024
+			"title": "Video Analyst",
+			"yearFrom": 2022.5,
+			"yearTo": 2023.5
 		},
 		{
 			"colour": "#BF0F0F",
@@ -70,7 +70,7 @@
 			"tag": "olympic-fc",
 			"title": "Performance Analyst",
 			"yearFrom": 2020,
-			"yearTo": 2023
+			"yearTo": 2022
 		}
 	]
 }

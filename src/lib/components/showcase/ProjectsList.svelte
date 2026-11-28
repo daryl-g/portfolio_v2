@@ -4,15 +4,17 @@
 	import FootballAustralia from './data-analysis/FootballAustralia.svelte';
 	import OnSports from './data-analysis/OnSports.svelte';
 	import BrisbaneOlympic from './data-analysis/BrisbaneOlympic.svelte';
-	import Expander from '#lib/components/Expander.svelte';
+	import MelbourneKnights from './data-analysis/MelbourneKnights.svelte';
+	import BrisbaneRoar from './data-analysis/BrisbaneRoar.svelte';
+	import Stenhousemuir from './data-analysis/Stenhousemuir.svelte';
 </script>
 
 <div class="many-things-i-worked-on">
 	<OptaForum />
 	<FootballAustralia />
-	<Expander header={'Stenhousemuir FC'} bgColour={'#650e11'} headerColour={'#f69325'}></Expander>
-	<Expander header={'Brisbane Roar FC'} bgColour={'#ff6000'} headerColour={'#fff'}></Expander>
-	<Expander header={'Melbourne Knights FC'} bgColour={'#ee1a1a'} headerColour={'#fff'}></Expander>
+	<Stenhousemuir />
+	<BrisbaneRoar />
+	<MelbourneKnights />
 	<OnSports />
 	<BrisbaneOlympic />
 </div>

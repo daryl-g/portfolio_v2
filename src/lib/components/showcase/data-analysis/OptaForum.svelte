@@ -130,7 +130,7 @@
 				</li>
 				<li><p>• Time constraints limited how deep the research was conducted.</p></li>
 			</ul>
-			<Divider {...mutedDivider} thickness={'1px'} />
+			<Divider {...mutedDivider} thickness={'3px'} />
 			<h2 class="effects-header">Effects</h2>
 			<div class="opta-forum-effects project-effects">
 				<a
