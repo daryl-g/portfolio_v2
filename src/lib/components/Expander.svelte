@@ -4,17 +4,21 @@
 	// Expander props
 	let {
 		header = 'Expander',
+		subheader = '',
 		icon = '',
 		nativeScroll = false,
 		bgColour = '#fff',
 		headerColour = '#000',
+		subheaderColour = '#c0c0c0',
 		children
 	}: {
 		header?: string;
+		subheader?: string;
 		icon?: string;
 		nativeScroll?: boolean;
-		headerColour?: string;
 		bgColour?: string;
+		headerColour?: string;
+		subheaderColour?: string;
 		children?: Snippet;
 	} = $props();
 
@@ -25,6 +29,7 @@
 <div
 	class="folding-expanding-thingy"
 	style:--header-colour={headerColour}
+	style:--subheader-colour={subheaderColour}
 	style:--bg-colour={bgColour}
 >
 	<button
@@ -39,6 +44,9 @@
 				<span class="material-symbols-outlined">{icon}</span>
 			{/if}
 			<h1>{header}</h1>
+			{#if subheader}
+				<h2>{subheader}</h2>
+			{/if}
 		</div>
 		{#if !expanded}
 			<span class="material-symbols-outlined">arrow_drop_down</span>
@@ -90,6 +98,7 @@
 	.big-text-that-describes-the-thing {
 		display: flex;
 		flex-direction: row;
+		gap: 0.7rem;
 	}
 
 	.big-text-that-describes-the-thing h1 {
@@ -97,6 +106,15 @@
 		font-family: 'Roboto Slab', 'Noto Sans', system-ui, sans-serif;
 		font-weight: 700;
 		font-size: 1.3rem;
+	}
+
+	.big-text-that-describes-the-thing h2 {
+		align-self: flex-end;
+		margin-bottom: 0.2rem;
+		color: var(--subheader-colour);
+		font-family: 'Open Sans', system-ui, sans-serif;
+		font-weight: 600;
+		font-size: 0.8rem;
 	}
 
 	.fancy-pressing-thingy span {

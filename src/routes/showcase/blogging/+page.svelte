@@ -18,7 +18,20 @@
 	</p>
 	<div class="still-the-content-protecting-thingy">
 		{#each Object.keys(articles) as publisher}
-			<Expander header={publisher} bgColour={'#bb9af7'} headerColour={'#fff'} nativeScroll={true}>
+			<Expander
+				header={publisher}
+				subheader={publisher === 'Total Football Analysis' || publisher === 'Between the Posts'
+					? '2019-2020'
+					: publisher === 'Read Southampton'
+						? '2019'
+						: publisher === 'Football Critic' || publisher === 'Target Scouting'
+							? '2020'
+							: '2020 - 2021'}
+				bgColour={'#bb9af7'}
+				headerColour={'#fff'}
+				subheaderColour={'#004427'}
+				nativeScroll={true}
+			>
 				<div class="so-many-written-thingies">
 					{#each articles[publisher] as article}
 						<a
