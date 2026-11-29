@@ -11,6 +11,9 @@
 		<Expander header={'Entain Australia & New Zealand'} bgColour={'#8545dc'} headerColour={'#fff'}>
 			<p>Blah</p>
 		</Expander>
+		<Expander header={'QUT Centre for Data Science'} bgColour={'#264394'} headerColour={'#fff'}>
+			<p>Blah</p>
+		</Expander>
 		<h1>Projects</h1>
 		<Expander
 			header={'A-League Women Recruitment Dashboard'}
