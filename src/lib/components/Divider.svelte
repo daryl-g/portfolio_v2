@@ -23,7 +23,9 @@
 
 <style>
 	.make-it-more-eye-pleasing {
-		width: 100%;
+		width: 100dvw;
+		height: var(--divider-thickness);
+		flex: 0 0 var(--divider-thickness);
 		margin: 0;
 		background: linear-gradient(
 			90deg,
@@ -31,7 +33,6 @@
 			var(--gradient-middle) 50%,
 			var(--gradient-end) 96%
 		);
-		flex: 0 0 var(--divider-thickness);
 		border: 0;
 	}
 </style>

@@ -61,7 +61,7 @@
 	}
 
 	.pigeon-head h3 {
-		font-size: 0.9rem;
+		font-size: clamp(0.8rem, 1dvw, 0.9rem);
 		font-weight: 500;
 		padding: 0.4rem 0.8rem;
 	}
@@ -69,8 +69,14 @@
 	.pigeon-body {
 		height: 100%;
 		background-color: #fff;
-		font-size: 0.8rem;
-		padding-bottom: 29%;
+		font-size: clamp(0.65rem, 1dvw, 0.8rem);
+		padding-bottom: 7%;
+	}
+
+	@media screen and (min-width: 1080px) {
+		.pigeon-body {
+			padding-bottom: 29%;
+		}
 	}
 
 	.flight-direction,
@@ -136,8 +142,12 @@
 		cursor: pointer;
 	}
 
+	.pigeon-feet p {
+		font-size: clamp(0.9rem, 1dvw, 1rem);
+	}
+
 	.pigeon-feet > button > span {
 		font-size: 1.5rem;
-		margin-left: 0.5rem;
+		margin-left: clamp(0.1rem, 1dvw, 0.5rem);
 	}
 </style>

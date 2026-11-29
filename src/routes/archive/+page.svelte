@@ -50,7 +50,7 @@
 		overflow: hidden;
 		width: 85dvw;
 		height: fit-content;
-		min-height: 90dvh;
+		min-height: 70dvh;
 		margin-top: 3rem;
 		margin-inline: auto;
 		justify-content: space-between;
@@ -116,14 +116,14 @@
 	}
 
 	.flashbacks h2 {
-		font-size: clamp(0.8rem, 2dvw, 1.5rem);
+		font-size: clamp(1rem, 2dvw, 1.5rem);
 		white-space: nowrap;
 	}
 
 	.flashbacks p {
 		font-family: 'Open Sans', system-ui, sans-serif;
 		font-style: italic;
-		font-size: clamp(0.5rem, 2dvw, 1.2rem);
+		font-size: clamp(0.8rem, 2dvw, 1.2rem);
 	}
 
 	.supposed-to-be-spinning-thingy {
@@ -146,21 +146,22 @@
 		opacity: 1;
 	}
 
-	@media (prefers-reduced-motion: reduce) {
-		.supposed-to-be-spinning-thingy img {
-			transition: none;
-		}
-	}
-
 	.some-words-from-our-sponsor {
 		position: absolute;
 		right: 1.5rem;
 		bottom: 0;
 		z-index: 1;
 		padding: 1rem;
-		color: white;
+		color: #fff;
+		font-size: clamp(0.8rem, 2dvw, 1rem);
 		background: rgb(10 0 43 / 75%);
 		border-radius: 8px;
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		.supposed-to-be-spinning-thingy img {
+			transition: none;
+		}
 	}
 
 	@media (min-width: 1024px) {
@@ -184,7 +185,7 @@
 		.some-words-from-our-sponsor {
 			bottom: 1.5rem;
 			margin: 0;
-			max-width: min(36rem, 70%);
+			max-width: min(36rem, 80%);
 		}
 	}
 </style>

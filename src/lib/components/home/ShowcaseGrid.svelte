@@ -79,12 +79,12 @@
 	}
 
 	.many-square-thingies span {
-		font-size: 5rem;
+		font-size: 3rem;
 	}
 
 	.many-square-thingies p {
 		font-family: 'Roboto Slab', sans-serif;
-		font-size: 2rem;
+		font-size: 1.25rem;
 		font-weight: 500;
 		text-align: center;
 	}
@@ -162,6 +162,14 @@
 		.curtain-but-not-a-curtain {
 			visibility: hidden;
 		}
+
+		.many-square-thingies span {
+			font-size: 4.5rem;
+		}
+
+		.many-square-thingies p {
+			font-size: 1.5rem;
+		}
 	}
 
 	@media (max-width: 767px) {
@@ -172,13 +180,6 @@
 				'dev' 24%
 				'design' 24%
 				/ auto;
-		}
-		.many-square-thingies span {
-			font-size: 3rem;
-		}
-
-		.many-square-thingies p {
-			font-size: 1.25rem;
 		}
 	}
 </style>

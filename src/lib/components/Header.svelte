@@ -100,15 +100,29 @@
 	}
 
 	/* Responsive layout */
-	@media (min-width: 1280px) {
+	@media screen and (min-width: 1280px) {
 		.thingy-at-the-top {
 			width: 60dvw;
 		}
 	}
 
-	@media (max-width: 1279px) {
+	@media screen and (max-width: 1279px) {
 		.thingy-at-the-top {
 			width: 90dvw;
+		}
+
+		.for-someone-out-there-i-guess {
+			display: none;
+			visibility: hidden;
+		}
+	}
+
+	@media screen and (max-width: 767px) {
+		.thingy-at-the-top {
+			flex-direction: column;
+			gap: 0.7rem;
+			justify-content: center;
+			text-align: center;
 		}
 	}
 </style>

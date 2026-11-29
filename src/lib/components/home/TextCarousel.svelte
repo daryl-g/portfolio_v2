@@ -14,7 +14,7 @@
 <style>
 	/* Greetings carousel */
 	.thingy-that-goes-up-and-down {
-		height: 6em;
+		height: 3em;
 		overflow: hidden;
 	}
 
@@ -23,6 +23,7 @@
 		line-height: 1.2em;
 		animation: greeting-carousel 9s infinite;
 		font-family: 'Tilt Neon', sans-serif;
+		font-size: 3em;
 		color: #bb9af7;
 		font-weight: 500;
 	}
@@ -53,10 +54,12 @@
 		}
 	}
 
-	/* Responsive layout */
-	@media (min-width: 768px) {
+	@media (min-width: 767px) {
+		.thingy-that-goes-up-and-down {
+			height: 6em;
+		}
+
 		.spinning-thingies p {
-			height: 1.2em;
 			font-size: 5em;
 		}
 	}

@@ -62,33 +62,46 @@
 		border-top-right-radius: 20px;
 	}
 
-	@media (max-width: 420px) {
-		.fancy-image-that-shows-ones-personality {
-			aspect-ratio: 3 / 1;
-		}
-	}
-	@media (min-width: 421px) {
-		.fancy-image-that-shows-ones-personality {
-			aspect-ratio: 8 / 1;
-		}
-	}
-	@media (min-width: 1024px) {
-		.fancy-image-that-shows-ones-personality {
-			aspect-ratio: 4 / 1;
-		}
-	}
-
 	.image-that-shows-what-one-looks-like {
 		position: absolute;
 		top: 35%;
 		left: 1rem;
 		z-index: 1;
-		width: 80px;
-		aspect-ratio: 1;
+		width: 95px;
+		aspect-ratio: 1 / 1;
 		transform: translateY(-50%);
 		overflow: hidden;
 		border: 4px solid #151d28;
 		border-radius: 50%;
+	}
+
+	@media (max-width: 420px) {
+		.fancy-image-that-shows-ones-personality {
+			aspect-ratio: 3 / 1;
+		}
+
+		.image-that-shows-what-one-looks-like {
+			width: 80px;
+		}
+	}
+	@media (min-width: 421px) and (max-width: 1023px) {
+		.fancy-image-that-shows-ones-personality {
+			aspect-ratio: 8 / 1;
+		}
+
+		.image-that-shows-what-one-looks-like {
+			width: 80px;
+		}
+	}
+	@media (min-width: 1024px) and (max-width: 1280px) {
+		.fancy-image-that-shows-ones-personality {
+			aspect-ratio: 4 / 1;
+		}
+
+		.image-that-shows-what-one-looks-like {
+			top: 25%;
+			width: 70px;
+		}
 	}
 
 	.image-that-shows-what-one-looks-like img {
@@ -110,55 +123,60 @@
 		margin: 0.7rem 1.2rem 0 0;
 	}
 
-	.why-tho button {
+	.why-tho button,
+	.here-just-for-fun button {
 		display: flex;
 		flex-direction: row;
 		background-color: #0f73ff;
 		color: #fff;
-		font-size: 0.9rem;
+		font-size: clamp(0.7rem, 1dvw, 0.9rem);
 		font-weight: 500;
 		border-radius: 20px;
 		padding: 0.3rem 0.7rem;
 		cursor: pointer;
 	}
 
-	.why-tho span {
-		font-size: 1.3rem;
-		margin-right: 0.1rem;
+	.why-tho button {
+		font-weight: 500;
+		cursor: pointer;
 	}
 
 	.here-just-for-fun button {
-		display: flex;
-		flex-direction: row;
-		padding: 0.3rem 0.7rem;
 		background-color: #212e3e;
-		border-radius: 20px;
+	}
+
+	.why-tho span,
+	.here-just-for-fun span {
+		font-size: clamp(1.2rem, 1dvw, 1.3rem);
 		color: #fff;
-		font-size: 0.9rem;
+	}
+
+	.why-tho span {
+		margin-right: 0.1rem;
 	}
 
 	.here-just-for-fun span {
-		font-size: 1.3rem;
-		color: #abb8c9;
 		margin-right: 0.4rem;
 	}
 
 	.mein-name {
-		margin: 0.5rem 0 0 1.2rem;
+		margin: clamp(0.1rem, 1dvw, 0.5rem) 0 0 1.2rem;
 	}
 
 	.mein-name h1 {
 		color: #fff;
-		font-size: 1.5rem;
+		font-size: clamp(1.4rem, 1dvw, 1.5rem);
 		font-weight: 700;
 	}
 
 	.mein-name p {
 		color: #abb8c9;
+		font-size: clamp(0.9rem, 1dvw, 1rem);
 	}
 
 	.dich-aber-lange {
-		margin: 1rem 1.2rem 0 1.2rem;
+		margin: clamp(0.7rem, 1dvw, 1rem) 1.2rem 0 1.2rem;
 		color: #fff;
+		font-size: clamp(0.8rem, 1dvw, 0.9rem);
 	}
 </style>

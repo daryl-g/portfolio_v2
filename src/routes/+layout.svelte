@@ -5,6 +5,7 @@
 
 	// Custom component imports
 	import Header from '#lib/components/Header.svelte';
+	import Footer from '#lib/components/Footer.svelte';
 
 	// Transitions
 	import { fly } from 'svelte/transition';
@@ -27,6 +28,7 @@
 			out:fly={{ x: -32, duration: 180 }}
 		>
 			{@render children()}
+			<Footer />
 		</div>
 	{/key}
 </main>
@@ -36,10 +38,7 @@
 	:global(html, body) {
 		height: 100dvh;
 		background: linear-gradient(45deg, #0a0022 30%, #1a163a 100%);
-		background-size: 100% 100%;
 		font-family: 'Noto Sans', 'Open Sans', sans-serif;
-		margin: 0;
-		padding: 0;
 	}
 
 	.hey-its-me {

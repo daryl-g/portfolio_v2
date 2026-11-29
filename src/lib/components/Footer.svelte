@@ -11,7 +11,7 @@
 </script>
 
 <footer class="thingy-at-the-bottom">
-	<Divider thickness={'1px'} />
+	<Divider thickness={'2px'} />
 	<div class="thingies-inside-thingy-at-the-bottom">
 		<div class="this-is-not-a-movie-ending">
 			<div class="the-actual-person-that-makes-this">
@@ -38,16 +38,23 @@
 </footer>
 
 <style>
+	.thingy-at-the-bottom {
+		margin-top: 2.5rem;
+	}
+
 	.thingies-inside-thingy-at-the-bottom {
-		margin: 2rem 0;
+		margin: 1rem 0 2rem 0;
 		display: flex;
+		flex-direction: column;
 		justify-content: space-between;
+		gap: 1rem;
 		width: 80dvw;
 		margin-inline: auto;
 	}
 
 	.this-is-not-a-movie-ending p {
-		font-family: 'Source Serif 4', sans-serif;
+		font-family: 'Roboto Slab', sans-serif;
+		font-weight: 500;
 	}
 
 	.the-actual-person-that-makes-this p {
@@ -65,12 +72,39 @@
 	}
 
 	.if-someone-wants-to-i-guess {
-		display: flex;
 		gap: 0.8rem;
 	}
 
 	.if-someone-wants-to-i-guess a {
 		color: #23b8d2;
-		font-size: 1.5rem;
+		font-size: clamp(1.2rem, 2dvw, 1.5rem);
+		transition: color 180ms ease;
+	}
+
+	.if-someone-wants-to-i-guess a:hover {
+		color: #ff4499;
+	}
+
+	@media screen and (min-width: 1280px) {
+		.thingy-at-the-bottom {
+			display: none;
+			visibility: hidden;
+		}
+	}
+
+	@media screen and (max-width: 760px) {
+		.if-someone-wants-to-i-guess {
+			justify-content: center;
+		}
+	}
+
+	@media screen and (min-width: 761px) {
+		.thingies-inside-thingy-at-the-bottom {
+			flex-direction: row;
+		}
+
+		.if-someone-wants-to-i-guess {
+			justify-content: flex-end;
+		}
 	}
 </style>

@@ -35,8 +35,12 @@
 		overflow-y: hidden;
 	}
 
+	.heres-where-i-hang-my-medals {
+		height: 70dvh;
+	}
+
 	/* Responsive */
-	@media (min-width: 768px) {
+	@media (min-width: 1024px) {
 		.the-living-room-i-guess {
 			display: grid;
 			grid-template:
@@ -51,6 +55,7 @@
 		}
 		.heres-where-i-hang-my-medals {
 			grid-area: projects;
+			height: 100%;
 		}
 		.i-write-things-on-the-wall {
 			grid-area: blog;

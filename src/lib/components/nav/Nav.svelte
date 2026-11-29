@@ -1,9 +1,6 @@
 <script lang="ts">
 	import { page } from '$app/state';
 
-	// Custom component
-	import NavBorgor from './NavBorgor.svelte';
-
 	// Routes
 	const pages = $state([
 		{ label: 'Work', href: '/work' },
@@ -38,6 +35,8 @@
 <style>
 	/* Desktop nav */
 	.an-actual-map {
+		display: flex;
+		flex-direction: row;
 		width: 50%;
 		justify-content: center;
 		margin-left: auto;
@@ -71,14 +70,30 @@
 	}
 
 	/* Responsive */
-	@media (min-width: 768px) {
+	@media (max-width: 1280px) {
 		.an-actual-map {
-			display: flex;
+			margin-right: 0;
+			justify-content: flex-end;
+		}
+
+		.an-actual-map ul {
+			gap: 2.2rem;
 		}
 	}
+
 	@media (max-width: 767px) {
 		.an-actual-map {
-			display: none;
+			width: 100%;
+			margin: 0;
+			justify-content: center;
+		}
+
+		.an-actual-map ul {
+			gap: 1.5rem;
+		}
+
+		.an-actual-map a {
+			font-size: 1rem;
 		}
 	}
 </style>

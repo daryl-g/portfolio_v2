@@ -32,8 +32,8 @@
 			<div class="can-i-sleep-in-these">
 				{#each experiences.experiences as work}
 					{@const endYear = work.yearTo === '' ? currentYear + 1 : Number(work.yearTo)}
-					{@const startColumn = (work.yearFrom - startYear) * 2 + 1}
-					{@const endColumn = (endYear - startYear) * 2 + 1}
+					{@const startColumn = (work.yearFrom - startYear) * 2 + 2}
+					{@const endColumn = (endYear - startYear) * 2 + 2}
 
 					<div
 						class="{work.tag}-sleeping-area sleeping-areas"
@@ -91,7 +91,7 @@
 	.just-a-single-line {
 		display: flex;
 		flex-direction: column;
-		justify-content: flex-end;
+		justify-content: flex;
 		border-left: 1px solid #c0c0c026;
 		padding: 0.5rem;
 		color: #c0c0c0;
@@ -111,7 +111,7 @@
 
 	/* Timeline pods styling */
 	.can-i-sleep-in-these {
-		inset: 1rem 0 3rem 3rem;
+		inset: 3rem 0 0.5rem 3rem;
 		z-index: 1;
 		grid-auto-rows: max-content;
 		gap: 1.5rem;
@@ -134,6 +134,7 @@
 		border-radius: 10px;
 		font-family: 'Roboto Slab', 'Noto Sans', system-ui, sans-serif;
 		font-weight: 500;
+		font-size: clamp(0.6rem, 1.5dvw, 1rem);
 		line-height: 1.6;
 		min-inline-size: 0;
 		text-align: center;
@@ -143,11 +144,20 @@
 		padding: 0.2rem 0;
 		font-family: 'Source Code Pro', 'Open Sans', system-ui, sans-serif;
 		font-weight: 600;
+		font-size: clamp(0.7rem, 1.5dvw, 1rem);
 		text-align: center;
 	}
 
 	/* Responsive layout */
 	@media (max-width: 767px) {
+		.oooo-many-lines,
+		.can-i-sleep-in-these {
+			direction: rtl;
+		}
+		.just-a-single-line,
+		.sleeping-areas {
+			direction: ltr;
+		}
 		.just-a-single-line span {
 			font-size: 0.85rem;
 			margin-left: -1.5rem;
@@ -156,10 +166,10 @@
 			padding-inline: 0.35rem;
 		}
 	}
+
 	@media (max-width: 1647px) {
 		.sleeping-areas h3 {
 			padding-inline: 0.35rem;
-			font-size: 0.8rem;
 		}
 	}
 </style>

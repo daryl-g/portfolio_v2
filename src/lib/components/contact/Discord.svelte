@@ -107,6 +107,7 @@
 
 	.mein-notes p {
 		color: #b5bac1;
+		font-size: clamp(0.9rem, 1dvw, 1rem);
 		line-height: 1.375rem;
 		word-wrap: break-word;
 	}

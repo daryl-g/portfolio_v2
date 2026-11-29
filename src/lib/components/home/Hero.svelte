@@ -35,19 +35,19 @@
 	}
 
 	.aggressively-waving-my-hand > span {
-		font-size: 5rem;
+		font-size: 3rem;
 		color: #bb9af7;
 		margin-right: 1.2rem;
 	}
 
-	/* a-couple-of-things */
+	/* Bio */
 	.a-couple-of-things {
 		display: inherit;
 		flex-direction: inherit;
 		text-align: center;
 		font-family: 'Roboto Slab', sans-serif;
 		color: #ff4499;
-		font-size: 1.5rem;
+		font-size: 1.1rem;
 		font-weight: 500;
 		margin-top: 1rem;
 	}
@@ -57,6 +57,14 @@
 		.spideyman {
 			display: flex;
 			flex-direction: column;
+		}
+
+		.aggressively-waving-my-hand > span {
+			font-size: 5rem;
+		}
+
+		.a-couple-of-things {
+			font-size: 1.3rem;
 		}
 	}
 </style>
