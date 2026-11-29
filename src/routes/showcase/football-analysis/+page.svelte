@@ -67,6 +67,7 @@
 		display: flex;
 		flex-direction: column;
 		justify-content: center;
+		align-items: center;
 		margin: 1.5rem 0;
 		gap: 1rem;
 	}
@@ -120,7 +121,7 @@
 		}
 	}
 
-	@media (min-width: 767px) {
+	@media (min-width: 700px) {
 		.press-click-thingys {
 			flex-direction: row;
 		}

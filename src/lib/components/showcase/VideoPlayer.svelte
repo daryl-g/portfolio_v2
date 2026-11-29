@@ -104,8 +104,8 @@
 	.so-many-moving-images-thingy {
 		display: flex;
 		flex-direction: column;
-		min-width: 0;
-		min-height: 0;
+		flex: 1 1 0;
+		min-height: 100%;
 		gap: 1rem;
 		margin: 1rem 0.5rem 0;
 		overflow-y: auto;
@@ -181,19 +181,19 @@
 		}
 
 		.text-of-the-suggested-moving-images-thingy h3 {
-			font-size: 1.6rem;
+			font-size: 1.3rem;
 		}
 
 		.text-of-the-moving-images-thingy h3 {
-			font-size: 1.8rem;
+			font-size: 1.5rem;
 		}
 
 		.text-of-the-suggested-moving-images-thingy p {
-			font-size: 1rem;
+			font-size: 0.9rem;
 		}
 
 		.text-of-the-moving-images-thingy p {
-			font-size: 1.2rem;
+			font-size: 1rem;
 		}
 	}
 </style>
