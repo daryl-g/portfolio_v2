@@ -24,18 +24,16 @@
 	<ShowcaseHeader icon={'sports_soccer'} title={'Football Analysis'} colour={'#ff4499'} />
 	<div class="press-click-thingys">
 		{#each tabs as tab}
-			<a href={`#${tab.id}`}>
-				<button
-					type="button"
-					role="tab"
-					class:active={activeTab === tab.label}
-					aria-selected={activeTab === tab.label}
-					onclick={() => (activeTab = tab.label)}
-				>
-					<span class="material-symbols-outlined">{tab.icon}</span>
-					<p>{tab.label}</p>
-				</button>
-			</a>
+			<button
+				type="button"
+				role="tab"
+				class:active={activeTab === tab.label}
+				aria-selected={activeTab === tab.label}
+				onclick={() => (activeTab = tab.label)}
+			>
+				<span class="material-symbols-outlined">{tab.icon}</span>
+				<p>{tab.label}</p>
+			</button>
 		{/each}
 	</div>
 	<div class="still-the-content-protecting-thingy">
