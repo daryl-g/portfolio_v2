@@ -14,6 +14,7 @@
 	bgColour={'#393938'}
 	headerColour={'#fff'}
 	subheaderColour={'#c0c0c0'}
+	nativeScroll={true}
 >
 	<div class="handbook-v1">
 		<div class="handbook-v1-header">
@@ -34,11 +35,21 @@
 				{/each}
 			</div>
 		</div>
+		<div class="pdf-viewer">
+			<h2>Scouting Handbook v1 (in Vietnamese)</h2>
+			<iframe
+				src="https://drive.google.com/file/d/1xn1qP-4kgZj5XqxaKtW0FW7Ym-QDGdIi/preview"
+				title="Scouting Handbook v1"
+				loading="lazy"
+				allow="fullscreen"
+			></iframe>
+		</div>
 	</div>
 </Expander>
 
 <style>
 	.handbook-v1 {
+		height: fit-content;
 		display: flex;
 		flex-direction: column;
 		gap: 1rem;
@@ -94,6 +105,27 @@
 		gap: 1rem;
 		margin-inline: auto;
 		overflow-x: auto;
+	}
+
+	.pdf-viewer {
+		width: 100%;
+		max-height: 80dvh;
+		overflow: hidden;
+	}
+
+	.pdf-viewer h2 {
+		margin-bottom: 0.5rem;
+		font-family: 'Roboto Slab', 'Noto Sans', system-ui, sans-serif;
+		font-weight: 600;
+		font-size: 1.5rem;
+		text-align: center;
+	}
+
+	.pdf-viewer iframe {
+		display: block;
+		width: 100%;
+		height: 75dvh;
+		border: 0;
 	}
 
 	@media (min-width: 480px) {

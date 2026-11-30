@@ -11,7 +11,7 @@
 	<ShowcaseHeader icon={'image'} title={'Graphic Design'} colour={'#05e0fc'} />
 	<div class="still-the-content-protecting-thingy">
 		<Expander header={'Data visualisations'} bgColour={'#05e0fc'} headerColour={'#fff'}>
-			<p>Blah</p>
+			<p>Coming soon!</p>
 		</Expander>
 		<SaintsVN />
 		<HandbookV2 />
@@ -35,5 +35,9 @@
 		gap: 1rem;
 		margin-top: 2rem;
 		margin-inline: auto;
+	}
+
+	.still-the-content-protecting-thingy p {
+		color: #fff;
 	}
 </style>
