@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { page } from '$app/state';
+	import { resolve } from '$app/paths';
 
 	// Routes
 	const pages = $state([
@@ -21,7 +22,7 @@
 		{#each pages as item}
 			<li>
 				<a
-					href={item.href}
+					href={resolve(item.href)}
 					class:active={isActive(item.href)}
 					aria-current={isActive(item.href) ? 'page' : undefined}
 				>

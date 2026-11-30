@@ -1,4 +1,6 @@
 <script lang="ts">
+	import { resolve } from '$app/paths';
+
 	// List of blog articles
 	import articles from '#lib/data/articles_list.json';
 </script>
@@ -81,7 +83,11 @@
 		</div>
 	</div>
 	<div class="why-is-this-notebook-so-long">
-		<a class="fine-ill-look" href="/showcase/blogging" aria-label="View more articles button">
+		<a
+			class="fine-ill-look"
+			href={resolve('showcase/blogging')}
+			aria-label="View more articles button"
+		>
 			<button type="button">
 				<p>View more</p>
 				<span class="material-symbols-outlined">arrow_outward</span>

@@ -2,6 +2,8 @@
 	// This showcase grid is a merger between the ShowcaseCarousel and OccupationsList components
 	// after I realised they can be a single component while still serving multiple purposes.
 
+	import { resolve } from '$app/paths';
+
 	// Lists of showcase images and properties
 	import images from '#lib/data/home_showcase.json';
 	import design_images from '#lib/data/design_images.json';
@@ -13,7 +15,7 @@
 <div class="many-square-thingies">
 	{#each images.slice(0, 3) as work}
 		<div class="{work.tag}-containing-thingy containing-thingies">
-			<a href="/showcase/{work.tag}">
+			<a href={resolve('/showcase/[tag]', { tag: work.tag })}>
 				<div class="{work.tag}-curtain-but-not-a-curtain curtain-but-not-a-curtain">
 					<span class="material-symbols-outlined" style="color:{work.colour}">{work.icon}</span>
 					<p style="color:{work.colour}">{work.title}</p>
@@ -23,7 +25,7 @@
 		</div>
 	{/each}
 	<div class="graphic-design-containing-thingy containing-thingies">
-		<a href="/showcase/graphic-design">
+		<a href={resolve('showcase/graphic-design')}>
 			<div class="graphic-design-curtain-but-not-a-curtain curtain-but-not-a-curtain">
 				<span class="material-symbols-outlined" style="color:{images[3].colour}"
 					>{images[3].icon}</span
