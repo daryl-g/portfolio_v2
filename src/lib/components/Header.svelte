@@ -1,4 +1,6 @@
 <script lang="ts">
+	import { resolve } from '$app/paths';
+
 	// Custom components
 	import Nav from '#lib/components/nav/Nav.svelte';
 
@@ -7,7 +9,7 @@
 </script>
 
 <header class="thingy-at-the-top">
-	<a href="/" class="take-me-home-country-roads">
+	<a href={resolve('/', {})} class="take-me-home-country-roads">
 		<div class="fancy-way-to-say-who-i-am">
 			<p>Daryl Dao</p>
 		</div>
