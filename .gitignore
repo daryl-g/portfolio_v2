@@ -27,6 +27,3 @@ vite.config.ts.timestamp-*
 
 # Python virtual environment
 /.venv
-
-# package-lock file
-package-lock.json
