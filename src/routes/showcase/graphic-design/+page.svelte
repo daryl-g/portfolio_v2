@@ -1,6 +1,9 @@
 <script lang="ts">
 	// Custom component
 	import ShowcaseHeader from '#lib/components/showcase/ShowcaseHeader.svelte';
+	import SaintsVN from '#lib/components/showcase/graphic-design/SaintsVN.svelte';
+	import HandbookV1 from '#lib/components/showcase/graphic-design/HandbookV1.svelte';
+	import HandbookV2 from '#lib/components/showcase/graphic-design/HandbookV2.svelte';
 	import Expander from '#lib/components/Expander.svelte';
 </script>
 
@@ -10,33 +13,9 @@
 		<Expander header={'Data visualisations'} bgColour={'#05e0fc'} headerColour={'#fff'}>
 			<p>Blah</p>
 		</Expander>
-		<Expander
-			header={'Southampton FC Vietnam'}
-			subheader={'2022-2023'}
-			bgColour={'#b81a28'}
-			headerColour={'#fff'}
-			subheaderColour={'#c0c0c0'}
-		>
-			<p>Blah</p>
-		</Expander>
-		<Expander
-			header={'Scouted Handbook v2'}
-			subheader={'2019'}
-			bgColour={'#2b5d30'}
-			headerColour={'#fff'}
-			subheaderColour={'#c0c0c0'}
-		>
-			<p>Blah</p>
-		</Expander>
-		<Expander
-			header={'Scouted Handbook v1'}
-			subheader={'2018'}
-			bgColour={'#393938'}
-			headerColour={'#fff'}
-			subheaderColour={'#c0c0c0'}
-		>
-			<p>Blah</p>
-		</Expander>
+		<SaintsVN />
+		<HandbookV2 />
+		<HandbookV1 />
 	</div>
 </div>
 
@@ -45,15 +24,12 @@
 		display: flex;
 		flex-direction: column;
 		width: 90dvw;
-		height: 95dvh;
-		min-height: 0;
-		margin-top: 1rem;
 		margin-inline: auto;
+		overflow-y: scroll;
 	}
 
 	.still-the-content-protecting-thingy {
 		width: 90%;
-		min-height: 0;
 		display: flex;
 		flex-direction: column;
 		gap: 1rem;

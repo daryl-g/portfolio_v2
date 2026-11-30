@@ -62,7 +62,6 @@
 		width: 90dvw;
 		height: 95dvh;
 		min-height: 0;
-		margin-top: 1rem;
 		margin-inline: auto;
 	}
 

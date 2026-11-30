@@ -3,10 +3,11 @@
 	const tabs: {
 		label: string;
 		id: string;
+		icon: string;
 	}[] = [
-		{ label: 'Video analysis', id: 'video-analysis' },
-		{ label: 'Data analysis', id: 'data-analysis' },
-		{ label: 'Team & Player analysis', id: 'team-player-analysis' }
+		{ label: 'Video analysis', id: 'video-analysis', icon: 'video_library' },
+		{ label: 'Data analysis', id: 'data-analysis', icon: 'bar_chart' },
+		{ label: 'Team & Player analysis', id: 'team-player-analysis', icon: 'groups' }
 	];
 	let activeTab: string = $state(tabs[0].label);
 
@@ -31,6 +32,7 @@
 					aria-selected={activeTab === tab.label}
 					onclick={() => (activeTab = tab.label)}
 				>
+					<span class="material-symbols-outlined">{tab.icon}</span>
 					<p>{tab.label}</p>
 				</button>
 			</a>
@@ -65,7 +67,7 @@
 
 	.press-click-thingys {
 		display: flex;
-		flex-direction: column;
+		flex-direction: row;
 		justify-content: center;
 		align-items: center;
 		margin: 1.5rem 0;
@@ -73,7 +75,10 @@
 	}
 
 	.press-click-thingys button {
+		width: 100%;
 		display: flex;
+		flex-direction: row;
+		gap: 0.5rem;
 		padding: 0.4rem 0.6rem;
 		font-family: 'Roboto Slab', 'Noto Sans', system-ui, sans-serif;
 		font-weight: 600;
@@ -93,6 +98,15 @@
 	.press-click-thingys button.active {
 		background-color: #ff4499;
 		color: #0a002b;
+	}
+
+	.press-click-thingys button > span {
+		font-size: 1.7rem;
+	}
+
+	.press-click-thingys button > p {
+		display: none;
+		visibility: hidden;
 	}
 
 	.fancy-moving {
@@ -121,9 +135,10 @@
 		}
 	}
 
-	@media (min-width: 700px) {
-		.press-click-thingys {
-			flex-direction: row;
+	@media (min-width: 760px) {
+		.press-click-thingys button > p {
+			display: flex;
+			visibility: visible;
 		}
 	}
 </style>

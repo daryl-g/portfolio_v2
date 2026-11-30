@@ -14,7 +14,7 @@
 			headerColour={'#fff'}
 			subheaderColour={'#c0c0c0'}
 		>
-			<p>Blah</p>
+			<p>Coming soon!</p>
 		</Expander>
 		<Expander
 			header={'BSD Robotics'}
@@ -23,7 +23,7 @@
 			headerColour={'#fff'}
 			subheaderColour={'#c0c0c0'}
 		>
-			<p>Blah</p>
+			<p>Coming soon!</p>
 		</Expander>
 	</div>
 </div>
@@ -35,7 +35,6 @@
 		width: 90dvw;
 		height: 95dvh;
 		min-height: 0;
-		margin-top: 1rem;
 		margin-inline: auto;
 	}
 
@@ -47,5 +46,9 @@
 		gap: 1rem;
 		margin-top: 2rem;
 		margin-inline: auto;
+	}
+
+	.still-the-content-protecting-thingy p {
+		color: #fff;
 	}
 </style>

@@ -57,8 +57,6 @@
 		gap: 1rem;
 		padding: 1rem;
 		width: 85dvw;
-		height: 90dvh;
-		margin-top: 3rem;
 		margin-inline: auto;
 	}
 
@@ -173,12 +171,14 @@
 	/* Responsive layout */
 	@media (min-width: 768px) {
 		.many-square-thingies {
+			height: 94dvh;
 			grid-template:
 				'football data' 33%
 				'dev design' 33%
 				'blog blog' 33%
 				/ 1fr 1fr;
 		}
+
 		.blogging-containing-thingy {
 			grid-column: 1 / span 2;
 		}
@@ -186,14 +186,15 @@
 
 	@media (max-width: 767px) {
 		.many-square-thingies {
-			grid-template:
-				'football' 19%
-				'data' 19%
-				'dev' 19%
-				'design' 19%
-				'blog'
-				/ auto;
+			display: flex;
+			flex-direction: column;
+			gap: 1rem;
 		}
+
+		.containing-thingies {
+			aspect-ratio: 4 / 1;
+		}
+
 		.many-square-thingies span {
 			font-size: 3rem;
 		}

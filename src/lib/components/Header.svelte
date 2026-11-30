@@ -34,6 +34,7 @@
 		position: relative;
 		top: 1.5rem;
 		margin-inline: auto;
+		margin-bottom: 1rem;
 		z-index: 1;
 	}
 

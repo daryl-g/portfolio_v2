@@ -28,9 +28,10 @@
 			out:fly={{ x: -32, duration: 180 }}
 		>
 			{@render children()}
-			<Footer />
 		</div>
 	{/key}
+
+	<Footer />
 </main>
 
 <style>
@@ -38,11 +39,11 @@
 	:global(html, body) {
 		height: 100dvh;
 		background: linear-gradient(45deg, #0a0022 30%, #1a163a 100%);
-		font-family: 'Noto Sans', 'Open Sans', sans-serif;
+		font-family: 'Noto Sans', 'Open Sans', system-ui, sans-serif;
 	}
 
 	.hey-its-me {
-		max-height: 99dvh;
+		max-height: 100dvh;
 		display: flex;
 		flex-direction: column;
 		position: relative;

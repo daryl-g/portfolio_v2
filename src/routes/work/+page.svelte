@@ -77,7 +77,7 @@
 		flex-direction: column;
 		gap: 1rem;
 		width: 95dvw;
-		margin-top: 2.5rem;
+		margin-top: 1rem;
 		margin-inline: auto;
 		border-radius: 20px;
 	}

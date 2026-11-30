@@ -9,10 +9,10 @@
 	<div class="still-the-content-protecting-thingy">
 		<h1>Work</h1>
 		<Expander header={'Entain Australia & New Zealand'} bgColour={'#8545dc'} headerColour={'#fff'}>
-			<p>Blah</p>
+			<p>Coming soon!</p>
 		</Expander>
 		<Expander header={'QUT Centre for Data Science'} bgColour={'#264394'} headerColour={'#fff'}>
-			<p>Blah</p>
+			<p>Coming soon!</p>
 		</Expander>
 		<h1>Projects</h1>
 		<Expander
@@ -76,7 +76,6 @@
 		width: 90dvw;
 		height: 95dvh;
 		min-height: 0;
-		margin-top: 1rem;
 		margin-inline: auto;
 	}
 
@@ -90,28 +89,6 @@
 		margin-inline: auto;
 	}
 
-	/* .still-the-content-protecting-thingy a {
-		display: flex;
-		flex-direction: column;
-		background-color: #004499;
-		border-radius: 20px;
-	}
-
-	.still-the-content-protecting-thingy img {
-		aspect-ratio: 3 / 1;
-		object-fit: cover;
-		overflow-y: hidden;
-		border-top-left-radius: 20px;
-		border-top-right-radius: 20px;
-	}
-
-	.still-the-content-protecting-thingy h2 {
-		color: #fff;
-		font-family: 'Roboto Slab', 'Noto Sans', system-ui, sans-serif;
-		font-weight: 600;
-		font-size: 1.1rem;
-	} */
-
 	.still-the-content-protecting-thingy h1 {
 		width: fit-content;
 		color: #0a002b;
@@ -121,6 +98,10 @@
 		font-weight: 700;
 		font-size: 1.3rem;
 		border-radius: 20px;
+	}
+
+	.still-the-content-protecting-thingy p {
+		color: #fff;
 	}
 
 	.site-within-a-site {

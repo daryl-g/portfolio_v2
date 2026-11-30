@@ -79,6 +79,7 @@
 		position: absolute;
 		display: grid;
 		grid-template-columns: repeat(var(--period-count), minmax(0, 1fr));
+		direction: rtl;
 	}
 
 	.oooo-many-lines {
@@ -88,6 +89,11 @@
 	}
 
 	/* Gridline styling */
+	.just-a-single-line,
+	.sleeping-areas {
+		direction: ltr;
+	}
+
 	.just-a-single-line {
 		display: flex;
 		flex-direction: column;
@@ -134,7 +140,7 @@
 		border-radius: 10px;
 		font-family: 'Roboto Slab', 'Noto Sans', system-ui, sans-serif;
 		font-weight: 500;
-		font-size: clamp(0.6rem, 1.5dvw, 1rem);
+		font-size: clamp(0.6rem, 1.5dvw, 0.9rem);
 		line-height: 1.6;
 		min-inline-size: 0;
 		text-align: center;
@@ -144,20 +150,12 @@
 		padding: 0.2rem 0;
 		font-family: 'Source Code Pro', 'Open Sans', system-ui, sans-serif;
 		font-weight: 600;
-		font-size: clamp(0.7rem, 1.5dvw, 1rem);
+		font-size: clamp(0.7rem, 1.5dvw, 0.9rem);
 		text-align: center;
 	}
 
 	/* Responsive layout */
 	@media (max-width: 767px) {
-		.oooo-many-lines,
-		.can-i-sleep-in-these {
-			direction: rtl;
-		}
-		.just-a-single-line,
-		.sleeping-areas {
-			direction: ltr;
-		}
 		.just-a-single-line span {
 			font-size: 0.85rem;
 			margin-left: -1.5rem;

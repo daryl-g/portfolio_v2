@@ -24,7 +24,7 @@
 		gap: 1rem;
 		width: 95%;
 		margin-inline: auto;
-		margin-top: 3.5rem;
+		margin-top: 1.5rem;
 	}
 
 	.when-you-open-the-door,

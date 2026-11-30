@@ -51,7 +51,7 @@
 		width: 85dvw;
 		height: fit-content;
 		min-height: 70dvh;
-		margin-top: 3rem;
+		margin-top: 1.5rem;
 		margin-inline: auto;
 		justify-content: space-between;
 		background-color: #0a002bcc;

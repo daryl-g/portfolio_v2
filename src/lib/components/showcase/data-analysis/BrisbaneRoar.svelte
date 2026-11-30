@@ -14,4 +14,6 @@
 	import Divider from '#lib/components/Divider.svelte';
 </script>
 
-<Expander header={'Brisbane Roar FC'} bgColour={'#ff6000'} headerColour={'#fff'}></Expander>
+<Expander header={'Brisbane Roar FC'} bgColour={'#ff6000'} headerColour={'#fff'}>
+	<p>Coming soon!</p>
+</Expander>
