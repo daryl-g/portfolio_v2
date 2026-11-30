@@ -9,7 +9,7 @@ export default {
 			strict: true
 		}),
 		paths: {
-			base: process.env.GITHUB_REPOSITORY ? `/${process.env.GITHUB_REPOSITORY.split('/')[1]}` : ''
+			base: process.env.GITHUB_REPOSITORY ? `/portfolio_v2` : ''
 		}
 	}
 };
