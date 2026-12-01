@@ -194,7 +194,7 @@
 		}
 
 		.containing-thingies {
-			aspect-ratio: 4 / 1;
+			aspect-ratio: 3 / 1;
 		}
 
 		.many-square-thingies span {

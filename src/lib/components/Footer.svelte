@@ -39,7 +39,7 @@
 
 <style>
 	.thingy-at-the-bottom {
-		margin-top: 2.5rem;
+		margin-top: 1.5rem;
 	}
 
 	.thingies-inside-thingy-at-the-bottom {
