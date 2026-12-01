@@ -22,11 +22,11 @@
 <style>
 	/* Data analysis content styling */
 	.many-things-i-worked-on {
+		height: 100%;
 		width: 100%;
 		display: flex;
 		flex-direction: column;
 		gap: 1.5rem;
-		overflow-y: scroll;
 	}
 
 	:global(.many-things-i-worked-on h2) {
