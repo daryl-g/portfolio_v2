@@ -58,18 +58,19 @@
 <style>
 	.too-beeg-to-fit-the-screen {
 		width: 100%;
-		min-width: 0;
 		height: 100%;
+		min-height: 0;
+		display: flex;
+		flex-direction: column;
 		overflow-x: auto;
 	}
 
 	.fancy-way-to-display-data {
 		position: relative;
 		box-sizing: border-box;
-		min-height: 0;
-		height: calc(100% - 1rem);
 		width: 100%;
 		min-width: 700px;
+		height: 100%;
 		margin-top: 1rem;
 		border-block: 2px solid #c0c0c04d;
 	}

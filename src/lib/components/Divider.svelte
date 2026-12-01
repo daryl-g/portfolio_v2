@@ -23,7 +23,7 @@
 
 <style>
 	.make-it-more-eye-pleasing {
-		width: 100dvw;
+		width: 100%;
 		height: var(--divider-thickness);
 		flex: 0 0 var(--divider-thickness);
 		margin: 0;
