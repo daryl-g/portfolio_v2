@@ -27,9 +27,9 @@
 						: publisher === 'Football Critic' || publisher === 'Target Scouting'
 							? '2020'
 							: '2020 - 2021'}
-				bgColour={'#bb9af7'}
+				bgColour={'#3c2862'}
 				headerColour={'#fff'}
-				subheaderColour={'#004427'}
+				subheaderColour={'#c0c0c0'}
 				nativeScroll={true}
 			>
 				<div class="so-many-written-thingies">

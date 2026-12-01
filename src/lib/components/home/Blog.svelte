@@ -129,7 +129,7 @@
 
 	/* Header styling */
 	.notebook-cover {
-		background-color: #0a0047;
+		background-color: #050021;
 		display: flex;
 		justify-content: space-between;
 		padding: 0.5rem 0.8rem;
@@ -148,7 +148,7 @@
 		font-size: 0.8rem;
 		font-weight: 500;
 		padding: 0.4rem;
-		border-radius: 5px;
+		border-radius: 10px;
 	}
 
 	.notebook-cover button,
@@ -160,16 +160,22 @@
 	.why-is-this-notebook-so-long {
 		display: flex;
 		width: fit-content;
+		justify-content: end;
 		margin: 0.5rem auto 0.5rem;
 	}
 
 	.why-is-this-notebook-so-long button {
 		display: inline-flex;
 		flex-direction: row;
+		align-items: center;
+		gap: 0.1rem;
+		line-height: 1;
+		margin-top: -0.5rem;
 	}
 
 	.why-is-this-notebook-so-long span {
-		font-size: 1.5rem;
+		font-size: 1.2rem;
+		padding-top: 0.2rem;
 	}
 
 	.why-is-this-notebook-so-long p {
