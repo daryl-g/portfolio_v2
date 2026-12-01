@@ -86,12 +86,9 @@
 	.many-fancy-shapes {
 		display: flex;
 		flex-direction: column;
-		height: 90dvh;
 		background-color: #0a002bcc;
 		border-radius: inherit;
-		overflow-y: auto;
-		scrollbar-width: none;
-		-ms-overflow-style: none;
+		overflow-y: visible;
 	}
 
 	.not-here-to-doomscroll::-webkit-scrollbar {
@@ -101,6 +98,7 @@
 
 	/* Graph styling */
 	.not-here-to-doomscroll {
+		height: min(80dvh, 100dvh);
 		gap: 1rem;
 	}
 
@@ -140,7 +138,9 @@
 
 	/* Stars styling */
 	.im-not-playing-gta-i-swear {
+		max-height: 85dvh;
 		margin: 0.5rem 1.5rem;
+		overflow-y: scroll;
 	}
 
 	.im-not-playing-gta-i-swear h2 {
@@ -192,15 +192,20 @@
 		.need-a-place-to-place-tiles {
 			display: grid;
 			grid-template:
-				'timeline attributes' auto
+				'timeline attributes' 97%
 				/ 1.5fr 1fr;
+			min-height: 90dvh;
 		}
+
 		.not-here-to-doomscroll {
 			grid-area: timeline;
+			height: 100%;
 		}
+
 		.many-fancy-shapes {
 			grid-area: attributes;
 		}
+
 		.supposed-to-have-many-buttons {
 			justify-content: flex-end;
 		}

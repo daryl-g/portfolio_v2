@@ -49,6 +49,8 @@
 		position: relative;
 		overflow-y: auto;
 		margin-inline: auto;
+		scrollbar-width: none;
+		-ms-overflow-style: none;
 	}
 
 	/* Hide scrollbar */
@@ -57,8 +59,9 @@
 		background: transparent;
 	}
 
-	.hey-its-me {
-		scrollbar-width: none;
-		-ms-overflow-style: none;
+	@media (max-width: 480px) {
+		.fancy-moving-thingy-protector {
+			height: fit-content;
+		}
 	}
 </style>

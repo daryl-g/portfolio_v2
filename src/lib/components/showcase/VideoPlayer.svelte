@@ -31,57 +31,63 @@
 	import Divider from '#lib/components/Divider.svelte';
 </script>
 
-<div class="moving-images-thingy">
-	{#if activeImage !== null}
-		<img class="actual-moving-images-thingy" src={activeImage.link} alt={activeImage.alt} />
-	{/if}
-
-	{#if isLoading}
-		<p class="uhh-disassociation" role="status">Loading video...</p>
-	{/if}
-
-	<div class="text-of-the-moving-images-thingy">
-		<h3>{activeImage.title}</h3>
-		<p>{activeImage.desc}</p>
-	</div>
-</div>
-<div class="so-many-moving-images-thingy">
-	{#each videos as video}
-		{#if video.link !== activeImage.link}
-			<div class="a-single-moving-images-thingy">
-				<button
-					type="button"
-					class="pressing-the-moving-images-thingy"
-					disabled={isLoading}
-					onclick={() => {
-						selectVideo(video);
-					}}
-				>
-					<div class="text-of-the-suggested-moving-images-thingy">
-						<h3>{video.title}</h3>
-						<p>{video.desc}</p>
-					</div>
-				</button>
-			</div>
-			<Divider
-				startColor={'#c0c0c01a'}
-				middleColor={'#c0c0c01a'}
-				endColor={'#c0c0c01a'}
-				thickness={'2px'}
-			/>
+<div class="a-projector-that-works-forever">
+	<div class="moving-images-thingy">
+		{#if activeImage !== null}
+			<img class="actual-moving-images-thingy" src={activeImage.link} alt={activeImage.alt} />
 		{/if}
-	{/each}
+
+		{#if isLoading}
+			<p class="uhh-disassociation" role="status">Loading video...</p>
+		{/if}
+
+		<div class="text-of-the-moving-images-thingy">
+			<h3>{activeImage.title}</h3>
+			<p>{activeImage.desc}</p>
+		</div>
+	</div>
+	<div class="so-many-moving-images-thingy">
+		{#each videos as video}
+			{#if video.link !== activeImage.link}
+				<div class="a-single-moving-images-thingy">
+					<button
+						type="button"
+						class="pressing-the-moving-images-thingy"
+						disabled={isLoading}
+						onclick={() => {
+							selectVideo(video);
+						}}
+					>
+						<div class="text-of-the-suggested-moving-images-thingy">
+							<h3>{video.title}</h3>
+							<p>{video.desc}</p>
+						</div>
+					</button>
+				</div>
+				<Divider
+					startColor={'#c0c0c01a'}
+					middleColor={'#c0c0c01a'}
+					endColor={'#c0c0c01a'}
+					thickness={'2px'}
+				/>
+			{/if}
+		{/each}
+	</div>
 </div>
 
 <style>
+	.a-projector-that-works-forever {
+		display: flex;
+		flex-direction: column;
+		gap: 0.5rem;
+	}
+
 	.moving-images-thingy {
 		position: relative;
-		object-fit: fill;
 	}
 
 	.moving-images-thingy img {
 		width: 100%;
-		padding: 0.5rem;
 		border-radius: 20px;
 	}
 
@@ -98,7 +104,10 @@
 	}
 
 	.text-of-the-moving-images-thingy {
-		margin-left: 1rem;
+		position: static;
+		margin: 0 0.5rem 0.5rem;
+		padding: 0.5rem;
+		background: #0a002bbf;
 	}
 
 	.so-many-moving-images-thingy {
@@ -107,7 +116,7 @@
 		flex: 1 1 0;
 		min-height: 100%;
 		gap: 1rem;
-		margin: 1rem 0.5rem 0;
+		margin: 1rem 0;
 		overflow-y: auto;
 	}
 
@@ -127,27 +136,19 @@
 	}
 
 	.text-of-the-suggested-moving-images-thingy h3,
-	.text-of-the-suggested-moving-images-thingy p {
-		-webkit-line-clamp: 2;
-		line-clamp: 2;
-		overflow: hidden;
-	}
-
-	.text-of-the-suggested-moving-images-thingy h3,
 	.text-of-the-moving-images-thingy h3 {
 		font-family: 'Roboto Slab', 'Noto Sans', system-ui, sans-serif;
 		font-weight: 700;
+		font-size: 1.1rem;
 		margin-bottom: 0.5rem;
 	}
 
 	.text-of-the-suggested-moving-images-thingy h3 {
 		color: #f7768e;
-		font-size: 1.2rem;
 	}
 
 	.text-of-the-moving-images-thingy h3 {
 		color: #00ffd2;
-		font-size: 1.2rem;
 	}
 
 	.text-of-the-suggested-moving-images-thingy p,
@@ -155,20 +156,23 @@
 		color: #fff;
 		font-family: 'Open Sans', system-ui, sans-serif;
 		font-weight: 500;
+		font-size: 0.8rem;
 	}
 
-	.text-of-the-suggested-moving-images-thingy p {
-		font-size: 1rem;
-	}
-
-	.text-of-the-moving-images-thingy p {
-		font-size: 1rem;
+	@media (max-width: 480px) {
+		.a-projector-that-works-forever {
+			height: 100%;
+		}
 	}
 
 	@media (min-width: 1024px) {
+		.a-projector-that-works-forever {
+			flex-direction: row;
+		}
+
 		.moving-images-thingy {
 			width: 70%;
-			overflow-y: auto;
+			overflow-y: scroll;
 		}
 
 		.moving-images-thingy img {
@@ -194,6 +198,30 @@
 
 		.text-of-the-moving-images-thingy p {
 			font-size: 1rem;
+		}
+	}
+
+	@media (min-width: 1280px) {
+		.text-of-the-moving-images-thingy {
+			position: absolute;
+			inset: auto 0.5rem 0;
+			z-index: 2;
+			margin: 0;
+			padding: 0;
+			opacity: 0;
+			visibility: hidden;
+			transition:
+				opacity 180ms ease,
+				visibility 0s linear 180ms;
+		}
+
+		.moving-images-thingy:hover .text-of-the-moving-images-thingy,
+		.moving-images-thingy:focus-within .text-of-the-moving-images-thingy {
+			opacity: 1;
+			visibility: visible;
+			transition:
+				opacity 180ms ease,
+				visibility 0s;
 		}
 	}
 </style>

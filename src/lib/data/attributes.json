@@ -11,7 +11,7 @@
 	"AI": [
 		{ "skill": "Claude", "stars": 4 },
 		{ "skill": "ChatGPT", "stars": 3 },
-		{ "skill": "Self-host AI", "stars": 3 },
+		{ "skill": "Self-hosted models", "stars": 3 },
 		{ "skill": "Predictive models", "stars": 3 },
 		{ "skill": "Computer vision", "stars": 2 },
 		{ "skill": "Language models", "stars": 2 }
@@ -54,7 +54,7 @@
 		{ "skill": "Adobe Photoshop", "stars": 2 },
 		{ "skill": "Adobe InDesign", "stars": 2 }
 	],
-	"Language": [
+	"Spoken Languages": [
 		{ "skill": "Vietnamese", "stars": 5 },
 		{ "skill": "English", "stars": 4 },
 		{ "skill": "German", "stars": 2 },

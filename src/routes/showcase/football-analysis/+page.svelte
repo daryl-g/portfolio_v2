@@ -38,15 +38,27 @@
 	</div>
 	<div class="still-the-content-protecting-thingy">
 		{#if activeTab === 'Video analysis'}
-			<div class="fancy-moving" in:fly={{ x: 100 }} out:fly={{ x: -100 }}>
+			<div
+				class="video-analysis-fancy-moving fancy-moving"
+				in:fly={{ x: 100 }}
+				out:fly={{ x: -100 }}
+			>
 				<VideoPlayer />
 			</div>
 		{:else if activeTab === 'Data analysis'}
-			<div class="fancy-moving" in:fly={{ x: 100 }} out:fly={{ x: -100 }}>
+			<div
+				class="data-analysis-fancy-moving fancy-moving"
+				in:fly={{ x: 100 }}
+				out:fly={{ x: -100 }}
+			>
 				<ProjectsList />
 			</div>
 		{:else}
-			<div class="fancy-moving" in:fly={{ x: 100 }} out:fly={{ x: -100 }}>
+			<div
+				class="team-player-analysis-fancy-moving fancy-moving"
+				in:fly={{ x: 100 }}
+				out:fly={{ x: -100 }}
+			>
 				<p>Team & Player analysis</p>
 			</div>
 		{/if}
@@ -59,6 +71,7 @@
 		flex-direction: column;
 		width: 90dvw;
 		height: 92dvh;
+		box-sizing: border-box;
 		min-height: 0;
 		margin-inline: auto;
 	}
@@ -107,12 +120,6 @@
 		visibility: hidden;
 	}
 
-	.fancy-moving {
-		width: 100%;
-		display: flex;
-		flex-direction: column;
-	}
-
 	.still-the-content-protecting-thingy {
 		display: flex;
 		flex-direction: column;
@@ -120,9 +127,20 @@
 		min-height: 0;
 		gap: 1rem;
 		padding: 1rem;
-		overflow: hidden;
 		background-color: #0a002bcc;
 		border-radius: 20px;
+		overflow-y: auto;
+	}
+
+	.fancy-moving {
+		width: 100%;
+		display: flex;
+		flex-direction: column;
+	}
+
+	.video-analysis-fancy-moving {
+		height: 100%;
+		overflow: hidden;
 	}
 
 	/* Responsive layout */
@@ -137,6 +155,12 @@
 		.press-click-thingys button > p {
 			display: flex;
 			visibility: visible;
+		}
+	}
+
+	@media (max-width: 480px) {
+		.content-protecting-thingy {
+			height: calc(120dvh - 1rem);
 		}
 	}
 </style>
