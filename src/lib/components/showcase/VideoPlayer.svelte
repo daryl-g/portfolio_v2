@@ -78,7 +78,9 @@
 <style>
 	.a-projector-that-works-forever {
 		display: flex;
+		flex: 1;
 		flex-direction: column;
+		min-height: 0;
 		gap: 0.5rem;
 	}
 
@@ -113,8 +115,8 @@
 	.so-many-moving-images-thingy {
 		display: flex;
 		flex-direction: column;
-		flex: 1 1 0;
-		min-height: 100%;
+		flex: 1 1 auto;
+		min-height: 0;
 		gap: 1rem;
 		margin: 1rem 0;
 		overflow-y: auto;
