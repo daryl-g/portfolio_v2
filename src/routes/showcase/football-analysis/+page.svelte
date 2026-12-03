@@ -18,6 +18,7 @@
 	import ShowcaseHeader from '#lib/components/showcase/ShowcaseHeader.svelte';
 	import ProjectsList from '#lib/components/showcase/ProjectsList.svelte';
 	import VideoPlayer from '#lib/components/showcase/VideoPlayer.svelte';
+	import PDFReader from '#lib/components/showcase/PDFReader.svelte';
 </script>
 
 <div class="content-protecting-thingy">
@@ -59,7 +60,7 @@
 				in:fly={{ x: 100 }}
 				out:fly={{ x: -100 }}
 			>
-				<p>Team & Player analysis</p>
+				<PDFReader />
 			</div>
 		{/if}
 	</div>
