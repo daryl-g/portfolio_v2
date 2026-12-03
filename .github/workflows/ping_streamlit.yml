@@ -1,0 +1,19 @@
+name: Ping Streamlit apps to keep it alive
+# Borrowed and remixed from @ToroData/streamlit-apps-keep-alive
+
+on:
+  schedule:
+    - cron: '0 0/12 * * *'
+
+  workflow_dispatch:
+
+jobs:
+  ping-apps:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Ping A-League Women recruitment dashboard
+        run: curl --fail --silent --show-error --output /dev/null -w "%{http_code}\n" https://alw-recruitment-dashboard.streamlit.app/
+
+      - name: Ping Olympic FC data app
+        run: curl --fail --silent --show-error --output /dev/null -w "%{http_code}\n" https://olympicfc-data-app.streamlit.app/
