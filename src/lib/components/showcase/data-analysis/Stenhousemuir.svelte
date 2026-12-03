@@ -56,35 +56,40 @@
 			/>
 		</div>
 		<p>
-			Using Wyscout data, I summarised the team’s style of play using relevant metrics for all three
-			phases of play: in possession, out of possession, and set pieces. With the team style summary
-			and a list of relevant metrics gathered through discussions with the club’s Head of Football
-			Operations, I looked for players throughout the Scottish lower divisions who stood out for
-			each metric group and for different positions that the club was looking for, while also
-			considering the club’s available budget and values to the club.
+			Without prior knowledge of Stenhousemuir's style of play and the short turnover period of the
+			project, I used Wyscout's data and clips to get an overview of the team's playing style,
+			including all three phases of play: in possession, out of possession, and set pieces, and
+			identify criterias for assessing and identifying players. I also utilised data to analyse
+			attributes and traits of the club's existing players to find areas of improvement for players
+			that will be included on the shortlist.
 		</p>
-		<h3>Team style notes</h3>
 		<p>
-			<b>Formation</b>: 4-2-3-1
-			<br />
-			• Simple 4-2-3-1 with no particular special positions/roles
-			<br />
-			• Strong connections between the wide players (CB → FB → Winger)
+			With the playing style summary and a list of relevant metrics gathered through discussions
+			with the club’s Director of Football, I scouted and filtered for players who played in the
+			bottom three Scottish professional tiers and also stood out for each metric group and for
+			different positions that the club was recruiting, while also considering the club’s available
+			budget and adaptability to the club's culture and dressing room.
 		</p>
 		<Divider {...mutedDivider} thickness={'3px'} />
 		<h2 class="effects-header">Effects</h2>
+		<p>
+			From the project, I was able to identify many players who performed well throughout the past
+			two seasons of Scottish football and sent my recommendations to the club’s Director of
+			Football for their recruitment drive ahead of the 2024 season. Many of the recommended players
+			were further internally considered by the Director of Football and the club's recruitment team
+			after the project concluded.
+		</p>
 		<a
-			href="https://www.thenewdaily.com.au/sport/2023/09/17/melbourne-knights-brisbane-roar-australia-cup-semi-final"
+			href="https://www.falkirkherald.co.uk/sport/football/stenhousemuir-secure-spot-in-scottish-championship-next-season-8549917"
 			target="_blank"
 			rel="noopener"
 			referrerpolicy="no-referrer-when-downgrade"
 		>
 			<p>
-				2023 Australia Cup semi-finalist, beating many top state oppositions:
-				<b>Lions FC (Queensland; Round of 32)</b>,
-				<b>Campbelltown City (Adelaide; Round of 16)</b>,
-				<b>Heidelberg United (Victoria; Quarter-final)</b>, and only narrowly lost to top division
-				opposition Brisbane Roar in the semi-final.
+				Since the 2024 season when I worked with the club, Stenhousemuir have also achieved two
+				consecutive promotions to rise from the Scottish League Two (4th tier) to the Scottish
+				Championship (2nd tier). They have also made multiple cup runs over the past couple of
+				seasons, causing upsets along the way.
 			</p>
 		</a>
 	</div>
