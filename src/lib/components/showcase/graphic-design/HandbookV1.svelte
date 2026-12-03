@@ -14,7 +14,6 @@
 	bgColour={'#393938'}
 	headerColour={'#fff'}
 	subheaderColour={'#c0c0c0'}
-	nativeScroll={true}
 >
 	<div class="handbook-v1">
 		<div class="handbook-v1-header">
