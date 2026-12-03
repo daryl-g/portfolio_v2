@@ -12,7 +12,10 @@
 			<p>Coming soon!</p>
 		</Expander>
 		<Expander header={'QUT Centre for Data Science'} bgColour={'#264394'} headerColour={'#fff'}>
-			<p>Coming soon!</p>
+			<img
+				src="https://dgouilard5.wordpress.com/wp-content/uploads/2024/12/image_2024-12-25_154924607.png"
+				alt="The poster of my research project about using machine learning to predict injuries for the AFL for the 2024 QUT Vacation Research program"
+			/>
 		</Expander>
 		<h1>Projects</h1>
 		<Expander
