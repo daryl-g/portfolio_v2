@@ -3,7 +3,7 @@ name: Ping Streamlit apps to keep it alive
 
 on:
   schedule:
-    - cron: '0 0/12 * * *'
+    - cron: '0 0/12 * * *' # Ping every 12 hours
 
   workflow_dispatch:
 
