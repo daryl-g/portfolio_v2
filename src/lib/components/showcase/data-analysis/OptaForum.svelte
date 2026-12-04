@@ -26,20 +26,17 @@
 				src="https://dgouilard5.wordpress.com/wp-content/uploads/2026/11/opta_forum_poster.jpg"
 				alt="Project poster presented at the Opta Forum 2023"
 			/>
-			<div class="presentation-button">
-				<a
-					class="presentation-link"
-					href="https://drive.google.com/file/d/1L6nxf7FK86vjc1pDMozRnkO-GJJZdA3b/view?usp=sharing"
-					target="_blank"
-					rel="noopener"
-					referrerpolicy="no-referrer-when-downgrade"
-				>
-					<button type="button"
-						>View full presentation here! <span class="material-symbols-outlined"
-							>arrow_outward</span
-						></button
-					>
-				</a>
+			<div class="presentation">
+				<iframe
+					width="560"
+					height="315"
+					src="https://drive.google.com/file/d/1L6nxf7FK86vjc1pDMozRnkO-GJJZdA3b/preview"
+					title="My 2023 Opta Forum presentation"
+					frameborder="0"
+					allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+					referrerpolicy="strict-origin-when-cross-origin"
+					allowfullscreen
+				></iframe>
 			</div>
 		</section>
 		<div class="opta-forum-contents project-contents">
@@ -178,28 +175,3 @@
 		</div>
 	</div>
 </Expander>
-
-<style>
-	.presentation-button {
-		height: fit-content;
-		display: flex;
-		flex-direction: row;
-		justify-content: center;
-	}
-
-	.presentation-button button {
-		display: flex;
-		flex-direction: row;
-		gap: 0.2rem;
-		padding: 0.5rem 0.8rem;
-		color: #0a002b;
-		background-color: #bb9af7;
-		border-radius: 10px;
-		cursor: pointer;
-	}
-
-	.presentation-button span {
-		margin-top: 0.2rem;
-		font-size: 1.5rem;
-	}
-</style>

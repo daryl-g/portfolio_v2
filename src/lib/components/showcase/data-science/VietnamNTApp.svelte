@@ -143,7 +143,7 @@
 					width="560"
 					height="315"
 					src="https://www.youtube.com/embed/PJHoGb-A-f0?si=jmsHoSESAa9kD-Ry"
-					title="YouTube video player"
+					title="Vietnam national team dashboard in Snowflake demo"
 					frameborder="0"
 					allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
 					referrerpolicy="strict-origin-when-cross-origin"
