@@ -1,3 +1,4 @@
-# Disallow bots crawling
 User-agent: *
-Disallow: /
+Allow: /
+
+Sitemap: https://daryldao.com/sitemap.xml
