@@ -213,6 +213,9 @@
 
 	.facebook-header {
 		width: 60%;
+	}
+
+	.facebook-header img {
 		border-bottom-left-radius: 20px;
 		border-bottom-right-radius: 20px;
 	}

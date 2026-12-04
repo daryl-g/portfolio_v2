@@ -15,7 +15,7 @@
 <div class="many-square-thingies">
 	{#each images.slice(0, 3) as work}
 		<div class="{work.tag}-containing-thingy containing-thingies">
-			<a href={resolve('/showcase/[tag]', { tag: work.tag })}>
+			<a href={resolve(`/showcase/${work.tag}`)}>
 				<div class="{work.tag}-curtain-but-not-a-curtain curtain-but-not-a-curtain">
 					<span class="material-symbols-outlined" style="color:{work.colour}">{work.icon}</span>
 					<p style="color:{work.colour}">{work.title}</p>
