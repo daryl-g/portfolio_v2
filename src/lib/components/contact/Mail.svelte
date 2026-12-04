@@ -5,7 +5,7 @@
 		</div>
 		<div class="pigeon-body">
 			<div class="flight-direction">
-				<p>Daryl Dao (daohoang.thai@gmail.com)</p>
+				<p>Daryl Dao</p>
 				<hr />
 			</div>
 			<div class="writing-on-pigeon">
