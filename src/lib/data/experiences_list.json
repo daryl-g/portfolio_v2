@@ -15,17 +15,17 @@
 			"link": "https://entaingroup.com.au/",
 			"tag": "entain-anz",
 			"title": "Data Scientist",
-			"yearFrom": 2024.5,
-			"yearTo": 2026.5
+			"yearFrom": 2024,
+			"yearTo": 2026
 		},
 		{
 			"colour": "#FEB81C",
 			"company": "Football Australia",
 			"link": "https://footballaustralia.com.au/",
 			"tag": "football-australia",
-			"title": "Data Specialist",
-			"yearFrom": 2024.5,
-			"yearTo": 2025.5
+			"title": "Data Consultant",
+			"yearFrom": 2024,
+			"yearTo": 2025
 		},
 		{
 			"colour": "#ED3126",
@@ -34,7 +34,7 @@
 			"tag": "bsd-robotics",
 			"title": "Software Developer",
 			"yearFrom": 2024,
-			"yearTo": 2025
+			"yearTo": 2024
 		},
 		{
 			"colour": "#FF6000",
@@ -42,8 +42,8 @@
 			"link": "https://brisbaneroar.com.au/",
 			"tag": "brisbane-roar",
 			"title": "Data Analyst",
-			"yearFrom": 2023.5,
-			"yearTo": 2024.5
+			"yearFrom": 2023,
+			"yearTo": 2024
 		},
 		{
 			"colour": "#24449A",
@@ -51,8 +51,8 @@
 			"link": "https://www.qut.edu.au/research/centre-for-data-science",
 			"tag": "qut-data",
 			"title": "Data Researcher",
-			"yearFrom": 2023.5,
-			"yearTo": 2024.5
+			"yearFrom": 2023,
+			"yearTo": 2024
 		},
 		{
 			"colour": "#EE1A1A",
@@ -60,8 +60,8 @@
 			"link": "https://www.melbourneknights.com.au/",
 			"tag": "melbourne-knights",
 			"title": "Video Analyst",
-			"yearFrom": 2022.5,
-			"yearTo": 2023.5
+			"yearFrom": 2023,
+			"yearTo": 2023
 		},
 		{
 			"colour": "#BF0F0F",
@@ -70,7 +70,7 @@
 			"tag": "olympic-fc",
 			"title": "Performance Analyst",
 			"yearFrom": 2020,
-			"yearTo": 2022.5
+			"yearTo": 2022
 		}
 	]
 }

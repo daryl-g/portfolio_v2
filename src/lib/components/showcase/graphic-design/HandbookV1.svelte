@@ -16,7 +16,7 @@
 	subheaderColour={'#c0c0c0'}
 >
 	<div class="handbook-v1">
-		<div class="handbook-v1-header">
+		<section class="handbook-v1-header">
 			<img
 				src="https://dgouilard5.wordpress.com/wp-content/uploads/2026/12/scoutreports-logo.png"
 				alt="The logo of Talking Tactics' predecessor page, The Scouting Reports"
@@ -25,16 +25,16 @@
 				<h3>Scouting Handbook</h3>
 				<p>Vol. 1</p>
 			</div>
-		</div>
-		<div class="graphics-section">
+		</section>
+		<section class="graphics-section">
 			<h2>Player Cards</h2>
 			<div class="images-carousel">
 				{#each cards as card}
 					<img src={card.src} alt={card.alt} />
 				{/each}
 			</div>
-		</div>
-		<div class="pdf-viewer">
+		</section>
+		<section class="pdf-viewer">
 			<h2>Scouting Handbook v1 (in Vietnamese)</h2>
 			<iframe
 				src="https://drive.google.com/file/d/1xn1qP-4kgZj5XqxaKtW0FW7Ym-QDGdIi/preview"
@@ -42,7 +42,7 @@
 				loading="lazy"
 				allow="fullscreen"
 			></iframe>
-		</div>
+		</section>
 	</div>
 </Expander>
 

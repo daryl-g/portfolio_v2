@@ -54,6 +54,15 @@
 		font-size: 1.05rem;
 	}
 
+	:global(.collaborators),
+	:global(.background),
+	:global(.research),
+	:global(.effects) {
+		display: flex;
+		flex-direction: column;
+		gap: 0.5rem;
+	}
+
 	:global(.collaborators-header) {
 		background-color: #9ece6a;
 	}

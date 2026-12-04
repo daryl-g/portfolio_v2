@@ -30,7 +30,7 @@
 </script>
 
 <div class="a-projector-that-works-forever">
-	<div class="moving-images-thingy">
+	<section class="static-images-thingy">
 		{#if activePDF !== null}
 			<iframe
 				src={activePDF.src}
@@ -45,24 +45,24 @@
 			<p class="uhh-disassociation" role="status">Loading PDF...</p>
 		{/if}
 
-		<div class="text-of-the-moving-images-thingy">
+		<div class="text-of-the-static-images-thingy">
 			<h3>{activePDF.title}</h3>
 			<p>{activePDF.desc}</p>
 		</div>
-	</div>
-	<div class="so-many-moving-images-thingy">
+	</section>
+	<section class="so-many-static-images-thingy">
 		{#each pdfs as file}
 			{#if file.src !== activePDF.src}
-				<div class="a-single-moving-images-thingy">
+				<div class="a-single-static-images-thingy">
 					<button
 						type="button"
-						class="pressing-the-moving-images-thingy"
+						class="pressing-the-static-images-thingy"
 						disabled={isLoading}
 						onclick={() => {
 							selectPDF(file);
 						}}
 					>
-						<div class="text-of-the-suggested-moving-images-thingy">
+						<div class="text-of-the-suggested-static-images-thingy">
 							<h3>{file.title}</h3>
 							<p>{file.desc}</p>
 						</div>
@@ -76,7 +76,7 @@
 				/>
 			{/if}
 		{/each}
-	</div>
+	</section>
 </div>
 
 <style>
@@ -88,11 +88,11 @@
 		gap: 0.5rem;
 	}
 
-	.moving-images-thingy {
+	.static-images-thingy {
 		position: relative;
 	}
 
-	.moving-images-thingy iframe {
+	.static-images-thingy iframe {
 		display: block;
 		width: 100%;
 		height: 67dvh;
@@ -111,14 +111,14 @@
 		border-radius: 20px;
 	}
 
-	.text-of-the-moving-images-thingy {
+	.text-of-the-static-images-thingy {
 		position: static;
 		margin: 0 0.5rem 0.5rem;
 		padding: 0.5rem;
 		background: #0a002bbf;
 	}
 
-	.so-many-moving-images-thingy {
+	.so-many-static-images-thingy {
 		display: flex;
 		flex-direction: column;
 		flex: 1 1 auto;
@@ -128,7 +128,7 @@
 		overflow-y: auto;
 	}
 
-	.pressing-the-moving-images-thingy {
+	.pressing-the-static-images-thingy {
 		width: 100%;
 		padding: 0;
 		color: inherit;
@@ -137,30 +137,30 @@
 		cursor: pointer;
 	}
 
-	.a-single-moving-images-thingy {
+	.a-single-static-images-thingy {
 		display: flex;
 		flex-direction: row;
 		gap: 1rem;
 	}
 
-	.text-of-the-suggested-moving-images-thingy h3,
-	.text-of-the-moving-images-thingy h3 {
+	.text-of-the-suggested-static-images-thingy h3,
+	.text-of-the-static-images-thingy h3 {
 		font-family: 'Roboto Slab', 'Noto Sans', system-ui, sans-serif;
 		font-weight: 700;
 		font-size: 1.1rem;
 		margin-bottom: 0.5rem;
 	}
 
-	.text-of-the-suggested-moving-images-thingy h3 {
+	.text-of-the-suggested-static-images-thingy h3 {
 		color: #f7768e;
 	}
 
-	.text-of-the-moving-images-thingy h3 {
+	.text-of-the-static-images-thingy h3 {
 		color: #00ffd2;
 	}
 
-	.text-of-the-suggested-moving-images-thingy p,
-	.text-of-the-moving-images-thingy p {
+	.text-of-the-suggested-static-images-thingy p,
+	.text-of-the-static-images-thingy p {
 		color: #fff;
 		font-family: 'Open Sans', system-ui, sans-serif;
 		font-weight: 500;
@@ -178,38 +178,38 @@
 			flex-direction: row;
 		}
 
-		.moving-images-thingy {
+		.static-images-thingy {
 			width: 70%;
 			overflow-y: scroll;
 		}
 
-		.moving-images-thingy iframe {
+		.static-images-thingy iframe {
 			padding: 1rem;
 		}
 
-		.so-many-moving-images-thingy {
+		.so-many-static-images-thingy {
 			width: 30%;
 		}
 
-		.text-of-the-suggested-moving-images-thingy h3 {
+		.text-of-the-suggested-static-images-thingy h3 {
 			font-size: 1.3rem;
 		}
 
-		.text-of-the-moving-images-thingy h3 {
+		.text-of-the-static-images-thingy h3 {
 			font-size: 1.5rem;
 		}
 
-		.text-of-the-suggested-moving-images-thingy p {
+		.text-of-the-suggested-static-images-thingy p {
 			font-size: 0.9rem;
 		}
 
-		.text-of-the-moving-images-thingy p {
+		.text-of-the-static-images-thingy p {
 			font-size: 1rem;
 		}
 	}
 
 	@media (min-width: 1280px) {
-		.text-of-the-moving-images-thingy {
+		.text-of-the-static-images-thingy {
 			position: absolute;
 			inset: auto 0.5rem 0;
 			z-index: 2;
@@ -222,8 +222,8 @@
 				visibility 0s linear 180ms;
 		}
 
-		.moving-images-thingy:hover .text-of-the-moving-images-thingy,
-		.moving-images-thingy:focus-within .text-of-the-moving-images-thingy {
+		.static-images-thingy:hover .text-of-the-static-images-thingy,
+		.static-images-thingy:focus-within .text-of-the-static-images-thingy {
 			opacity: 1;
 			visibility: visible;
 			transition:

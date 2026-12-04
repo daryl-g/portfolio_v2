@@ -1,4 +1,6 @@
 <script lang="ts">
+	import favicon from '#lib/assets/favicon.jpg';
+
 	// Custom component
 	import ShowcaseHeader from '#lib/components/showcase/ShowcaseHeader.svelte';
 	import SaintsVN from '#lib/components/showcase/graphic-design/SaintsVN.svelte';
@@ -6,6 +8,24 @@
 	import HandbookV2 from '#lib/components/showcase/graphic-design/HandbookV2.svelte';
 	import Expander from '#lib/components/Expander.svelte';
 </script>
+
+<svelte:head>
+	<link rel="icon" href={favicon} />
+	<title>Graphic Design | Daryl Dao | Portfolio</title>
+	<meta
+		name="description"
+		content="A self-taught graphic designer with creativity and eccentricity at heart, take a look at what Daryl has designed!"
+	/>
+	<link rel="canonical" href="https://daryldao.com/showcase/graphic-design" />
+
+	<meta property="og:type" content="website" />
+	<meta property="og:title" content="Graphic Design | Daryl Dao | Portfolio" />
+	<meta
+		property="og:description"
+		content="A self-taught graphic designer with creativity and eccentricity at heart, take a look at what Daryl has designed!"
+	/>
+	<meta property="og:url" content="https://daryldao.com/showcase/graphic-design" />
+</svelte:head>
 
 <div class="layout-organiser-thingy">
 	<ShowcaseHeader icon={'image'} title={'Graphic Design'} colour={'#05e0fc'} />

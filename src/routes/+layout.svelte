@@ -16,6 +16,20 @@
 
 <svelte:head>
 	<link rel="icon" href={favicon} />
+	<title>Daryl Dao | Portfolio</title>
+	<meta
+		name="description"
+		content="Hi! I'm Daryl, a versatile and dynamic football analyst, data scientist, and software developer."
+	/>
+	<link rel="canonical" href="https://daryldao.com" />
+
+	<meta property="og:type" content="website" />
+	<meta property="og:title" content="Daryl Dao | Portfolio" />
+	<meta
+		property="og:description"
+		content="Hi! I'm Daryl, a versatile and dynamic football analyst, data scientist, and software developer."
+	/>
+	<meta property="og:url" content="https://daryldao.com" />
 </svelte:head>
 
 <main class="hey-its-me">

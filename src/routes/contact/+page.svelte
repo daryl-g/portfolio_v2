@@ -1,9 +1,29 @@
 <script lang="ts">
+	import favicon from '#lib/assets/favicon.jpg';
+
 	// Custom components
 	import Discord from '#lib/components/contact/Discord.svelte';
 	import Mail from '#lib/components/contact/Mail.svelte';
 	import Bluesky from '#lib/components/contact/Bluesky.svelte';
 </script>
+
+<svelte:head>
+	<link rel="icon" href={favicon} />
+	<title>Contact | Daryl Dao | Portfolio</title>
+	<meta
+		name="description"
+		content="Reach out to Daryl if you want to chat anything football-related or just want to catch up!"
+	/>
+	<link rel="canonical" href="https://daryldao.com/contact" />
+
+	<meta property="og:type" content="website" />
+	<meta property="og:title" content="Contact | Daryl Dao | Portfolio" />
+	<meta
+		property="og:description"
+		content="Reach out to Daryl if you want to chat anything football-related or just want to catch up!"
+	/>
+	<meta property="og:url" content="https://daryldao.com/showcase/contact" />
+</svelte:head>
 
 <div class="a-text-message-will-do">
 	<div class="supposed-to-be-a-desktop">

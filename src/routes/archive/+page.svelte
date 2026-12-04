@@ -1,4 +1,6 @@
 <script lang="ts">
+	import favicon from '#lib/assets/favicon.jpg';
+
 	// List of images for the slideshow
 	import images from '#lib/data/archive_imgs.json';
 	const reversedImages = [...images].reverse();
@@ -7,6 +9,24 @@
 	let selectedIndex: number = $state(0);
 	let selectedImage = $derived(reversedImages[selectedIndex]);
 </script>
+
+<svelte:head>
+	<link rel="icon" href={favicon} />
+	<title>Archive | Daryl Dao | Portfolio</title>
+	<meta
+		name="description"
+		content="Take a look at how Daryl's portfolio came to be and the designs that were considered before the current website was made!"
+	/>
+	<link rel="canonical" href="https://daryldao.com/archive" />
+
+	<meta property="og:type" content="website" />
+	<meta property="og:title" content="Archive | Daryl Dao | Portfolio" />
+	<meta
+		property="og:description"
+		content="Take a look at how Daryl's portfolio came to be and the designs that were considered before the current website was made!"
+	/>
+	<meta property="og:url" content="https://daryldao.com/archive" />
+</svelte:head>
 
 <div class="a-throwback-in-time">
 	<nav class="flashbacks" aria-label="Portfolio versions">

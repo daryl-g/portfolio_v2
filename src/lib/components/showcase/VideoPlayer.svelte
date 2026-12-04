@@ -32,7 +32,7 @@
 </script>
 
 <div class="a-projector-that-works-forever">
-	<div class="moving-images-thingy">
+	<section class="moving-images-thingy">
 		{#if activeImage !== null}
 			<img class="actual-moving-images-thingy" src={activeImage.link} alt={activeImage.alt} />
 		{/if}
@@ -45,8 +45,8 @@
 			<h3>{activeImage.title}</h3>
 			<p>{activeImage.desc}</p>
 		</div>
-	</div>
-	<div class="so-many-moving-images-thingy">
+	</section>
+	<section class="so-many-moving-images-thingy">
 		{#each videos as video}
 			{#if video.link !== activeImage.link}
 				<div class="a-single-moving-images-thingy">
@@ -72,7 +72,7 @@
 				/>
 			{/if}
 		{/each}
-	</div>
+	</section>
 </div>
 
 <style>

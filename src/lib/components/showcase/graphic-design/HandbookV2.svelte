@@ -23,7 +23,7 @@
 	subheaderColour={'#c0c0c0'}
 >
 	<div class="handbook-v2">
-		<div class="handbook-v2-header">
+		<section class="handbook-v2-header">
 			<img
 				src="https://dgouilard5.wordpress.com/wp-content/uploads/2024/12/image_2024-12-23_133617789.png"
 				alt="My blog, Talking Tactics,'s logo"
@@ -32,8 +32,8 @@
 				<h3>Scouting Handbook</h3>
 				<p>Vol. 2</p>
 			</div>
-		</div>
-		<div class="graphics-section">
+		</section>
+		<section class="graphics-section">
 			{#each sections as section}
 				<h2>{section.title}</h2>
 				{#if section.title === 'Stats Card'}
@@ -48,7 +48,7 @@
 					{/each}
 				</div>
 			{/each}
-		</div>
+		</section>
 	</div>
 </Expander>
 

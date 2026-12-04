@@ -163,7 +163,7 @@
 		</a>
 		<div class="doomposting">
 			{#each posts as post}
-				<div class="social-media-post">
+				<section class="social-media-post">
 					<div class="post-header">
 						<img
 							src="https://dgouilard5.wordpress.com/wp-content/uploads/2024/12/image_2024-12-24_101026930.png"
@@ -180,9 +180,9 @@
 							<img src={image.src} alt={image.alt} />
 						{/each}
 					</div>
-				</div>
+				</section>
 			{/each}
-			<div class="social-media-post" style="margin-bottom: 1rem;">
+			<section class="social-media-post" style="margin-bottom: 1rem;">
 				<div class="post-header">
 					<img
 						src="https://dgouilard5.wordpress.com/wp-content/uploads/2024/12/image_2024-12-24_101026930.png"
@@ -197,7 +197,7 @@
 					Special shoutout to my friend, Nhan Nguyen, for creating the page's logo and running the
 					page with me since 2014!
 				</h3>
-			</div>
+			</section>
 		</div>
 	</div>
 </Expander>
@@ -213,6 +213,9 @@
 
 	.facebook-header {
 		width: 60%;
+	}
+
+	.facebook-header img {
 		border-bottom-left-radius: 20px;
 		border-bottom-right-radius: 20px;
 	}

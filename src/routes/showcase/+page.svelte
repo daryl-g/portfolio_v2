@@ -1,6 +1,7 @@
 <script lang="ts">
 	// Just a copy of the ShowcaseGrid component on the homepage,
 	// but with a section directing to Blog
+	import favicon from '#lib/assets/favicon.jpg';
 
 	import { resolve } from '$app/paths';
 
@@ -12,10 +13,28 @@
 	import Slideshow from '#lib/components/Slideshow.svelte';
 </script>
 
+<svelte:head>
+	<link rel="icon" href={favicon} />
+	<title>Showcase | Daryl Dao | Portfolio</title>
+	<meta
+		name="description"
+		content="Welcome to a gallery of projects and companies that Daryl work on and for!"
+	/>
+	<link rel="canonical" href="https://daryldao.com/showcase" />
+
+	<meta property="og:type" content="website" />
+	<meta property="og:title" content="Showcase | Daryl Dao | Portfolio" />
+	<meta
+		property="og:description"
+		content="Welcome to a gallery of projects and companies that Daryl work on and for!"
+	/>
+	<meta property="og:url" content="https://daryldao.com/showcase" />
+</svelte:head>
+
 <div class="many-square-thingies">
 	{#each images.slice(0, 3) as work}
 		<div class="{work.tag}-containing-thingy containing-thingies">
-			<a href={resolve('/showcase/[tag]', { tag: work.tag })}>
+			<a href={resolve(`/showcase/${work.tag}`)}>
 				<div class="{work.tag}-curtain-but-not-a-curtain curtain-but-not-a-curtain">
 					<span class="material-symbols-outlined" style="color:{work.colour}">{work.icon}</span>
 					<p style="color:{work.colour}">{work.title}</p>
