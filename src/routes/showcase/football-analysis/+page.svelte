@@ -11,6 +11,8 @@
 	];
 	let activeTab: string = $state(tabs[0].label);
 
+	import favicon from '#lib/assets/favicon.jpg';
+
 	// Svelte transition
 	import { fly } from 'svelte/transition';
 
@@ -20,6 +22,24 @@
 	import VideoPlayer from '#lib/components/showcase/VideoPlayer.svelte';
 	import PDFReader from '#lib/components/showcase/PDFReader.svelte';
 </script>
+
+<svelte:head>
+	<link rel="icon" href={favicon} />
+	<title>Football Analysis | Daryl Dao | Portfolio</title>
+	<meta
+		name="description"
+		content="From a passionate football fan, Daryl has made a career for himself as a football analyst specialising in video and data analysis."
+	/>
+	<link rel="canonical" href="https://daryldao.com/showcase/football-analysis" />
+
+	<meta property="og:type" content="website" />
+	<meta property="og:title" content="Football Analysis | Daryl Dao | Portfolio" />
+	<meta
+		property="og:description"
+		content="From a passionate football fan, Daryl has made a career for himself as a football analyst specialising in video and data analysis."
+	/>
+	<meta property="og:url" content="https://daryldao.com/showcase/football-analysis" />
+</svelte:head>
 
 <div class="content-protecting-thingy">
 	<ShowcaseHeader icon={'sports_soccer'} title={'Football Analysis'} colour={'#ff4499'} />

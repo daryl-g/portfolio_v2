@@ -1,4 +1,6 @@
 <script lang="ts">
+	import favicon from '#lib/assets/favicon.jpg';
+
 	// Custom component
 	import ShowcaseHeader from '#lib/components/showcase/ShowcaseHeader.svelte';
 	import EntainANZ from '#lib/components/showcase/data-science/EntainANZ.svelte';
@@ -7,6 +9,24 @@
 	import OlympicFCApp from '#lib/components/showcase/data-science/OlympicFCApp.svelte';
 	import VietnamNTApp from '#lib/components/showcase/data-science/VietnamNTApp.svelte';
 </script>
+
+<svelte:head>
+	<link rel="icon" href={favicon} />
+	<title>Data Science | Daryl Dao | Portfolio</title>
+	<meta
+		name="description"
+		content="Exploring data and harness insights from numbers have driven Daryl's career as a data scientist while also branching out to be a data engineer and data analyst."
+	/>
+	<link rel="canonical" href="https://daryldao.com/showcase/data-science" />
+
+	<meta property="og:type" content="website" />
+	<meta property="og:title" content="Data Science | Daryl Dao | Portfolio" />
+	<meta
+		property="og:description"
+		content="Exploring data and harness insights from numbers have driven Daryl's career as a data scientist while also branching out to be a data engineer and data analyst."
+	/>
+	<meta property="og:url" content="https://daryldao.com/showcase/data-science" />
+</svelte:head>
 
 <div class="layout-organiser-thingy">
 	<ShowcaseHeader icon={'bar_chart'} title={'Data Science'} colour={'#ea7600'} />

@@ -1,4 +1,6 @@
 <script lang="ts">
+	import favicon from '#lib/assets/favicon.jpg';
+
 	// List of attributes
 	import attributes from '#lib/data/attributes.json';
 
@@ -13,6 +15,24 @@
 	import Timeline from '#lib/components/work/Timeline.svelte';
 	import Polygon from '#lib/components/work/Polygon.svelte';
 </script>
+
+<svelte:head>
+	<link rel="icon" href={favicon} />
+	<title>Experience | Daryl Dao | Portfolio</title>
+	<meta
+		name="description"
+		content="Take a glimpse into Daryl's experience as a football analyst, data scientist, and software developer."
+	/>
+	<link rel="canonical" href="https://daryldao.com/work" />
+
+	<meta property="og:type" content="website" />
+	<meta property="og:title" content="Experience | Daryl Dao | Portfolio" />
+	<meta
+		property="og:description"
+		content="Take a glimpse into Daryl's experience as a football analyst, data scientist, and software developer."
+	/>
+	<meta property="og:url" content="https://daryldao.com/work" />
+</svelte:head>
 
 <div class="need-a-place-to-place-tiles">
 	<div class="not-here-to-doomscroll">

@@ -1,4 +1,6 @@
 <script lang="ts">
+	import favicon from '#lib/assets/favicon.jpg';
+
 	// All blog articles
 	import articlesJson from '#lib/data/blog_articles.json';
 
@@ -9,6 +11,24 @@
 	import ShowcaseHeader from '#lib/components/showcase/ShowcaseHeader.svelte';
 	import Expander from '#lib/components/Expander.svelte';
 </script>
+
+<svelte:head>
+	<link rel="icon" href={favicon} />
+	<title>Blogging | Daryl Dao | Portfolio</title>
+	<meta
+		name="description"
+		content="Read all of Daryl's published articles on all things football-related, from analysing matches, teams, players, to football-related technology!"
+	/>
+	<link rel="canonical" href="https://daryldao.com/showcase/blogging" />
+
+	<meta property="og:type" content="website" />
+	<meta property="og:title" content="Blogging | Daryl Dao | Portfolio" />
+	<meta
+		property="og:description"
+		content="Read all of Daryl's published articles on all things football-related, from analysing matches, teams, players, to football-related technology!"
+	/>
+	<meta property="og:url" content="https://daryldao.com/showcase/blogging" />
+</svelte:head>
 
 <div class="layout-organiser-thingy">
 	<ShowcaseHeader icon={'edit'} title={'Blogging'} colour={'#bb9af7'} />

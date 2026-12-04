@@ -1,8 +1,28 @@
 <script lang="ts">
+	import favicon from '#lib/assets/favicon.jpg';
+
 	// Custom component
 	import ShowcaseHeader from '#lib/components/showcase/ShowcaseHeader.svelte';
 	import Expander from '#lib/components/Expander.svelte';
 </script>
+
+<svelte:head>
+	<link rel="icon" href={favicon} />
+	<title>Software Development | Daryl Dao | Portfolio</title>
+	<meta
+		name="description"
+		content="Find out about whom and how Daryl developed softwares and websites for!"
+	/>
+	<link rel="canonical" href="https://daryldao.com/showcase/software-dev" />
+
+	<meta property="og:type" content="website" />
+	<meta property="og:title" content="Software Development | Daryl Dao | Portfolio" />
+	<meta
+		property="og:description"
+		content="Find out about whom and how Daryl developed softwares and websites for!"
+	/>
+	<meta property="og:url" content="https://daryldao.com/showcase/software-dev" />
+</svelte:head>
 
 <div class="layout-organiser-thingy">
 	<ShowcaseHeader icon={'computer'} title={'Softwares & Websites'} colour={'#13dbb7'} />
@@ -74,5 +94,12 @@
 
 	.still-the-content-protecting-thingy p {
 		color: #fff;
+	}
+
+	.many-things-i-worked-on {
+		width: 100%;
+		display: flex;
+		flex-direction: column;
+		gap: 0.5rem;
 	}
 </style>
