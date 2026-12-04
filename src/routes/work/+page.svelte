@@ -12,6 +12,7 @@
 
 	// Custom component
 	import Divider from '#lib/components/Divider.svelte';
+	import StylisedList from '#lib/components/work/StylisedList.svelte';
 	import Timeline from '#lib/components/work/Timeline.svelte';
 	import Polygon from '#lib/components/work/Polygon.svelte';
 </script>
@@ -36,7 +37,7 @@
 
 <div class="need-a-place-to-place-tiles">
 	<div class="not-here-to-doomscroll">
-		<Timeline />
+		<StylisedList />
 		<div class="supposed-to-have-many-buttons">
 			<div class="view-a-piece-of-paper">
 				<a
