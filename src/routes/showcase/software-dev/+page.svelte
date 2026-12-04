@@ -45,7 +45,7 @@
 			headerColour={'#fff'}
 			subheaderColour={'#c0c0c0'}
 		>
-			<div class="kashy-contents many-things-i-worked-on">
+			<section class="kashy-contents many-things-i-worked-on">
 				<p>
 					I led my Capstone team and took on the project to rebrand Kashy Australia's
 					customer-facing website and bring a modern touch to their website that was hosted on a
@@ -69,7 +69,7 @@
 					spreadsheets. An internal application was also developed using Python for heavier and more
 					complex operations like extracting data from PDF files or generating IDs from user inputs.
 				</p>
-			</div>
+			</section>
 		</Expander>
 		<Expander
 			header={'BSD Robotics'}
@@ -78,7 +78,7 @@
 			headerColour={'#fff'}
 			subheaderColour={'#c0c0c0'}
 		>
-			<div class="bsd-contents many-things-i-worked-on">
+			<section class="bsd-contents many-things-i-worked-on">
 				<h2 class="background-header">Background</h2>
 				<p>
 					In early 2024, I joined BSD Robotics to work on an internal project which focused on
@@ -121,7 +121,7 @@
 					conclusion, the founder also reported to me that the database and the web portal had
 					received upgrades and became an integral part of the company's workflow.
 				</p>
-			</div>
+			</section>
 		</Expander>
 	</div>
 </div>

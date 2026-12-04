@@ -36,7 +36,7 @@
 </svelte:head>
 
 <div class="need-a-place-to-place-tiles">
-	<div class="not-here-to-doomscroll">
+	<section class="not-here-to-doomscroll">
 		<StylisedList />
 		<div class="supposed-to-have-many-buttons">
 			<div class="view-a-piece-of-paper">
@@ -54,8 +54,8 @@
 				</a>
 			</div>
 		</div>
-	</div>
-	<div class="many-fancy-shapes">
+	</section>
+	<section class="many-fancy-shapes">
 		<Polygon {selectedCategory} onCategorySelect={(category) => (selectedCategory = category)} />
 		<Divider thickness={'1px'} />
 		<div class="im-not-playing-gta-i-swear">
@@ -89,7 +89,7 @@
 				{/each}
 			</ul>
 		</div>
-	</div>
+	</section>
 </div>
 
 <style>

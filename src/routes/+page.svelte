@@ -6,15 +6,15 @@
 </script>
 
 <div class="the-living-room-i-guess">
-	<div class="when-you-open-the-door">
+	<section class="when-you-open-the-door">
 		<Hero />
-	</div>
-	<div class="heres-where-i-hang-my-medals">
+	</section>
+	<section class="heres-where-i-hang-my-medals">
 		<ShowcaseGrid />
-	</div>
-	<div class="i-write-things-on-the-wall">
+	</section>
+	<section class="i-write-things-on-the-wall">
 		<Blog />
-	</div>
+	</section>
 </div>
 
 <style>
