@@ -13,7 +13,6 @@
 	// Custom component
 	import Divider from '#lib/components/Divider.svelte';
 	import StylisedList from '#lib/components/work/StylisedList.svelte';
-	import Timeline from '#lib/components/work/Timeline.svelte';
 	import Polygon from '#lib/components/work/Polygon.svelte';
 </script>
 
