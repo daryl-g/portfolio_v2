@@ -6,7 +6,8 @@
 		icon: string;
 	}[] = [
 		{ label: 'Video analysis', id: 'video-analysis', icon: 'video_library' },
-		{ label: 'Data analysis', id: 'data-analysis', icon: 'bar_chart' },
+		{ label: 'Data analysis', id: 'data-analysis', icon: 'analytics' },
+		{ label: 'Data visualisations', id: 'data-visualisation', icon: 'full_stacked_bar_chart' },
 		{ label: 'Team & Player analysis', id: 'team-player-analysis', icon: 'groups' }
 	];
 	let activeTab: string = $state(tabs[0].label);
@@ -74,7 +75,7 @@
 			>
 				<ProjectsList />
 			</div>
-		{:else}
+		{:else if activeTab === 'Team & Player analysis'}
 			<div
 				class="team-player-analysis-fancy-moving fancy-moving"
 				in:fly={{ x: 100 }}
