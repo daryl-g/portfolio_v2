@@ -10,7 +10,7 @@ export default defineConfig({
 			adapter: adapter({
 				pages: 'build',
 				assets: 'build',
-				fallback: 'error.html',
+				fallback: '404.html',
 				strict: true
 			}),
 			paths: {
