@@ -102,19 +102,12 @@
 	}
 
 	/* Hover indication */
-	.containing-thingies:hover,
-	.containing-thingies:focus-within {
-		width: 90%;
-		height: 90%;
-		margin-inline: auto;
-	}
-
 	.curtain-but-not-a-curtain {
 		background-color: #0a002bcc;
 	}
 
 	.curtain-but-not-a-curtain:hover {
-		border: 2px solid transparent;
+		border: 4px solid transparent;
 	}
 
 	/* Background gradient for individual overlays */

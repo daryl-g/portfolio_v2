@@ -40,8 +40,7 @@
 		flex-direction: row;
 		width: 50%;
 		justify-content: center;
-		margin-left: auto;
-		margin-right: auto;
+		margin: 0.2rem auto 0 auto;
 	}
 
 	.an-actual-map ul {

@@ -80,7 +80,6 @@
 		display: flex;
 		flex-direction: column;
 		width: 90dvw;
-		height: 95dvh;
 		min-height: 0;
 		margin-inline: auto;
 	}

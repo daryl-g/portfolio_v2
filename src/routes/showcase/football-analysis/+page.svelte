@@ -21,6 +21,7 @@
 	import ShowcaseHeader from '#lib/components/showcase/ShowcaseHeader.svelte';
 	import ProjectsList from '#lib/components/showcase/ProjectsList.svelte';
 	import VideoPlayer from '#lib/components/showcase/VideoPlayer.svelte';
+	import VizzesList from '#lib/components/showcase/VizzesList.svelte';
 	import PDFReader from '#lib/components/showcase/PDFReader.svelte';
 </script>
 
@@ -74,6 +75,14 @@
 				out:fly={{ x: -100 }}
 			>
 				<ProjectsList />
+			</div>
+		{:else if activeTab === 'Data visualisations'}
+			<div
+				class="data-visualisations-fancy-moving fancy-moving"
+				in:fly={{ x: 100 }}
+				out:fly={{ x: -100 }}
+			>
+				<VizzesList />
 			</div>
 		{:else if activeTab === 'Team & Player analysis'}
 			<div

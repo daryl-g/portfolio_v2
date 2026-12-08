@@ -1,0 +1,44 @@
+[
+	{
+		"desc": "",
+		"imgs": [
+			{
+				"src": "https://dgouilard5.wordpress.com/wp-content/uploads/2024/12/philippines-shotmap.png",
+				"alt": "Shot map for the Philippines in their match against Myanmar at the 2024 ASEAN Cup group stage"
+			},
+			{
+				"src": "https://dgouilard5.wordpress.com/wp-content/uploads/2024/12/image_2024-12-25_084625528.png",
+				"alt": "Shot map for the Shandong Taishan vs Central Coast Mariners match in the 2024/25 AFC Champions League Elite league phase"
+			},
+			{
+				"src": "https://dgouilard5.wordpress.com/wp-content/uploads/2024/12/image_2024-12-25_084357368.png",
+				"alt": "Shot map for the 2012 Champions League final using StatsBomb data"
+			},
+			{
+				"src": "https://dgouilard5.wordpress.com/wp-content/uploads/2026/12/brisbane-roar-shotmap.webp",
+				"alt": "Shot map for Brisbane Roar's 2023 Australia Cup campaign"
+			},
+			{
+				"src": "https://dgouilard5.wordpress.com/wp-content/uploads/2026/12/vietnam-russia-shotmap.webp",
+				"alt": "Shot map for the friendly match between Vietnam and Russia in 2023"
+			}
+		],
+		"tag": "shot-map",
+		"title": "Shot maps"
+	},
+	{
+		"desc": "",
+		"imgs": [
+			{
+				"src": "https://dgouilard5.wordpress.com/wp-content/uploads/2026/12/isac-lidberg-shot-dashboard.png",
+				"alt": "Shot profile for SV Darmstadt 98's Isac Lidberg from the 2025/26 2. Bundesliga season"
+			},
+			{
+				"src": "https://dgouilard5.wordpress.com/wp-content/uploads/2026/12/francis-onyeka-bochum-shotprofile.webp",
+				"alt": "Shot profile for VfL Bochum 1848's Francis Onyeka from the 2025/26 2. Bundesliga season"
+			}
+		],
+		"tag": "shot-profile",
+		"title": "Shot profiles"
+	}
+]

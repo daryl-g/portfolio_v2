@@ -19,7 +19,7 @@
 	</div>
 	<a
 		class="pigeon-feet"
-		href="mailto:Daryl Dao<daohoang.thai@gmail.com>?subject=Let's connect!"
+		href="mailto:Daryl Dao<darylmoreno7@gmail.com>?subject=Let's connect!"
 		target="_blank"
 		rel="noopener noreferrer"
 		referrerpolicy="no-referrer-when-downgrade"
