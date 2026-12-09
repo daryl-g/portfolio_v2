@@ -8,7 +8,7 @@
 		{ label: 'Showcase', href: '/showcase' },
 		{ label: 'Contact', href: '/contact' },
 		{ label: 'Archive', href: '/archive' }
-	]);
+	] as const);
 
 	// Check which page is active
 	function isActive(href: string): boolean {

@@ -87,7 +87,7 @@
 	.intro-text {
 		margin-top: 1.5rem;
 		color: #fff;
-		font-family: 'Open Sans', 'Roboto', system-ui, sans-serif;
+		font-family: 'Open Sans', 'Inter', system-ui, sans-serif;
 		font-weight: 500;
 		font-size: 1.2rem;
 		text-align: center;

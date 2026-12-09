@@ -6,7 +6,6 @@
 	import SaintsVN from '#lib/components/showcase/graphic-design/SaintsVN.svelte';
 	import HandbookV1 from '#lib/components/showcase/graphic-design/HandbookV1.svelte';
 	import HandbookV2 from '#lib/components/showcase/graphic-design/HandbookV2.svelte';
-	import Expander from '#lib/components/Expander.svelte';
 </script>
 
 <svelte:head>
@@ -29,6 +28,10 @@
 
 <div class="layout-organiser-thingy">
 	<ShowcaseHeader icon={'image'} title={'Graphic Design'} colour={'#05e0fc'} />
+	<p class="intro-text">
+		I am a self-taught graphic designer driven by creativity and curiosity to create eye-catching
+		graphics and visualisations for my own projects.
+	</p>
 	<div class="still-the-content-protecting-thingy">
 		<SaintsVN />
 		<HandbookV2 />
@@ -43,6 +46,15 @@
 		width: 90dvw;
 		margin-inline: auto;
 		overflow-y: scroll;
+	}
+
+	.intro-text {
+		margin-top: 1.5rem;
+		color: #fff;
+		font-family: 'Open Sans', 'Inter', system-ui, sans-serif;
+		font-weight: 500;
+		font-size: 1.2rem;
+		text-align: center;
 	}
 
 	.still-the-content-protecting-thingy {

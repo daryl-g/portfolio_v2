@@ -21,9 +21,9 @@
 		width: 95%;
 		margin-inline: auto;
 		display: grid;
-		grid-template-columns: repeat(2, auto);
+		grid-template-columns: repeat(2, 1fr);
 		grid-template-rows: auto;
-		margin: 1rem 0;
+		margin: 1rem 0 1rem 2rem;
 	}
 
 	.frames-are-expensive {
@@ -59,13 +59,14 @@
 
 	.things-inside-the-frames img {
 		width: auto;
-		max-height: 45rem;
+		max-height: 35rem;
 		object-fit: contain;
 	}
 
 	@media (max-width: 768px) {
 		.an-actual-museum {
 			grid-template-columns: auto;
+			margin-left: 0;
 		}
 	}
 </style>

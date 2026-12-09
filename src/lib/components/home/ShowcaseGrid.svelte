@@ -25,7 +25,7 @@
 		</div>
 	{/each}
 	<div class="graphic-design-containing-thingy containing-thingies">
-		<a href={resolve('showcase/graphic-design')}>
+		<a href={resolve('/showcase/graphic-design')}>
 			<div class="graphic-design-curtain-but-not-a-curtain curtain-but-not-a-curtain">
 				<span class="material-symbols-outlined" style="color:{images[3].colour}"
 					>{images[3].icon}</span

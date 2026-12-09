@@ -1,9 +1,6 @@
 <script lang="ts">
 	import cards from '#lib/data/handbook_v1.json';
 
-	// List of cards
-	type CardImage = { src: string; alt: string };
-
 	// Custom component
 	import Expander from '#lib/components/Expander.svelte';
 </script>
