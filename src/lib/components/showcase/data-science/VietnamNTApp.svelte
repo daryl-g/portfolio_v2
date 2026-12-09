@@ -51,13 +51,45 @@
 		</section>
 		<Divider {...mutedDivider} thickness={'2px'} />
 		<section class="site-within-a-site">
-			<iframe
+			<!-- <iframe
 				src="https://vietnam-nt-data-app.streamlit.app/?embed=true&embed_options=dark_theme&embed_options=show_padding&embed_options=hide_loading_screen"
 				title="A-League Women Recruitment Dashboard"
 				style="height: 100%; width: 100%;"
 				allow="clipboard-read;clipboard-write;"
 				loading="lazy"
-			></iframe>
+			></iframe> -->
+			<img
+				src="https://dgouilard5.wordpress.com/wp-content/uploads/2024/12/image_2024-12-24_003235892.png"
+				alt="The home page of the Vietnam national team dashboard, hosted on Streamlit"
+			/>
+			<img
+				src="https://dgouilard5.wordpress.com/wp-content/uploads/2024/12/image_2024-12-24_003343813.png"
+				alt="The player aggregated data screen with available options for competitions, positions, visualisations on display, and touch map options to display"
+			/>
+			<img
+				src="https://dgouilard5.wordpress.com/wp-content/uploads/2024/12/image_2024-12-24_003416779.png"
+				alt="Nguyễn Quang Hải's cross map from the third round of the 2022 World Cup Asian Qualifiers generated from the player performance tab"
+			/>
+			<img
+				src="https://dgouilard5.wordpress.com/wp-content/uploads/2024/12/image_2024-12-24_003515563.png"
+				alt="Nguyễn Công Phượng's shots map from the third round of the 2022 World Cup Asian Qualifiers generated from the player performance tab"
+			/>
+			<img
+				src="https://dgouilard5.wordpress.com/wp-content/uploads/2024/12/image_2024-12-24_003608371.png"
+				alt="The player performance screen for player data from different competitions of the dashboard"
+			/>
+			<img
+				src="https://dgouilard5.wordpress.com/wp-content/uploads/2024/12/image_2024-12-24_003714695.png"
+				alt="The match analysis screen with available options and buttons of the dashboard"
+			/>
+			<img
+				src="https://dgouilard5.wordpress.com/wp-content/uploads/2024/12/image_2024-12-24_003750204.png"
+				alt="A passing network of Vietnam against China created using the data dashboard"
+			/>
+			<img
+				src="https://dgouilard5.wordpress.com/wp-content/uploads/2024/12/image_2024-12-24_003816598.png"
+				alt="A passing network of Japan against Vietnam created using the data dashboard"
+			/>
 		</section>
 		<section class="research">
 			<Divider {...mutedDivider} thickness={'2px'} />
@@ -164,6 +196,21 @@
 
 	.vietnam-app-contents a {
 		text-decoration: underline;
+	}
+
+	.site-within-a-site {
+		width: 100%;
+		display: flex;
+		flex-direction: row;
+		gap: 0.5rem;
+		overflow-y: scroll;
+	}
+
+	.site-within-a-site img {
+		width: auto;
+		height: auto;
+		object-fit: contain;
+		border-radius: 20px;
 	}
 
 	.project-thingies,

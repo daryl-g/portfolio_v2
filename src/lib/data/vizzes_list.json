@@ -1,0 +1,190 @@
+[
+	{
+		"desc": "A scatter plot with the x and y axes aligned with the width of the football pitch and the dots represents each shot taken by each team along with other shot-related information such as expected goals (xG), shot outcomes, etc. It is used to identify locations where teams make shots and dangerous areas where a team might be exploiting.",
+		"imgs": [
+			{
+				"src": "https://dgouilard5.wordpress.com/wp-content/uploads/2024/12/philippines-shotmap.png",
+				"alt": "Shot map for the Philippines in their match against Myanmar at the 2024 ASEAN Cup group stage"
+			},
+			{
+				"src": "https://dgouilard5.wordpress.com/wp-content/uploads/2024/12/image_2024-12-25_084625528.png",
+				"alt": "Shot map for the Shandong Taishan vs Central Coast Mariners match in the 2024/25 AFC Champions League Elite league phase"
+			},
+			{
+				"src": "https://dgouilard5.wordpress.com/wp-content/uploads/2024/12/image_2024-12-25_084357368.png",
+				"alt": "Shot map for the 2012 Champions League final using StatsBomb data"
+			},
+			{
+				"src": "https://dgouilard5.wordpress.com/wp-content/uploads/2026/12/brisbane-roar-shotmap.webp",
+				"alt": "Shot map for Brisbane Roar's 2023 Australia Cup campaign"
+			},
+			{
+				"src": "https://dgouilard5.wordpress.com/wp-content/uploads/2026/12/vietnam-russia-shotmap.webp",
+				"alt": "Shot map for the friendly match between Vietnam and Russia in 2023"
+			}
+		],
+		"tag": "shot-map",
+		"title": "Shot maps"
+	},
+	{
+		"desc": "An infographic-style visualisation displaying information about shots taken by a team or player and consists of three visualisations: a shot map, a shot goalmouth showing where shots were aimed on the goalmouth, and shot outcomes distribution. It is used to analyse a player's shooting trends, including preferred/most effective shooting areas on the pitch and where a player prefers to aim their shots at on the goalmouth.",
+		"imgs": [
+			{
+				"src": "https://dgouilard5.wordpress.com/wp-content/uploads/2026/12/isac-lidberg-shot-dashboard.png",
+				"alt": "Shot profile for SV Darmstadt 98's Isac Lidberg from the 2025/26 2. Bundesliga season"
+			},
+			{
+				"src": "https://dgouilard5.wordpress.com/wp-content/uploads/2026/12/francis-onyeka-bochum-shotprofile.webp",
+				"alt": "Shot profile for VfL Bochum 1848's Francis Onyeka from the 2025/26 2. Bundesliga season"
+			}
+		],
+		"tag": "shot-profile",
+		"title": "Shot profiles"
+	},
+	{
+		"desc": "A line chart with steps to highlight an increase in a team's cumulated expected goals and indicate a team has created a goal-scoring chance. It is used to show each team's dominant periods throughout the match and whether teams should have won the match based on the chances they created.",
+		"imgs": [
+			{
+				"src": "https://dgouilard5.wordpress.com/wp-content/uploads/2024/12/image_2024-12-25_084214762.png",
+				"alt": "xG timeline for the Shandong Taishan vs Central Coast Mariners match in the 2024/25 AFC Champions League Elite league phase"
+			},
+			{
+				"src": "https://dgouilard5.wordpress.com/wp-content/uploads/2024/12/image_2024-12-25_084045755.png",
+				"alt": "xG timeline for the 2015 Champions League final between Bayern Munich and Chelsea using Statsbomb data"
+			},
+			{
+				"src": "https://dgouilard5.wordpress.com/wp-content/uploads/2026/12/australia-bahrain-xg-timeline.webp",
+				"alt": "xG timeline for the Australia vs Bahrain match in the third round of the 2026 World Cup Asian Qualifiers"
+			},
+			{
+				"src": "https://dgouilard5.wordpress.com/wp-content/uploads/2026/12/koln-leipzig-xg-timeline.webp",
+				"alt": "xG timeline for the FC Koln vs RB Leipzig in the 2021/22 Bundesliga season"
+			}
+		],
+		"tag": "xg-match-story",
+		"title": "xG Timeline"
+	},
+	{
+		"desc": "A scatter plot showing the average positions of a team's starting lineup with lines connecting the players based on how many passes they made between each other. It is used to highlight passing tendencies of a team and identify repeatable patterns that take place in a match.",
+		"imgs": [
+			{
+				"src": "https://dgouilard5.wordpress.com/wp-content/uploads/2026/12/fc-tokyo-passing-network.webp",
+				"alt": "Passing network for FC Tokyo in their match against Vissel Kobe in the 2024/25 J1 League season"
+			},
+			{
+				"src": "https://dgouilard5.wordpress.com/wp-content/uploads/2024/12/image_2024-12-25_084929728.png",
+				"alt": "Passing network for Japan in their match against Costa Rica at the 2022 World Cup group stage with data from Opta"
+			},
+			{
+				"src": "https://dgouilard5.wordpress.com/wp-content/uploads/2026/12/australia-passing-network.webp",
+				"alt": "Passing network for Australia in their match against Indonesia in the third round of the 2026 World Cup Asian Qualifiers"
+			}
+		],
+		"tag": "passing-network",
+		"title": "Passing network"
+	},
+	{
+		"desc": "A radar chart shows a selection of a player/team's metrics in comparison to other teams/players or a selected player of the same position. A pizza chart serves the similar function, but all stats are ranked in percentiles instead of raw metrics.",
+		"imgs": [
+			{
+				"src": "https://dgouilard5.wordpress.com/wp-content/uploads/2024/12/idzes-vs-circati-viz.png",
+				"alt": "A percentile comparison bar charts for Venezia's Jay Idzes and Parma's Alessandro Circati using their 2023/24 Serie B data from FBRef/Opta"
+			},
+			{
+				"src": "https://dgouilard5.wordpress.com/wp-content/uploads/2026/12/maarten-paes-pizza.webp",
+				"alt": "A percentile bar chart for FC Dallas's goalkeeper Maarten Paes using FBRef/Opta data from the 2024 MLS season"
+			},
+			{
+				"src": "https://dgouilard5.wordpress.com/wp-content/uploads/2024/12/patrik-le-giang-viz.png",
+				"alt": "A percentile bar chart for Ho Chi Minh City FC's goalkeeper Patrik Le Giang for the first half of the 2023/24 V.League 1 season using data from Wyscout"
+			},
+			{
+				"src": "https://dgouilard5.wordpress.com/wp-content/uploads/2026/12/perraud-bertrand-radars.webp",
+				"alt": "A comparison radar charts for Stade Brestois's Romain Perraud and Southampton's Ryan Bertrand using their 2020/21 data from FBRef/Statsbomb"
+			},
+			{
+				"src": "https://dgouilard5.wordpress.com/wp-content/uploads/2026/12/villarreal-manu-radars.webp",
+				"alt": "A comparison radar charts for Villarreal and Manchester United using their 2020/21 UEFA Europa League data from InStat"
+			},
+			{
+				"src": "https://dgouilard5.wordpress.com/wp-content/uploads/2026/12/ben-white-radar.webp",
+				"alt": "A radar chart for Brighton & Hove Albion's Ben White using his 2020/21 Premier League data from FBRef/Statsbomb"
+			}
+		],
+		"tag": "radars-pizzas",
+		"title": "Radars/pizza charts"
+	},
+	{
+		"desc": "The normal version of a pizza chart, also used to shows a player/team's metrics in percentiles in comparison to other teams/players or a selected player of the same position.",
+		"imgs": [
+			{
+				"src": "https://dgouilard5.wordpress.com/wp-content/uploads/2026/12/daizen-maeda-percentiles.webp",
+				"alt": "A percentile bar chart for Yokohama F-Marinos's Daizen Maeda using 2021 J1 League data from InStat"
+			},
+			{
+				"src": "https://dgouilard5.wordpress.com/wp-content/uploads/2026/12/andres-iniesta-percentiles.webp",
+				"alt": "A percentile bar chart for Vissel Kobe's Andres Iniesta using 2021 J1 League data from InStat"
+			}
+		],
+		"tag": "percentile-bar-charts",
+		"title": "Percentile bar charts"
+	},
+	{
+		"desc": "A scatter plot shows a player's various on-ball actions and ball touches with an optional grouping by areas to better summarise information and analyse player tendencies and performance.",
+		"imgs": [
+			{
+				"src": "https://dgouilard5.wordpress.com/wp-content/uploads/2024/12/yacine-adli-passes.png",
+				"alt": "A long passes map for Fiorentina's Yacine Adli after the first 4 months of the 2024-25 Serie A season using Opta's data"
+			},
+			{
+				"src": "https://dgouilard5.wordpress.com/wp-content/uploads/2024/12/image_2024-12-25_085709562.png",
+				"alt": "A dribbling map for Southampton's Tyler Dibling after 3 months of the 2024-25 season using Opta's data"
+			},
+			{
+				"src": "https://dgouilard5.wordpress.com/wp-content/uploads/2024/12/image_2024-12-25_085750851.png",
+				"alt": "A defensive action map for Morocco at the 2022 World Cup group stage using Opta's data highlighting wide defending tendencies"
+			},
+			{
+				"src": "https://dgouilard5.wordpress.com/wp-content/uploads/2024/12/image_2024-12-25_085653947.png",
+				"alt": "Pass map for Korea Republic's Hwang In-beom against Uruguay at the 2022 World Cup group stage using Opta's data"
+			},
+			{
+				"src": "https://dgouilard5.wordpress.com/wp-content/uploads/2024/12/image_2024-12-25_085608331.png",
+				"alt": "Touch map for Japan's Wataru Endō against Costa Rica at the 2022 World Cup group stage using Opta's data"
+			},
+			{
+				"src": "https://dgouilard5.wordpress.com/wp-content/uploads/2026/12/carlo-armiento-crosses.webp",
+				"alt": "A cross map by Brisbane Roar's Carlo Armiento from the 2023 Australia Cup with cross endpoints being grouped into areas and displayed as percentages"
+			},
+			{
+				"src": "https://dgouilard5.wordpress.com/wp-content/uploads/2026/12/katrina-gorry-touches.webp",
+				"alt": "Touch map for Australia women's Katrina Gorry against Canada at the 2023 FIFA Women's World Cup using Opta's data with touches being grouped into areas and displayed as percentages"
+			}
+		],
+		"tag": "player-actions",
+		"title": "Player action visualisations"
+	},
+	{
+		"desc": "A combination of stats visualisations displayed on an infographic-style visualisation, including visualisations such as radar, scatter plot, bar chart, shot map, etc.",
+		"imgs": [
+			{
+				"src": "https://dgouilard5.wordpress.com/wp-content/uploads/2024/12/image_2024-12-25_160919072.png",
+				"alt": "An example player dashboard for one of the players in the shortlist"
+			},
+			{
+				"src": "https://dgouilard5.wordpress.com/wp-content/uploads/2026/12/sharn-freier-dashboard.webp",
+				"alt": "A player stats dashboard for Brisbane Roar Women's Sharn Freier from the 2023-24 A-League Women season"
+			},
+			{
+				"src": "https://dgouilard5.wordpress.com/wp-content/uploads/2026/12/nathan-grimaldi-dashboard.webp",
+				"alt": "A player stats dashboard for Sutherland Sharks's Nathan Grimaldi from the 2023 NPL Victoria season"
+			},
+			{
+				"src": "https://dgouilard5.wordpress.com/wp-content/uploads/2026/12/villarreal-manu-dashboard.webp",
+				"alt": "A stats dashboard comparing Villarreal and Manchester United's performance during the 2021-22 UEFA Europa League season"
+			}
+		],
+		"tag": "stats-dashboards",
+		"title": "Player stats dashboards"
+	}
+]

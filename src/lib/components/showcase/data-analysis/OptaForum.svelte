@@ -28,7 +28,7 @@
 			/>
 			<div class="presentation">
 				<iframe
-					width="560"
+					width="100%"
 					height="315"
 					src="https://drive.google.com/file/d/1L6nxf7FK86vjc1pDMozRnkO-GJJZdA3b/preview"
 					title="My 2023 Opta Forum presentation"
@@ -175,3 +175,10 @@
 		</div>
 	</div>
 </Expander>
+
+<style>
+	.opta-forum-effects img:hover,
+	.opta-forum-effects img:focus-within {
+		border: 3px solid #ff4499;
+	}
+</style>

@@ -146,7 +146,6 @@
 	bgColour={'#b81a28'}
 	headerColour={'#fff'}
 	subheaderColour={'#c0c0c0'}
-	nativeScroll={true}
 >
 	<div class="very-toxic-social-media">
 		<a

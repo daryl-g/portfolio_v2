@@ -117,7 +117,9 @@
 	}
 
 	.process-artifacts img {
-		height: 100%;
+		width: auto;
+		height: auto;
+		object-fit: contain;
 	}
 
 	@media (min-width: 768px) {

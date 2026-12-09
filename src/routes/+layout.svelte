@@ -30,6 +30,18 @@
 		content="Hi! I'm Daryl, a versatile and dynamic football analyst, data scientist, and software developer."
 	/>
 	<meta property="og:url" content="https://daryldao.com" />
+
+	<meta
+		property="og:image"
+		content="https://dgouilard5.wordpress.com/wp-content/uploads/2026/12/social-preview.png"
+	/>
+	<meta property="og:image:width" content="1920" />
+	<meta property="og:image:height" content="1080" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<meta
+		name="twitter:image"
+		content="https://dgouilard5.wordpress.com/wp-content/uploads/2026/12/social-preview.png"
+	/>
 </svelte:head>
 
 <main class="hey-its-me">
@@ -179,7 +191,7 @@
 		}
 
 		:global(.project-thingies img) {
-			height: fit-content;
+			height: auto;
 		}
 
 		:global(.project-artifacts) {

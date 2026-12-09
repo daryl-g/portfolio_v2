@@ -34,7 +34,7 @@
 <div class="many-square-thingies">
 	{#each images.slice(0, 3) as work}
 		<div class="{work.tag}-containing-thingy containing-thingies">
-			<a href={resolve(`/showcase/${work.tag}`)}>
+			<a href={resolve('/showcase/[tag]', { tag: work.tag })}>
 				<div class="{work.tag}-curtain-but-not-a-curtain curtain-but-not-a-curtain">
 					<span class="material-symbols-outlined" style="color:{work.colour}">{work.icon}</span>
 					<p style="color:{work.colour}">{work.title}</p>
@@ -44,7 +44,7 @@
 		</div>
 	{/each}
 	<div class="graphic-design-containing-thingy containing-thingies">
-		<a href={resolve('showcase/graphic-design')}>
+		<a href={resolve('/showcase/graphic-design')}>
 			<div class="graphic-design-curtain-but-not-a-curtain curtain-but-not-a-curtain">
 				<span class="material-symbols-outlined" style="color:{images[3].colour}">
 					{images[3].icon}
@@ -59,7 +59,7 @@
 		</a>
 	</div>
 	<div class="blogging-containing-thingy containing-thingies">
-		<a href={resolve('showcase/blogging')}>
+		<a href={resolve('/showcase/blogging')}>
 			<div class="blogging-curtain-but-not-a-curtain curtain-but-not-a-curtain">
 				<span class="material-symbols-outlined" style="color:#bb9af7">edit</span>
 				<p style="color:#bb9af7">Blogging</p>
@@ -133,19 +133,12 @@
 	}
 
 	/* Hover indication */
-	.containing-thingies:hover,
-	.containing-thingies:focus-within {
-		width: 90%;
-		height: 90%;
-		margin-inline: auto;
-	}
-
 	.curtain-but-not-a-curtain {
 		background-color: #0a002bcc;
 	}
 
 	.curtain-but-not-a-curtain:hover {
-		border: 2px solid transparent;
+		border: 4px solid transparent;
 	}
 
 	/* Background gradient for individual overlays */

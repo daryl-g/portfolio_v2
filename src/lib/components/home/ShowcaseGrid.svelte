@@ -25,7 +25,7 @@
 		</div>
 	{/each}
 	<div class="graphic-design-containing-thingy containing-thingies">
-		<a href={resolve('showcase/graphic-design')}>
+		<a href={resolve('/showcase/graphic-design')}>
 			<div class="graphic-design-curtain-but-not-a-curtain curtain-but-not-a-curtain">
 				<span class="material-symbols-outlined" style="color:{images[3].colour}"
 					>{images[3].icon}</span
@@ -102,19 +102,12 @@
 	}
 
 	/* Hover indication */
-	.containing-thingies:hover,
-	.containing-thingies:focus-within {
-		width: 90%;
-		height: 90%;
-		margin-inline: auto;
-	}
-
 	.curtain-but-not-a-curtain {
 		background-color: #0a002bcc;
 	}
 
 	.curtain-but-not-a-curtain:hover {
-		border: 2px solid transparent;
+		border: 4px solid transparent;
 	}
 
 	/* Background gradient for individual overlays */

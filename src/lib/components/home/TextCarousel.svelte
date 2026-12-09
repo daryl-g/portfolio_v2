@@ -20,12 +20,12 @@
 
 	.spinning-thingies p {
 		margin: 0;
+		color: #bb9af7;
 		line-height: 1.2em;
-		animation: greeting-carousel 9s infinite;
 		font-family: 'Tilt Neon', sans-serif;
 		font-size: 3em;
-		color: #bb9af7;
 		font-weight: 500;
+		animation: greeting-carousel 9s infinite;
 	}
 
 	/* Carousel animation */

@@ -6,7 +6,8 @@
 		icon: string;
 	}[] = [
 		{ label: 'Video analysis', id: 'video-analysis', icon: 'video_library' },
-		{ label: 'Data analysis', id: 'data-analysis', icon: 'bar_chart' },
+		{ label: 'Data analysis', id: 'data-analysis', icon: 'analytics' },
+		{ label: 'Data visualisations', id: 'data-visualisation', icon: 'full_stacked_bar_chart' },
 		{ label: 'Team & Player analysis', id: 'team-player-analysis', icon: 'groups' }
 	];
 	let activeTab: string = $state(tabs[0].label);
@@ -20,6 +21,7 @@
 	import ShowcaseHeader from '#lib/components/showcase/ShowcaseHeader.svelte';
 	import ProjectsList from '#lib/components/showcase/ProjectsList.svelte';
 	import VideoPlayer from '#lib/components/showcase/VideoPlayer.svelte';
+	import VizzesList from '#lib/components/showcase/VizzesList.svelte';
 	import PDFReader from '#lib/components/showcase/PDFReader.svelte';
 </script>
 
@@ -74,7 +76,15 @@
 			>
 				<ProjectsList />
 			</div>
-		{:else}
+		{:else if activeTab === 'Data visualisations'}
+			<div
+				class="data-visualisations-fancy-moving fancy-moving"
+				in:fly={{ x: 100 }}
+				out:fly={{ x: -100 }}
+			>
+				<VizzesList />
+			</div>
+		{:else if activeTab === 'Team & Player analysis'}
 			<div
 				class="team-player-analysis-fancy-moving fancy-moving"
 				in:fly={{ x: 100 }}
@@ -114,7 +124,6 @@
 		padding: 0.4rem 0.6rem;
 		font-family: 'Roboto Slab', 'Noto Sans', system-ui, sans-serif;
 		font-weight: 600;
-		font-size: 1.3rem;
 		justify-content: center;
 		color: #fff;
 		border: 1px solid #ff4499;
@@ -139,6 +148,7 @@
 	.press-click-thingys button > p {
 		display: none;
 		visibility: hidden;
+		font-size: clamp(1rem, 1.3dvw, 1.3rem);
 	}
 
 	.still-the-content-protecting-thingy {
