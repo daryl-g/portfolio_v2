@@ -1,6 +1,6 @@
 [
 	{
-		"desc": "",
+		"desc": "A scatter plot with the x and y axes aligned with the width of the football pitch and the dots represents each shot taken by each team along with other shot-related information such as expected goals (xG), shot outcomes, etc. It is used to identify locations where teams make shots and dangerous areas where a team might be exploiting.",
 		"imgs": [
 			{
 				"src": "https://dgouilard5.wordpress.com/wp-content/uploads/2024/12/philippines-shotmap.png",
@@ -27,7 +27,7 @@
 		"title": "Shot maps"
 	},
 	{
-		"desc": "",
+		"desc": "An infographic-style visualisation displaying information about shots taken by a team or player and consists of three visualisations: a shot map, a shot goalmouth showing where shots were aimed on the goalmouth, and shot outcomes distribution. It is used to analyse a player's shooting trends, including preferred/most effective shooting areas on the pitch and where a player prefers to aim their shots at on the goalmouth.",
 		"imgs": [
 			{
 				"src": "https://dgouilard5.wordpress.com/wp-content/uploads/2026/12/isac-lidberg-shot-dashboard.png",
@@ -40,5 +40,47 @@
 		],
 		"tag": "shot-profile",
 		"title": "Shot profiles"
+	},
+	{
+		"desc": "A line chart with steps to highlight an increase in a team's cumulated expected goals and indicate a team has created a goal-scoring chance. It is used to show each team's dominant periods throughout the match and whether teams should have won the match based on the chances they created.",
+		"imgs": [
+			{
+				"src": "https://dgouilard5.wordpress.com/wp-content/uploads/2024/12/image_2024-12-25_084214762.png",
+				"alt": "xG timeline for the Shandong Taishan vs Central Coast Mariners match in the 2024/25 AFC Champions League Elite league phase"
+			},
+			{
+				"src": "https://dgouilard5.wordpress.com/wp-content/uploads/2024/12/image_2024-12-25_084045755.png",
+				"alt": "xG timeline for the 2015 Champions League final between Bayern Munich and Chelsea using Statsbomb data"
+			},
+			{
+				"src": "https://dgouilard5.wordpress.com/wp-content/uploads/2026/12/australia-bahrain-xg-timeline.webp",
+				"alt": "xG timeline for the Australia vs Bahrain match in the third round of the 2026 World Cup Asian Qualifiers"
+			},
+			{
+				"src": "https://dgouilard5.wordpress.com/wp-content/uploads/2026/12/koln-leipzig-xg-timeline.webp",
+				"alt": "xG timeline for the FC Koln vs RB Leipzig in the 2021/22 Bundesliga season"
+			}
+		],
+		"tag": "xg-match-story",
+		"title": "xG Timeline"
+	},
+	{
+		"desc": "A scatter plot showing the average positions of a team's starting lineup with lines connecting the players based on how many passes they made between each other. It is used to highlight passing tendencies of a team and identify repeatable patterns that take place in a match.",
+		"imgs": [
+			{
+				"src": "https://dgouilard5.wordpress.com/wp-content/uploads/2026/12/fc-tokyo-passing-network.webp",
+				"alt": "Passing network for FC Tokyo in their match against Vissel Kobe in the 2024/25 J1 League season"
+			},
+			{
+				"src": "https://dgouilard5.wordpress.com/wp-content/uploads/2024/12/image_2024-12-25_084929728.png",
+				"alt": "Passing network for Japan in their match against Costa Rica at the 2022 World Cup group stage with data from Opta"
+			},
+			{
+				"src": "https://dgouilard5.wordpress.com/wp-content/uploads/2026/12/australia-passing-network.webp",
+				"alt": "Passing network for Australia in their match against Indonesia in the third round of the 2026 World Cup Asian Qualifiers"
+			}
+		],
+		"tag": "passing-network",
+		"title": "Passing network"
 	}
 ]

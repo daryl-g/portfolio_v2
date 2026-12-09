@@ -124,7 +124,6 @@
 		padding: 0.4rem 0.6rem;
 		font-family: 'Roboto Slab', 'Noto Sans', system-ui, sans-serif;
 		font-weight: 600;
-		font-size: 1.3rem;
 		justify-content: center;
 		color: #fff;
 		border: 1px solid #ff4499;
@@ -149,6 +148,7 @@
 	.press-click-thingys button > p {
 		display: none;
 		visibility: hidden;
+		font-size: clamp(1rem, 1.3dvw, 1.3rem);
 	}
 
 	.still-the-content-protecting-thingy {

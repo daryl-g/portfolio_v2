@@ -179,7 +179,7 @@
 		}
 
 		:global(.project-thingies img) {
-			height: fit-content;
+			height: auto;
 		}
 
 		:global(.project-artifacts) {

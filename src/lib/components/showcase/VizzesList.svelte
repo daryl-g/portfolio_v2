@@ -17,21 +17,55 @@
 </div>
 
 <style>
+	.an-actual-museum {
+		width: 95%;
+		margin-inline: auto;
+		display: grid;
+		grid-template-columns: repeat(2, auto);
+		grid-template-rows: auto;
+		margin: 1rem 0;
+	}
+
 	.frames-are-expensive {
-		width: 100%;
-		height: 100%;
+		width: 90%;
+		height: 80%;
+		display: flex;
+		flex-direction: column;
+		gap: 0.5rem;
+		margin-inline: auto;
+		color: #fff;
+	}
+
+	.frames-are-expensive h3 {
+		font-family: 'Roboto Slab', 'Noto Sans', system-ui, sans-serif;
+		font-weight: 600;
+		font-size: 1.45rem;
+	}
+
+	.frames-are-expensive p {
+		font-family: 'Inter', system-ui, sans-serif;
+		font-weight: 300;
+		font-size: 1rem;
 	}
 
 	.things-inside-the-frames {
 		width: 100%;
-		height: 100%;
 		display: flex;
 		flex-direction: row;
+		gap: 0.5rem;
 		overflow-y: auto;
+		background-color: #0a002b;
 	}
 
 	.things-inside-the-frames img {
 		width: auto;
-		height: auto;
+		max-height: 45rem;
+		object-fit: contain;
+	}
+
+	@media (max-width: 768px) {
+		.an-actual-museum {
+			grid-template-columns: auto;
+		}
 	}
 </style>

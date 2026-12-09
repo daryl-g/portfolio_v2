@@ -156,6 +156,8 @@
 		fill: #bb96f7;
 		font-size: 0.6rem;
 		font-weight: 800;
+		stroke: none;
+		stroke-width: 0;
 	}
 
 	/* Category list to display for smaller screens */
