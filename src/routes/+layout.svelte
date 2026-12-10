@@ -27,6 +27,9 @@
 	/>
 	<link rel="canonical" href="https://daryldao.com" />
 
+	<!-- leaving this here so adapter-static can pick up the 404 page -->
+	<link rel="error-page" href="/404" />
+
 	<meta property="og:type" content="website" />
 	<meta property="og:title" content="Daryl Dao | Portfolio" />
 	<meta

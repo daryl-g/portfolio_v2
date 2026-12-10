@@ -1,4 +1,10 @@
 <script lang="ts">
+	let {
+		status = 404
+	}: {
+		status: number;
+	} = $props();
+
 	import { resolve } from '$app/paths';
 </script>
 
