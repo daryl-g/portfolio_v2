@@ -18,7 +18,7 @@
 <svelte:head>
 	<link
 		rel="icon"
-		href="https://daryldao.com/wp-content/uploads/2024/12/cropped-dallc2b7e-2024-12-23-15.46.41-a-minimalist-site-icon-featuring-the-letter-d-in-a-cyberpunk-tokyo-night-theme.-the-letter-d-is-a-simple-bold-sans-serif-font-illuminated-in-neo.webp"
+		href="https://dgouilard5.wordpress.com/wp-content/uploads/2026/12/site_icon.webp"
 	/>
 	<title>Software Development | Daryl Dao | Portfolio</title>
 	<meta
