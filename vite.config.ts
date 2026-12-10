@@ -16,7 +16,8 @@ export default defineConfig({
 				strict: true
 			}),
 			paths: {
-				base: process.argv.includes('dev') ? '' : '/portfolio_v2'
+				base: process.argv.includes('dev') ? '' : '/portfolio_v2',
+				relative: false
 			}
 		})
 	]

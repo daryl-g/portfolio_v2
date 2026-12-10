@@ -9,10 +9,9 @@
 	// Transitions
 	import { fly } from 'svelte/transition';
 	import { page } from '$app/state';
+	import { resolve } from '$app/paths';
 
 	let { children } = $props();
-
-	export const prerender = true;
 </script>
 
 <svelte:head>
@@ -26,6 +25,9 @@
 		content="Hi! I'm Daryl, a versatile and dynamic football analyst, data scientist, and software developer."
 	/>
 	<link rel="canonical" href="https://daryldao.com" />
+
+	<!-- leaving this here so adapter-static can pick up the 404 page -->
+	<link rel="error-page" href={resolve('/404')} />
 
 	<meta property="og:type" content="website" />
 	<meta property="og:title" content="Daryl Dao | Portfolio" />
