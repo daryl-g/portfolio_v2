@@ -1,3 +1,4 @@
+import process from 'node:process';
 import tailwindcss from '@tailwindcss/vite';
 import adapter from '@sveltejs/adapter-static';
 import { sveltekit } from '@sveltejs/kit/vite';
@@ -15,7 +16,7 @@ export default defineConfig({
 				strict: true
 			}),
 			paths: {
-				base: process.env.GITHUB_REPOSITORY ? `/portfolio_v2` : ''
+				base: process.argv.includes('dev') ? '' : '/portfolio_v2'
 			}
 		})
 	]
