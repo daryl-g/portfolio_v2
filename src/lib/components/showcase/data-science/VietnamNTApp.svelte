@@ -104,7 +104,7 @@
 			</p>
 			<div class="project-thingies">
 				<img
-					src="https://daryldao.com/wp-content/uploads/2025/02/image_2025-02-28_154235202.png"
+					src="https://dgouilard5.wordpress.com/wp-content/uploads/2025/02/image_2025-02-28_154235202.png"
 					alt="Proposed pipeline for the project of integrating the dashboard into Snowflake"
 				/>
 			</div>
