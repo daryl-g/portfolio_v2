@@ -36,7 +36,7 @@
 	}
 
 	.heres-where-i-hang-my-medals {
-		height: 80dvh;
+		height: 90dvh;
 	}
 
 	/* Responsive */
