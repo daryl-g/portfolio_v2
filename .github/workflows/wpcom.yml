@@ -41,10 +41,12 @@ jobs:
             .
             !.git*
             !node_modules
+            !build
             !.vscode
             !.venv
             !package.json
             !.nojekyll
             !.prettierignore
             !.prettierrc
+            !vite
           retention-days: 1
